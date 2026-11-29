@@ -74,6 +74,14 @@
                 {"name": "Gift from Prof. Elm after Clearing the Pokemon League\u200b", "ref": "New Bark Town/Elm's Lab - Gift from Prof. Elm after Clearing the Pokemon League\u200b"}
                 ]
             }, 
+            {"name": "Elm", "map_locations": [{"map": "elmslab", "x": 91 , "y": 78}], "sections": [
+                {"name": "Gift from Prof. Elm after Togepi Egg Hatches", "ref": "New Bark Town/Elm's Lab - Gift from Prof. Elm after Togepi Egg Hatches"},
+                {"name": "Reward from Prof. Elm for Collecting Badges", "ref": "New Bark Town/Elm's Lab - Reward from Prof. Elm for Collecting Badges"},
+                {"name": "Get Master Ball from Elm (Event)", "ref": "New Bark Town/Elm's Lab - Get Master Ball from Elm (Event)"},
+                {"name": "Gift from Prof. Elm after Clearing the Pokemon League", "ref": "New Bark Town/Elm's Lab - Gift from Prof. Elm after Clearing the Pokemon League"},
+                {"name": "Gift from Prof. Elm after Clearing the Pokemon League\u200b", "ref": "New Bark Town/Elm's Lab - Gift from Prof. Elm after Clearing the Pokemon League\u200b"}
+                ]
+            }, 
             {"name": "Lt. Surge", "map_locations": [{"map": "vermiliongym", "x": 104 , "y": 64}], "sections": [
                 {"name": "Defeat Lt. Surge (Event)", "ref": "Vermilion City/Gym - Defeat Lt. Surge (Event)"},
                 {"name": "Leader Lt. Surge", "ref": "Vermilion City/Gym - Leader Lt. Surge"},
@@ -186,6 +194,12 @@
                 {"name": "Reward from Prof. Oak for Collecting Badges\u200b", "ref": "Pallet Town/Oak's Lab - Reward from Prof. Oak for Collecting Badges\u200b"}
                 ]
             }, 
+            {"name": "Oak", "map_locations": [{"map": "oakslab", "x": 128 , "y": 88}], "sections": [
+                {"name": "Talk to Oak to unlock Mt. Silver (Event)", "ref": "Pallet Town/Oak's Lab - Talk to Oak to unlock Mt. Silver (Event)"},
+                {"name": "Reward from Prof. Oak for Collecting Badges", "ref": "Pallet Town/Oak's Lab - Reward from Prof. Oak for Collecting Badges"},
+                {"name": "Reward from Prof. Oak for Collecting Badges\u200b", "ref": "Pallet Town/Oak's Lab - Reward from Prof. Oak for Collecting Badges\u200b"}
+                ]
+            },
             {"name": "Berry Lass", "map_locations": [{"map": "route36", "x": 680 , "y": 414}], "sections": [
                 {"name": "Berry Pots from Lass", "ref": "Route 36/Berry Pots from Lass"},
                 {"name": "Oran Berries from Lass", "ref": "Route 36/Oran Berries from Lass"},

@@ -1510,6 +1510,18 @@
         "location_size": 14,
         "location_border_thickness": 2,
         "img": "images/maps/souvenirshop.png"
-    }
+    },
+    {
+        "name": "elmslab",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/elmslab.png"
+    },
+    {
+        "name": "oakslab",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/oakslab.png"
+    },
 ]
 

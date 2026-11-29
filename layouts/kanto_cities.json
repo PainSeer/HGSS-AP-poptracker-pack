@@ -5,9 +5,26 @@
       {
         "title": "Pallet Town",
         "content": {
-          "type": "map",
-          "maps": [
-            "pallettown"
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "Town",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "pallettown"
+                ]
+              }
+            },
+            {
+              "title": "Oak's Lab",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "oakslab"
+                ]
+              }
+            }
           ]
         }
       },

@@ -6,9 +6,26 @@
       {
         "title": "New Bark Town",
         "content": {
-          "type": "map",
-          "maps": [
-            "newbarktown"
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "Town",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "newbarktown"
+                ]
+              }
+            },
+            {
+              "title": "Elm's Lab",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "elmslab"
+                ]
+              }
+            }
           ]
         }
       },
