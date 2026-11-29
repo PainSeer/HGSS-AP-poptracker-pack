@@ -891,13 +891,13 @@
                 ]
             },
             {"name": "Dept. Store", "map_locations": [{"map": "goldenrodcity", "x": 968 , "y": 768}], "sections": [
-                {"name": "Hidden Item in Small Box Near Elevator", "ref": "Goldenrod Dept. Store/B1F - Hidden Item in Small Box Near Elevator"},
-                {"name": "Hidden Item in Box in Center", "ref": "Goldenrod Dept. Store/B1F - Hidden Item in Box in Center"},
-                {"name": "Item in Southeast Section", "ref": "Goldenrod Dept. Store/B1F - Item in Southeast Section"},
-                {"name": "Item in South Section", "ref": "Goldenrod Dept. Store/B1F - Item in South Section"},
-                {"name": "Hidden Item in West Box", "ref": "Goldenrod Dept. Store/B1F - Hidden Item in West Box"},
-                {"name": "Item in North Section", "ref": "Goldenrod Dept. Store/B1F - Item in North Section"},
-                {"name": "Item by Staircase", "ref": "Goldenrod Dept. Store/B1F - Item by Staircase"}
+                {"name": "B1F - Hidden Item in Small Box Near Elevator", "ref": "Goldenrod Dept. Store/B1F - Hidden Item in Small Box Near Elevator"},
+                {"name": "B1F - Hidden Item in Box in Center", "ref": "Goldenrod Dept. Store/B1F - Hidden Item in Box in Center"},
+                {"name": "B1F - Item in Southeast Section", "ref": "Goldenrod Dept. Store/B1F - Item in Southeast Section"},
+                {"name": "B1F - Item in South Section", "ref": "Goldenrod Dept. Store/B1F - Item in South Section"},
+                {"name": "B1F - Hidden Item in West Box", "ref": "Goldenrod Dept. Store/B1F - Hidden Item in West Box"},
+                {"name": "B1F - Item in North Section", "ref": "Goldenrod Dept. Store/B1F - Item in North Section"},
+                {"name": "B1F - Item by Staircase", "ref": "Goldenrod Dept. Store/B1F - Item by Staircase"}
                 ]
             },
             {"name": "Dance Theater", "map_locations": [{"map": "ecruteakcity", "x": 662 , "y": 550}], "sections": [
