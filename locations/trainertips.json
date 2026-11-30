@@ -568,5 +568,81 @@
                 "shape": "triangle"
             },
         ]
-    }
+    },
+{
+        "name": "How to open each Ruins of Alph Puzzle",
+        "sections": [
+            {
+                "name": "Kabuto Room - Use an escape rope!",
+                "chest_unopened_img": "/images/trainertips/alph_k.png",
+                "chest_opened_img": "/images/trainertips/alph_k.png",
+                "access_rules": [
+                    "{}"
+                ],
+                "visibility_rules": [
+                    "trainertips_on"
+                ],
+            },
+            {
+                "name": "Omanyte Room - Use a water stone!",
+                "chest_unopened_img": "/images/trainertips/alph_o.png",
+                "chest_opened_img": "/images/trainertips/alph_o.png",
+                "access_rules": [
+                    "{}"
+                ],
+                "visibility_rules": [
+                    "trainertips_on"
+                ],
+            },
+            {
+                "name": "Aerodactyl Room - Use Flash!",
+                "chest_unopened_img": "/images/trainertips/alph_a.png",
+                "chest_opened_img": "/images/trainertips/alph_a.png",
+                "access_rules": [
+                    "{}"
+                ],
+                "visibility_rules": [
+                    "trainertips_on"
+                ],
+            },
+            {
+                "name": "Ho-Oh Room - Have the Rainbow Wing!",
+                "chest_unopened_img": "/images/trainertips/alph_h.png",
+                "chest_opened_img": "/images/trainertips/alph_h.png",
+                "access_rules": [
+                    "{}"
+                ],
+                "visibility_rules": [
+                    "trainertips_on"
+                ],
+            }
+        ],
+        "map_locations": [
+            {
+                "map": "johtokanto",
+                "x": 216,
+                "y": 186,
+                "size": 8,
+                "shape": "triangle"
+            },
+            {
+                "map": "johtokanto_v",
+                "x": 217,
+                "y": 186,
+                "size": 8,
+                "shape": "triangle"
+            },
+            {
+                "map": "johto",
+                "x": 216,
+                "y": 186,
+                "size": 8,
+                "shape": "triangle"
+            }
+        ]
+    },
+            {"name": "How to solve the Kabuto Room", "sections": [{"ref": "How to open each Ruins of Alph Puzzle/Kabuto Room - Use an escape rope!", "name": "Use an escape rope!"}], "map_locations": [{"map": "ruinsofalphkabutopuzzleroom", "x": 72 , "y": 32 , "shape": "triangle", "orientation": "east"}]},
+            {"name": "How to solve the Omanyte Room", "sections": [{"ref": "How to open each Ruins of Alph Puzzle/Omanyte Room - Use a water stone!", "name": "Use a water stone!"}], "map_locations": [{"map": "ruinsofalphomanytepuzzleroom", "x": 72 , "y": 32 , "shape": "triangle", "orientation": "east"}]},
+            {"name": "How to solve the Aerodactyl Room", "sections": [{"ref": "How to open each Ruins of Alph Puzzle/Aerodactyl Room - Use Flash!", "name": "Use Flash!"}], "map_locations": [{"map": "ruinsofalphaerodactylpuzzleroom", "x": 72 , "y": 32, "shape": "triangle", "orientation": "east"}]},
+            {"name": "How to solve the Ho-Oh Room", "sections": [{"ref": "How to open each Ruins of Alph Puzzle/Ho-Oh Room - Have the Rainbow Wing!", "name": "Have the Rainbow Wing!"}], "map_locations": [{"map": "ruinsofalphhoohpuzzleroom", "x": 72 , "y": 32 , "shape": "triangle", "orientation": "east"}]},
 ]
