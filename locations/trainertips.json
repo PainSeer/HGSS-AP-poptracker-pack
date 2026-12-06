@@ -621,21 +621,21 @@
             {
                 "map": "johtokanto",
                 "x": 216,
-                "y": 186,
+                "y": 184,
                 "size": 8,
                 "shape": "triangle"
             },
             {
                 "map": "johtokanto_v",
                 "x": 217,
-                "y": 186,
+                "y": 184,
                 "size": 8,
                 "shape": "triangle"
             },
             {
                 "map": "johto",
                 "x": 216,
-                "y": 186,
+                "y": 184,
                 "size": 8,
                 "shape": "triangle"
             }
