@@ -645,4 +645,54 @@
             {"name": "How to solve the Omanyte Room", "sections": [{"ref": "How to open each Ruins of Alph Puzzle/Omanyte Room - Use a water stone!", "name": "Use a water stone!"}], "map_locations": [{"map": "ruinsofalphomanytepuzzleroom", "x": 72 , "y": 32 , "shape": "triangle", "orientation": "east"}]},
             {"name": "How to solve the Aerodactyl Room", "sections": [{"ref": "How to open each Ruins of Alph Puzzle/Aerodactyl Room - Use Flash!", "name": "Use Flash!"}], "map_locations": [{"map": "ruinsofalphaerodactylpuzzleroom", "x": 72 , "y": 32, "shape": "triangle", "orientation": "east"}]},
             {"name": "How to solve the Ho-Oh Room", "sections": [{"ref": "How to open each Ruins of Alph Puzzle/Ho-Oh Room - Have the Rainbow Wing!", "name": "Have the Rainbow Wing!"}], "map_locations": [{"map": "ruinsofalphhoohpuzzleroom", "x": 72 , "y": 32 , "shape": "triangle", "orientation": "east"}]},
+    {
+        "name": "Detour!",
+        "sections": [
+            {
+                "name": "Defeat Blaine to open Route 19",
+                "chest_unopened_img": "/images/trainertips/detour.png",
+                "chest_opened_img": "/images/trainertips/detour.png",
+                "access_rules": [
+                    "{}"
+                ],
+                "visibility_rules": [
+                    "trainertips_on"
+                ],
+            }
+        ],
+        "map_locations": [
+            {
+                "map": "johtokanto",
+                "x": 612,
+                "y": 272,
+                "size": 8,
+				"shape": "triangle",
+                "orientation": "west"
+            },
+            {
+                "map": "johtokanto_v",
+                "x": 237,
+                "y": 592,
+                "size": 8,
+				"shape": "triangle",
+                "orientation": "west"
+            },
+            {
+                "map": "kanto",
+                "x": 236,
+                "y": 272,
+                "size": 8,
+				"shape": "triangle",
+                "orientation": "west"
+            },
+			{
+                "map": "route19",
+                "x": 364,
+                "y": 140,
+                "size": 16,
+                "shape": "triangle",
+				"orientation": "south"
+            }
+        ]
+    },        
 ]
