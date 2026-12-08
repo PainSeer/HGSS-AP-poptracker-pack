@@ -30,6 +30,7 @@ Tracker:AddMaps("maps/seafoamislandsb3f_icy.json")
 Tracker:AddMaps("maps/ilexforest_mossy.json")
 Tracker:AddMaps("maps/icepath1f_icy.json")
 Tracker:AddMaps("maps/pokedex.json")
+Tracker:AddMaps("maps/route19_landslide.json")
 
 -- Layout
 Tracker:AddLayouts("layouts/settings_popup.json")

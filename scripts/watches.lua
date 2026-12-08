@@ -16,6 +16,7 @@ ScriptHost:AddWatchForCode("game_version2", "game_version", toggle_eventgrid)
 ScriptHost:AddWatchForCode("game_version3", "game_version", toggle_dexsearchgrid)
 ScriptHost:AddWatchForCode("opt_mossy_rock", "opt_mossy_rock", toggle_mossyrock)
 ScriptHost:AddWatchForCode("opt_icy_rock", "opt_icy_rock", toggle_icyrock)
+ScriptHost:AddWatchForCode("event_defeat_blaine1", "event_defeat_blaine", toggle_route19)
 
 -- Pokemon Related
 ScriptHost:AddWatchForCode("encounter_tracking", "encounter_tracking", updatePokemon)

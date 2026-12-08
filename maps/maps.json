@@ -654,12 +654,6 @@
         "img": "images/maps/route18.png"
     },
     {
-        "name": "route19",
-        "location_size": 14,
-        "location_border_thickness": 2,
-        "img": "images/maps/route19.png"
-    },
-    {
         "name": "route20_w",
         "location_size": 14,
         "location_border_thickness": 2,

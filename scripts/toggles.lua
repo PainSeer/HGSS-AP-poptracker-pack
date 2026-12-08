@@ -139,3 +139,11 @@ function toggle_icyrock()
         Tracker:AddMaps("maps/seafoamislandsb3f.json")
     end
 end
+
+function toggle_route19()
+    if has("event_defeat_blaine") then
+        Tracker:AddMaps("maps/route19_open.json")
+    else
+        Tracker:AddMaps("maps/route19_landslide.json")
+    end
+end
