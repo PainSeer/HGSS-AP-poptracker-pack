@@ -1,6 +1,14 @@
 {
   "versions": [
     {
+      "package_version": "0.3.3",
+      "download_url": "https://github.com/PainSeer/HGSS-AP-poptracker-pack/archive/refs/tags/0.3.3.zip",
+      "sha256": "6a1be6b8cd8f6bfa978b36d1199d2f95a3321973d5999390e7e8304336216f7e",
+      "changelog": [
+        "Check release notes"
+      ]
+    },
+    {
       "package_version": "0.3.2",
       "download_url": "https://github.com/PainSeer/HGSS-AP-poptracker-pack/archive/refs/tags/0.3.2.zip",
       "sha256": "808c6c3e6c5b7c974688fab725751dfc47b99ee61fbb9eb9fb0ee82d7771b254",
