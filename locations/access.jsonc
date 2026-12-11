@@ -1626,13 +1626,14 @@
             "@new_bark_rival_house_1f",
             "@new_bark_southwest_house",
             "@route_29",
-            "$can_freefly|new_bark"
+            "$can_freefly|new_bark",
+			"@new_bark_east, $surf"
         ]
     },
     {
         "name": "new_bark_east",
         "access_rules": [
-            "$meet_boxart, $surf",
+            "@new_bark, $meet_boxart",
             "@route_27_west, $surf"
         ]
     },
