@@ -556,7 +556,7 @@
     },
     {
         "name": "Dexsanity",
-        "img": "/images/settings/opt_dexsanity.png",
+        "img": "/images/items/pokedex.png",
         "codes": "opt_dexsanity",
         "type": "consumable",
         "min_quantity": 0,

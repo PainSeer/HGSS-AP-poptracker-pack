@@ -2566,12 +2566,12 @@
         "stages": [
             {
                 "name": "Search Reset",
-                "img": "/images/tools/reset2.png",
+                "img": "/images/tools/reset.png",
                 "codes": "search_reset"
             },
             {
                 "name": "Search Reset",
-                "img": "/images/tools/reset2.png",
+                "img": "/images/tools/reset.png",
                 "codes": "search_reset_complete",
                 "inherit_codes": false,
                 "img_mods": "@disabled"

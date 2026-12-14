@@ -167,8 +167,8 @@
         "sections": [
             {
                 "name": "Press SELECT, then choose 'Set Time'",
-                "chest_unopened_img": "/images/trainertips/time.png",
-                "chest_opened_img": "/images/trainertips/time.png",
+                "chest_unopened_img": "/images/items/nighttime.png",
+                "chest_opened_img": "/images/items/nighttime.png",
                 "access_rules": [
                     "{}"
                 ],
