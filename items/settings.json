@@ -339,13 +339,13 @@
         "stages": [ 
             {
                 "name": "Goal: Defeat Lance",
-                "img": "images/settings/opt_goal_lance.png",
+                "img": "images/trainers/lance.png",
                 "codes": "opt_goal, opt_goal_lance",
                 "inherit_codes": false
             },
             {
                 "name": "Goal: Defeat Red",
-                "img": "images/settings/opt_goal_red.png",
+                "img": "images/trainers/red.png",
                 "codes": "opt_goal, opt_goal_red",
                 "inherit_codes": false
             }

@@ -32,7 +32,7 @@
     {
         "name": "Become Champion",
         "type": "toggle",
-        "img": "images/events/clear_pokemon_league.png",
+        "img": "images/trainers/lance.png",
         "codes": "event_clear_pokemon_league"
     },
     {
@@ -62,61 +62,61 @@
     {
         "name": "Defeat Blaine",
         "type": "toggle",
-        "img": "images/events/defeat_blaine.png",
+        "img": "images/trainers/blaine.png",
         "codes": "event_defeat_blaine"
     },
     {
         "name": "Defeat Blue",
         "type": "toggle",
-        "img": "images/events/defeat_blue.png",
+        "img": "images/trainers/blue.png",
         "codes": "event_defeat_blue"
     },
     {
         "name": "Defeat Brock",
         "type": "toggle",
-        "img": "images/events/defeat_brock.png",
+        "img": "images/trainers/brock.png",
         "codes": "event_defeat_brock"
     },
     {
         "name": "Defeat Bugsy",
         "type": "toggle",
-        "img": "images/events/defeat_bugsy.png",
+        "img": "images/trainers/bugsy.png",
         "codes": "event_defeat_bugsy"
     },
     {
         "name": "Defeat Chuck",
         "type": "toggle",
-        "img": "images/events/defeat_chuck.png",
+        "img": "images/trainers/chuck.png",
         "codes": "event_defeat_chuck"
     },
     {
         "name": "Defeat Clair",
         "type": "toggle",
-        "img": "images/events/defeat_clair.png",
+        "img": "images/trainers/clair.png",
         "codes": "event_defeat_clair"
     },
     {
         "name": "Defeat Erika",
         "type": "toggle",
-        "img": "images/events/defeat_erika.png",
+        "img": "images/trainers/erika.png",
         "codes": "event_defeat_erika"
     },
     {
         "name": "Defeat Falkner",
         "type": "toggle",
-        "img": "images/events/defeat_falkner.png",
+        "img": "images/trainers/falkner.png",
         "codes": "event_defeat_falkner"
     },
     {
         "name": "Defeat Janine",
         "type": "toggle",
-        "img": "images/events/defeat_janine.png",
+        "img": "images/trainers/janine.png",
         "codes": "event_defeat_janine"
     },
     {
         "name": "Defeat Jasmine",
         "type": "toggle",
-        "img": "images/events/defeat_jasmine.png",
+        "img": "images/trainers/jasmine.png",
         "codes": "event_defeat_jasmine"
     },
     {
@@ -128,43 +128,43 @@
     {
         "name": "Defeat Lt. Surge",
         "type": "toggle",
-        "img": "images/events/defeat_lt_surge.png",
+        "img": "images/trainers/lt_surge.png",
         "codes": "event_defeat_lt_surge"
     },
     {
         "name": "Defeat Misty",
         "type": "toggle",
-        "img": "images/events/defeat_misty.png",
+        "img": "images/trainers/misty.png",
         "codes": "event_defeat_misty"
     },
     {
         "name": "Defeat Morty",
         "type": "toggle",
-        "img": "images/events/defeat_morty.png",
+        "img": "images/trainers/morty.png",
         "codes": "event_defeat_morty"
     },
     {
         "name": "Defeat Pryce",
         "type": "toggle",
-        "img": "images/events/defeat_pryce.png",
+        "img": "images/trainers/pryce.png",
         "codes": "event_defeat_pryce"
     },
     {
         "name": "Defeat Red",
         "type": "toggle",
-        "img": "images/events/defeat_red.png",
+        "img": "images/trainers/red.png",
         "codes": "event_defeat_red"
     },
     {
         "name": "Defeat Sabrina",
         "type": "toggle",
-        "img": "images/events/defeat_sabrina.png",
+        "img": "images/trainers/sabrina.png",
         "codes": "event_defeat_sabrina"
     },
     {
         "name": "Defeat Whitney",
         "type": "toggle",
-        "img": "images/events/defeat_whitney.png",
+        "img": "images/trainers/whitney.png",
         "codes": "event_defeat_whitney"
     },
     {
@@ -194,13 +194,13 @@
     {
         "name": "Get Mystery Egg",
         "type": "toggle",
-        "img": "images/events/get_mystery_egg.png",
+        "img": "images/trainers/gentleman.png",
         "codes": "event_get_mystery_egg"
     },
     {
         "name": "Get Togepi Egg",
         "type": "toggle",
-        "img": "images/events/get_togepi_egg.png",
+        "img": "images/trainers/scientist.png",
         "codes": "event_get_togepi_egg"
     },
     {
