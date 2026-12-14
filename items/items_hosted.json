@@ -2,7 +2,7 @@
     {
         "name": "Boulder Badge",
         "type": "toggle",
-        "img": "images/items/boulderbadge.png",
+        "img": "images/badges/boulderbadge.png",
         "img_mods": "@disabled",
         "disabled_img_mods": "none",
         "codes": "boulderbadge_hosted"
@@ -10,7 +10,7 @@
     {
         "name": "Cascade Badge",
         "type": "toggle",
-        "img": "images/items/cascadebadge.png",
+        "img": "images/badges/cascadebadge.png",
         "img_mods": "@disabled",
         "disabled_img_mods": "none",
         "codes": "cascadebadge_hosted"
@@ -18,7 +18,7 @@
     {
         "name": "Thunder Badge",
         "type": "toggle",
-        "img": "images/items/thunderbadge.png",
+        "img": "images/badges/thunderbadge.png",
         "img_mods": "@disabled",
         "disabled_img_mods": "none",
         "codes": "thunderbadge_hosted"
@@ -26,7 +26,7 @@
     {
         "name": "Rainbow Badge",
         "type": "toggle",
-        "img": "images/items/rainbowbadge.png",
+        "img": "images/badges/rainbowbadge.png",
         "img_mods": "@disabled",
         "disabled_img_mods": "none",
         "codes": "rainbowbadge_hosted"
@@ -34,7 +34,7 @@
     {
         "name": "Soul Badge",
         "type": "toggle",
-        "img": "images/items/soulbadge.png",
+        "img": "images/badges/soulbadge.png",
         "img_mods": "@disabled",
         "disabled_img_mods": "none",
         "codes": "soulbadge_hosted"
@@ -42,7 +42,7 @@
     {
         "name": "Marsh Badge",
         "type": "toggle",
-        "img": "images/items/marshbadge.png",
+        "img": "images/badges/marshbadge.png",
         "img_mods": "@disabled",
         "disabled_img_mods": "none",
         "codes": "marshbadge_hosted"
@@ -50,7 +50,7 @@
     {
         "name": "Volcano Badge",
         "type": "toggle",
-        "img": "images/items/volcanobadge.png",
+        "img": "images/badges/volcanobadge.png",
         "img_mods": "@disabled",
         "disabled_img_mods": "none",
         "codes": "volcanobadge_hosted"
@@ -58,7 +58,7 @@
     {
         "name": "Earth Badge",
         "type": "toggle",
-        "img": "images/items/earthbadge.png",
+        "img": "images/badges/earthbadge.png",
         "img_mods": "@disabled",
         "disabled_img_mods": "none",
         "codes": "earthbadge_hosted"
@@ -66,7 +66,7 @@
     {
         "name": "Zephyr Badge",
         "type": "toggle",
-        "img": "images/items/zephyrbadge.png",
+        "img": "images/badges/zephyrbadge.png",
         "img_mods": "@disabled",
         "disabled_img_mods": "none",
         "codes": "zephyrbadge_hosted"
@@ -74,7 +74,7 @@
     {
         "name": "Hive Badge",
         "type": "toggle",
-        "img": "images/items/hivebadge.png",
+        "img": "images/badges/hivebadge.png",
         "img_mods": "@disabled",
         "disabled_img_mods": "none",
         "codes": "hivebadge_hosted"
@@ -82,7 +82,7 @@
     {
         "name": "Plain Badge",
         "type": "toggle",
-        "img": "images/items/plainbadge.png",
+        "img": "images/badges/plainbadge.png",
         "img_mods": "@disabled",
         "disabled_img_mods": "none",
         "codes": "plainbadge_hosted"
@@ -90,7 +90,7 @@
     {
         "name": "Fog Badge",
         "type": "toggle",
-        "img": "images/items/fogbadge.png",
+        "img": "images/badges/fogbadge.png",
         "img_mods": "@disabled",
         "disabled_img_mods": "none",
         "codes": "fogbadge_hosted"
@@ -98,7 +98,7 @@
     {
         "name": "Storm Badge",
         "type": "toggle",
-        "img": "images/items/stormbadge.png",
+        "img": "images/badges/stormbadge.png",
         "img_mods": "@disabled",
         "disabled_img_mods": "none",
         "codes": "stormbadge_hosted"
@@ -106,7 +106,7 @@
     {
         "name": "Mineral Badge",
         "type": "toggle",
-        "img": "images/items/mineralbadge.png",
+        "img": "images/badges/mineralbadge.png",
         "img_mods": "@disabled",
         "disabled_img_mods": "none",
         "codes": "mineralbadge_hosted"
@@ -114,7 +114,7 @@
     {
         "name": "Glacier Badge",
         "type": "toggle",
-        "img": "images/items/glacierbadge.png",
+        "img": "images/badges/glacierbadge.png",
         "img_mods": "@disabled",
         "disabled_img_mods": "none",
         "codes": "glacierbadge_hosted"
@@ -122,7 +122,7 @@
     {
         "name": "Rising Badge",
         "type": "toggle",
-        "img": "images/items/risingbadge.png",
+        "img": "images/badges/risingbadge.png",
         "img_mods": "@disabled",
         "disabled_img_mods": "none",
         "codes": "risingbadge_hosted"

@@ -2,98 +2,98 @@
     {
         "name": "Boulder Badge",
         "type": "toggle",
-        "img": "images/items/boulderbadge.png",
-		"disabled_img": "images/items/boulderbadge_dark.png",
+        "img": "images/badges/boulderbadge.png",
+		"disabled_img": "images/items/boulderbadge_bw.png",
         "codes": "boulderbadge"
     },
     {
         "name": "Cascade Badge",
         "type": "toggle",
-        "img": "images/items/cascadebadge.png",
+        "img": "images/badges/cascadebadge.png",
         "codes": "cascadebadge"
     },
     {
         "name": "Thunder Badge",
         "type": "toggle",
-        "img": "images/items/thunderbadge.png",
+        "img": "images/badges/thunderbadge.png",
         "codes": "thunderbadge"
     },
     {
         "name": "Rainbow Badge",
         "type": "toggle",
-        "img": "images/items/rainbowbadge.png",
+        "img": "images/badges/rainbowbadge.png",
         "codes": "rainbowbadge"
     },
     {
         "name": "Soul Badge",
         "type": "toggle",
-        "img": "images/items/soulbadge.png",
+        "img": "images/badges/soulbadge.png",
         "codes": "soulbadge"
     },
     {
         "name": "Marsh Badge",
         "type": "toggle",
-        "img": "images/items/marshbadge.png",
+        "img": "images/badges/marshbadge.png",
         "codes": "marshbadge"
     },
     {
         "name": "Volcano Badge",
         "type": "toggle",
-        "img": "images/items/volcanobadge.png",
+        "img": "images/badges/volcanobadge.png",
         "codes": "volcanobadge"
     },
     {
         "name": "Earth Badge",
         "type": "toggle",
-        "img": "images/items/earthbadge.png",
+        "img": "images/badges/earthbadge.png",
         "codes": "earthbadge"
     },
     {
         "name": "Zephyr Badge",
         "type": "toggle",
-        "img": "images/items/zephyrbadge.png",
+        "img": "images/badges/zephyrbadge.png",
         "codes": "zephyrbadge"
     },
     {
         "name": "Hive Badge",
         "type": "toggle",
-        "img": "images/items/hivebadge.png",
+        "img": "images/badges/hivebadge.png",
         "codes": "hivebadge"
     },
     {
         "name": "Plain Badge",
         "type": "toggle",
-        "img": "images/items/plainbadge.png",
+        "img": "images/badges/plainbadge.png",
         "codes": "plainbadge"
     },
     {
         "name": "Fog Badge",
         "type": "toggle",
-        "img": "images/items/fogbadge.png",
+        "img": "images/badges/fogbadge.png",
         "codes": "fogbadge"
     },
     {
         "name": "Storm Badge",
         "type": "toggle",
-        "img": "images/items/stormbadge.png",
+        "img": "images/badges/stormbadge.png",
         "codes": "stormbadge"
     },
     {
         "name": "Mineral Badge",
         "type": "toggle",
-        "img": "images/items/mineralbadge.png",
+        "img": "images/badges/mineralbadge.png",
         "codes": "mineralbadge"
     },
     {
         "name": "Glacier Badge",
         "type": "toggle",
-        "img": "images/items/glacierbadge.png",
+        "img": "images/badges/glacierbadge.png",
         "codes": "glacierbadge"
     },
     {
         "name": "Rising Badge",
         "type": "toggle",
-        "img": "images/items/risingbadge.png",
+        "img": "images/badges/risingbadge.png",
         "codes": "risingbadge"
     },
     {
