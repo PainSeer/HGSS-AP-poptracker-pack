@@ -3,7 +3,7 @@
         "name": "Boulder Badge",
         "type": "toggle",
         "img": "images/badges/boulderbadge.png",
-		"disabled_img": "images/items/boulderbadge_bw.png",
+		"disabled_img": "images/badges/boulderbadge_bw.png",
         "codes": "boulderbadge"
     },
     {
