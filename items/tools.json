@@ -8,7 +8,7 @@
         "stages": [
             {
                 "name": "Don't show encounter locations",
-                "img": "/images/tools/tools_encounters_on.png",
+                "img": "/images/tools/tools_encounters_off.png",
                 "img_mods": "@disabled",
                 "codes": "location_visibility, show_items",
                 "inherit_codes": false
