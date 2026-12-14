@@ -390,7 +390,7 @@
             {
                 "name": "Sound Items are randomized",
                 "img": "images/settings/opt_sound.png",
-				"img_mods": "overlay|images/settings/overlays/sound.png",
+				"img_mods": "overlay|images/items/overlays/sound.png",
                 "codes": "opt_sounditems, opt_sounditems_on",
                 "inherit_codes": false
             }
@@ -637,112 +637,112 @@
         "stages": [
             {
                 "name": "Fly Unlocks - OFF",
-                "img": "images/settings/fly_item.png",
+                "img": "images/items/fly_items/fly_item.png",
                 "img_mods": "@disabled",
                 "codes": "opt_randomize_fly_items_none",
                 "inherit_codes": false
             },
             {
                 "name": "Fly Unlocks - Mount Silver Only",
-                "img": "images/settings/fly_item.png",
+                "img": "images/items/fly_items/fly_item.png",
                 "img_mods": "overlay|images/settings/overlays/fly_overlays/mtsilver.png",
                 "codes": "opt_randomize_fly_items_mount_silver",
                 "inherit_codes": false
             },
             {
                 "name": "Fly Unlocks - Pokémon League Only",
-                "img": "images/settings/fly_item.png",
+                "img": "images/items/fly_items/fly_item.png",
                 "img_mods": "overlay|images/settings/overlays/fly_overlays/league.png",
                 "codes": "opt_randomize_fly_items_pokemon_league",
                 "inherit_codes": false
             },
             {
                 "name": "Fly Unlocks - Pokémon League + Mount Silver",
-                "img": "images/settings/fly_item.png",
+                "img": "images/items/fly_items/fly_item.png",
                 "img_mods": "overlay|images/settings/overlays/fly_overlays/league.png, overlay|images/settings/overlays/fly_overlays/mtsilver.png",
                 "codes": "opt_randomize_fly_items_pokemon_league, opt_randomize_fly_items_mount_silver",
                 "inherit_codes": false
             },
             {
                 "name": "Fly Unlocks - Johto Only",
-                "img": "images/settings/fly_item.png",
+                "img": "images/items/fly_items/fly_item.png",
                 "img_mods": "overlay|images/settings/overlays/fly_overlays/johto.png",
                 "codes": "opt_randomize_fly_items_johto",
                 "inherit_codes": false
             },
             {
                 "name": "Fly Unlocks - Johto + Mount Silver",
-                "img": "images/settings/fly_item.png",
+                "img": "images/items/fly_items/fly_item.png",
                 "img_mods": "overlay|images/settings/overlays/fly_overlays/johto.png, overlay|images/settings/overlays/fly_overlays/mtsilver.png",
                 "codes": "opt_randomize_fly_items_johto, opt_randomize_fly_items_mount_silver",
                 "inherit_codes": false
             },
             {
                 "name": "Fly Unlocks - Johto + Pokémon League",
-                "img": "images/settings/fly_item.png",
+                "img": "images/items/fly_items/fly_item.png",
                 "img_mods": "overlay|images/settings/overlays/fly_overlays/johto.png, overlay|images/settings/overlays/fly_overlays/league.png",
                 "codes": "opt_randomize_fly_items_johto, opt_randomize_fly_items_pokemon_league",
                 "inherit_codes": false
             },
             {
                 "name": "Fly Unlocks - Johto + Pokémon League + Mount Silver",
-                "img": "images/settings/fly_item.png",
+                "img": "images/items/fly_items/fly_item.png",
                 "img_mods": "overlay|images/settings/overlays/fly_overlays/johto.png, overlay|images/settings/overlays/fly_overlays/league.png, overlay|images/settings/overlays/fly_overlays/mtsilver.png",
                 "codes": "opt_randomize_fly_items_johto, opt_randomize_fly_items_pokemon_league, opt_randomize_fly_items_mount_silver",
                 "inherit_codes": false
             },
             {
                 "name": "Fly Unlocks - Kanto Only",
-                "img": "images/settings/fly_item.png",
+                "img": "images/items/fly_items/fly_item.png",
                 "img_mods": "overlay|images/settings/overlays/fly_overlays/kanto.png",
                 "codes": "opt_randomize_fly_items_kanto",
                 "inherit_codes": false
             },
             {
                 "name": "Fly Unlocks - Kanto + Mount Silver",
-                "img": "images/settings/fly_item.png",
+                "img": "images/items/fly_items/fly_item.png",
                 "img_mods": "overlay|images/settings/overlays/fly_overlays/kanto.png, overlay|images/settings/overlays/fly_overlays/mtsilver.png",
                 "codes": "opt_randomize_fly_items_kanto, opt_randomize_fly_items_mount_silver",
                 "inherit_codes": false
             },
             {
                 "name": "Fly Unlocks - Kanto + Pokémon League",
-                "img": "images/settings/fly_item.png",
+                "img": "images/items/fly_items/fly_item.png",
                 "img_mods": "overlay|images/settings/overlays/fly_overlays/kanto.png, overlay|images/settings/overlays/fly_overlays/league.png",
                 "codes": "opt_randomize_fly_items_kanto, opt_randomize_fly_items_pokemon_league",
                 "inherit_codes": false
             },
             {
                 "name": "Fly Unlocks - Kanto + Pokémon League + Mount Silver",
-                "img": "images/settings/fly_item.png",
+                "img": "images/items/fly_items/fly_item.png",
                 "img_mods": "overlay|images/settings/overlays/fly_overlays/kanto.png, overlay|images/settings/overlays/fly_overlays/league.png,overlay|images/settings/overlays/fly_overlays/mtsilver.png",
                 "codes": "opt_randomize_fly_items_kanto, opt_randomize_fly_items_pokemon_league, opt_randomize_fly_items_mount_silver",
                 "inherit_codes": false
             },
             {
                 "name": "Fly Unlocks - Johto + Kanto",
-                "img": "images/settings/fly_item.png",
+                "img": "images/items/fly_items/fly_item.png",
                 "img_mods": "overlay|images/settings/overlays/fly_overlays/johto.png, overlay|images/settings/overlays/fly_overlays/kanto.png",
                 "codes": "opt_randomize_fly_items_kanto, opt_randomize_fly_items_johto",
                 "inherit_codes": false
             },
             {
                 "name": "Fly Unlocks - Johto + Kanto + Mount Silver",
-                "img": "images/settings/fly_item.png",
+                "img": "images/items/fly_items/fly_item.png",
                 "img_mods": "overlay|images/settings/overlays/fly_overlays/johto.png, overlay|images/settings/overlays/fly_overlays/kanto.png, overlay|images/settings/overlays/fly_overlays/mtsilver.png",
                 "codes": "opt_randomize_fly_items_kanto, opt_randomize_fly_items_johto, opt_randomize_fly_items_mount_silver",
                 "inherit_codes": false
             },
             {
                 "name": "Fly Unlocks - Johto + Kanto + Pokémon League",
-                "img": "images/settings/fly_item.png",
+                "img": "images/items/fly_items/fly_item.png",
                 "img_mods": "overlay|images/settings/overlays/fly_overlays/johto.png, overlay|images/settings/overlays/fly_overlays/kanto.png, overlay|images/settings/overlays/fly_overlays/league.png",
                 "codes": "opt_randomize_fly_items_kanto, opt_randomize_fly_items_johto, opt_randomize_fly_items_pokemon_league",
                 "inherit_codes": false
             },
             {
                 "name": "Fly Unlocks - ALL",
-                "img": "images/settings/fly_item.png",
+                "img": "images/items/fly_items/fly_item.png",
                 "img_mods": "overlay|images/settings/overlays/all.png",
                 "codes": "opt_randomize_fly_items_kanto, opt_randomize_fly_items_johto, opt_randomize_fly_items_pokemon_league, opt_randomize_fly_items_mount_silver",
                 "inherit_codes": false
