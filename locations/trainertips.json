@@ -425,6 +425,7 @@
                 "visibility_rules": [
                     "trainertips_on, pokemon_heartgold"
                 ],
+				"item_size": "64"
             },
             {
                 "name": "Meet Lugia in the Whirl Islands first!",
@@ -436,6 +437,7 @@
                 "visibility_rules": [
                     "trainertips_on, pokemon_soulsilver"
                 ],
+				"item_size": "64"
             }
         ],
         "map_locations": [

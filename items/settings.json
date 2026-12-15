@@ -13,7 +13,7 @@
             },
             {
                 "name": "Game Version - Pokémon Soulsilver",
-                "img": "/images/events_meet_lugia.png",
+                "img": "/images/events/meet_lugia.png",
                 "codes": "game_version,pokemon_soulsilver",
                 "inherit_codes": false
             }
