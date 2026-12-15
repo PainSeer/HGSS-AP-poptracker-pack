@@ -7,13 +7,13 @@
         "stages": [
             {
                 "name": "Game Version - Pokémon Heartgold",
-                "img": "/images/events/meet_ho_oh.png",
+                "img": "/images/settings/heartgold.png",
                 "codes": "game_version,pokemon_heartgold",
                 "inherit_codes": false
             },
             {
                 "name": "Game Version - Pokémon Soulsilver",
-                "img": "/images/events/meet_lugia.png",
+                "img": "/images/settings/soulsilver.png",
                 "codes": "game_version,pokemon_soulsilver",
                 "inherit_codes": false
             }

@@ -56,8 +56,8 @@
                                 "event_clear_rocket_tower"
                             ],
                             [
-                                "event_elms_lab_get_master_ball",
-                                "event_meet_ho_oh",
+                                "",
+                                "",
                                 "event_talk_plant_manager",
                                 "event_cerulean_meet_kanto_grunt",
                                 "event_route_24_defeat_kanto_grunt",
@@ -66,6 +66,8 @@
                                 "event_hear_about_missing_doll"
                             ],
                             [
+                                "",
+                                "",
                                 "event_cinnabar_island_blue_return_viridian",
                                 "event_defeated_rival_mount_moon",
                                 "event_get_hm08",
@@ -76,7 +78,18 @@
                         ]
                     }
                 ]
-            }
+            },
+			{
+			"type": "itemgrid",
+               "item_margin": "0,-72",
+               "item_size": "64,64",
+               "h_alignment": "center",
+               "rows": [
+					[
+					"event_meet_ho_oh"
+					]
+				]
+			}
         ]
     }    
 }

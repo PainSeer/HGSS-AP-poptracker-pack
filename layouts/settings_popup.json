@@ -125,8 +125,8 @@
         "h_alignment": "center",
         "rows": [
             [
-                "opt_goal",
                 "game_version",
+				"opt_goal",
                 "opt_hm_visibility",
                 "opt_dowsing",
                 "opt_hmreader",
