@@ -267,7 +267,6 @@
         "name": "Defeated Mt. Moon Rival",
         "type": "toggle",
         "img": "images/events/rival.png",
-        "img_mods": "overlay|images/events/rival_overlays/rival_mount_moon.png",
         "codes": "event_defeated_rival_mount_moon"
     },
     {

@@ -14,14 +14,14 @@
   //            {
   //                "name": "Encounter Method: Swarm Encounters NOT in logic",
   //                "img": "/images/temp.png",
-  //                "img_mods": "overlay|images/settings/overlays/yellowdiamond.png",
+  //                "img_mods": "overlay|images/overlays/yellowdiamond.png",
   //                "codes": "encmethod_swarm, encmethod_swarm_off",
   //                "inherit_codes": false
   //            },
   //            {
   //                "name": "Encounter Method: Swarm Encounters in logic",
   //                "img": "/images/temp.png",
-  //                "img_mods": "overlay|images/settings/overlays/greencircle.png",
+  //                "img_mods": "overlay|images/overlays/greencircle.png",
   //                "codes": "encmethod_swarm, encmethod_swarm_on",
   //                "inherit_codes": false
   //            }
@@ -37,14 +37,14 @@
             {
                 "name": "Encounter Method: Time Encounters NOT in logic",
                 "img": "/images/settings/night.png",
-                "img_mods": "overlay|images/settings/overlays/yellowdiamond.png",
+                "img_mods": "overlay|images/overlays/yellowdiamond.png",
                 "codes": "encmethod_time, encmethod_time_off",
                 "inherit_codes": false
             },
             {
                 "name": "Encounter Method: Time Encounters in logic",
                 "img": "/images/settings/night.png",
-                "img_mods": "overlay|images/settings/overlays/greencircle.png",
+                "img_mods": "overlay|images/overlays/greencircle.png",
                 "codes": "encmethod_time, encmethod_time_on",
                 "inherit_codes": false
             }
@@ -60,14 +60,14 @@
             {
                 "name": "Encounter Method: Fishing Encounters NOT in logic",
                 "img": "/images/settings/fishing.png",
-                "img_mods": "overlay|images/settings/overlays/yellowdiamond.png",
+                "img_mods": "overlay|images/overlays/yellowdiamond.png",
                 "codes": "encmethod_fishing, encmethod_fishing_off",
                 "inherit_codes": false
             },
             {
                 "name": "Encounter Method: Fishing Encounters in logic",
                 "img": "/images/settings/fishing.png",
-                "img_mods": "overlay|images/settings/overlays/greencircle.png",
+                "img_mods": "overlay|images/overlays/greencircle.png",
                 "codes": "encmethod_fishing, encmethod_fishing_on",
                 "inherit_codes": false
             }
@@ -83,14 +83,14 @@
             {
                 "name": "Encounter Method: Rock Smash Encounters NOT in logic",
                 "img": "/images/settings/rocksmash.png",
-                "img_mods": "overlay|images/settings/overlays/yellowdiamond.png",
+                "img_mods": "overlay|images/overlays/yellowdiamond.png",
                 "codes": "encmethod_rocksmash, encmethod_rocksmash_off",
                 "inherit_codes": false
             },
             {
                 "name": "Encounter Method: Rock Smash Encounters in logic",
                 "img": "/images/settings/rocksmash.png",
-                "img_mods": "overlay|images/settings/overlays/greencircle.png",
+                "img_mods": "overlay|images/overlays/greencircle.png",
                 "codes": "encmethod_rocksmash, encmethod_rocksmash_on",
                 "inherit_codes": false
             }
@@ -106,14 +106,14 @@
             {
                 "name": "Encounter Method: Sound Encounters NOT in logic",
                 "img": "/images/settings/sounds.png",
-                "img_mods": "overlay|images/settings/overlays/yellowdiamond.png",
+                "img_mods": "overlay|images/overlays/yellowdiamond.png",
                 "codes": "encmethod_sounds, encmethod_sounds_off",
                 "inherit_codes": false
             },
             {
                 "name": "Encounter Method: Sound Encounters in logic",
                 "img": "/images/settings/sounds.png",
-                "img_mods": "overlay|images/settings/overlays/greencircle.png",
+                "img_mods": "overlay|images/overlays/greencircle.png",
                 "codes": "encmethod_sounds, encmethod_sounds_on",
                 "inherit_codes": false
             }
@@ -129,14 +129,14 @@
   //            {
   //                "name": "Encounter Method: Surfing Encounters NOT in logic",
   //                "img": "/images/settings/surf.png",
-  //                "img_mods": "overlay|images/settings/overlays/yellowdiamond.png",
+  //                "img_mods": "overlay|images/overlays/yellowdiamond.png",
   //                "codes": "encmethod_surf, encmethod_surf_off",
   //                "inherit_codes": false
   //            },
   //            {
   //                "name": "Encounter Method: Surfing Encounters in logic",
   //                "img": "/images/settings/surf.png",
-  //                "img_mods": "overlay|images/settings/overlays/greencircle.png",
+  //                "img_mods": "overlay|images/overlays/greencircle.png",
   //                "codes": "encmethod_surf, encmethod_surf_on",
   //                "inherit_codes": false
   //            }
@@ -152,14 +152,14 @@
   //            {
   //                "name": "Encounter Method: Roamers Encounters NOT in logic",
   //                "img": "/images/settings/markingmap.png",
-  //                "img_mods": "overlay|images/settings/overlays/yellowdiamond.png",
+  //                "img_mods": "overlay|images/overlays/yellowdiamond.png",
   //                "codes": "encmethod_roamer, encmethod_roamer_off",
   //                "inherit_codes": false
   //            },
   //            {
   //                "name": "Encounter Method: Roamers Encounters in logic",
   //                "img": "/images/settings/markingmap.png",
-  //                "img_mods": "overlay|images/settings/overlays/greencircle.png",
+  //                "img_mods": "overlay|images/overlays/greencircle.png",
   //                "codes": "encmethod_roamer, encmethod_roamer_on",
   //                "inherit_codes": false
   //            }
@@ -175,14 +175,14 @@
             {
                 "name": "Evolution Method: Happiness NOT in logic",
                 "img": "/images/settings/happiness.png",
-                "img_mods": "overlay|images/settings/overlays/yellowdiamond.png",
+                "img_mods": "overlay|images/overlays/yellowdiamond.png",
                 "codes": "evomethod_happiness, evomethod_happiness_off",
                 "inherit_codes": false
             },
             {
                 "name": "Evolution Method: Happiness in logic",
                 "img": "/images/settings/happiness.png",
-                "img_mods": "overlay|images/settings/overlays/greencircle.png",
+                "img_mods": "overlay|images/overlays/greencircle.png",
                 "codes": "evomethod_happiness, evomethod_happiness_on",
                 "inherit_codes": false
             }
@@ -198,14 +198,14 @@
             {
                 "name": "Evolution Method: Leveling NOT in logic",
                 "img": "/images/settings/leveling.png",
-                "img_mods": "overlay|images/settings/overlays/yellowdiamond.png",
+                "img_mods": "overlay|images/overlays/yellowdiamond.png",
                 "codes": "evomethod_level, evomethod_level_off",
                 "inherit_codes": false
             },
             {
                 "name": "Evolution Method: Leveling in logic",
                 "img": "/images/settings/leveling.png",
-                "img_mods": "overlay|images/settings/overlays/greencircle.png",
+                "img_mods": "overlay|images/overlays/greencircle.png",
                 "codes": "evomethod_level, evomethod_level_on",
                 "inherit_codes": false
             }
@@ -221,14 +221,14 @@
             {
                 "name": "Evolution Method: Use Items NOT in logic",
                 "img": "/images/settings/useitems.png",
-                "img_mods": "overlay|images/settings/overlays/yellowdiamond.png",
+                "img_mods": "overlay|images/overlays/yellowdiamond.png",
                 "codes": "evomethod_useitem, evomethod_useitem_off",
                 "inherit_codes": false
             },
             {
                 "name": "Evolution Method: Items in logic",
                 "img": "/images/settings/useitems.png",
-                "img_mods": "overlay|images/settings/overlays/greencircle.png",
+                "img_mods": "overlay|images/overlays/greencircle.png",
                 "codes": "evomethod_useitem, evomethod_useitem_on",
                 "inherit_codes": false
             }
@@ -244,14 +244,14 @@
             {
                 "name": "Evolution Method: Held Items NOT in logic",
                 "img": "/images/settings/helditems.png",
-                "img_mods": "overlay|images/settings/overlays/yellowdiamond.png",
+                "img_mods": "overlay|images/overlays/yellowdiamond.png",
                 "codes": "evomethod_helditem, evomethod_helditem_off",
                 "inherit_codes": false
             },
             {
                 "name": "Evolution Method: Held Items in logic",
                 "img": "/images/settings/helditems.png",
-                "img_mods": "overlay|images/settings/overlays/greencircle.png",
+                "img_mods": "overlay|images/overlays/greencircle.png",
                 "codes": "evomethod_helditem, evomethod_helditem_on",
                 "inherit_codes": false
             }
@@ -267,14 +267,14 @@
             {
                 "name": "Evolution Method: Location NOT in logic",
                 "img": "/images/settings/location.png",
-                "img_mods": "overlay|images/settings/overlays/yellowdiamond.png",
+                "img_mods": "overlay|images/overlays/yellowdiamond.png",
                 "codes": "evomethod_location, evomethod_location_off",
                 "inherit_codes": false
             },
             {
                 "name": "Evolution Method: location in logic",
                 "img": "/images/settings/location.png",
-                "img_mods": "overlay|images/settings/overlays/greencircle.png",
+                "img_mods": "overlay|images/overlays/greencircle.png",
                 "codes": "evomethod_location, evomethod_location_on",
                 "inherit_codes": false
             }
@@ -290,14 +290,14 @@
             {
                 "name": "Evolution Method: Mildly Annoying NOT in logic",
                 "img": "/images/settings/mildlyannoying.png",
-                "img_mods": "overlay|images/settings/overlays/yellowdiamond.png",
+                "img_mods": "overlay|images/overlays/yellowdiamond.png",
                 "codes": "evomethod_mildlyannoying, evomethod_mildlyannoying_off",
                 "inherit_codes": false
             },
             {
                 "name": "Evolution Method: Mildly Annoying in logic",
                 "img": "/images/settings/mildlyannoying.png",
-                "img_mods": "overlay|images/settings/overlays/greencircle.png",
+                "img_mods": "overlay|images/overlays/greencircle.png",
                 "codes": "evomethod_mildlyannoying, evomethod_mildlyannoying_on",
                 "inherit_codes": false
             }
@@ -313,14 +313,14 @@
             {
                 "name": "Evolution Method: Highly Annoying NOT in logic",
                 "img": "/images/settings/highlyannoying.png",
-                "img_mods": "overlay|images/settings/overlays/yellowdiamond.png",
+                "img_mods": "overlay|images/overlays/yellowdiamond.png",
                 "codes": "evomethod_highlyannoying, evomethod_highlyannoying_off",
                 "inherit_codes": false
             },
             {
                 "name": "Evolution Method: Highly Annoying in logic",
                 "img": "/images/settings/highlyannoying.png",
-                "img_mods": "overlay|images/settings/overlays/greencircle.png",
+                "img_mods": "overlay|images/overlays/greencircle.png",
                 "codes": "evomethod_highlyannoying, evomethod_highlyannoying_on",
                 "inherit_codes": false
             }
@@ -336,14 +336,14 @@
             {
                 "name": "Evolution Method: Time NOT in logic",
                 "img": "/images/settings/time.png",
-                "img_mods": "overlay|images/settings/overlays/yellowdiamond.png",
+                "img_mods": "overlay|images/overlays/yellowdiamond.png",
                 "codes": "evomethod_time, evomethod_time_off",
                 "inherit_codes": false
             },
             {
                 "name": "Evolution Method: Time in logic",
                 "img": "/images/settings/time.png",
-                "img_mods": "overlay|images/settings/overlays/greencircle.png",
+                "img_mods": "overlay|images/overlays/greencircle.png",
                 "codes": "evomethod_time, evomethod_time_on",
                 "inherit_codes": false
             }

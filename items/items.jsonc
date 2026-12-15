@@ -104,8 +104,8 @@
                 "name": "HM01 Cut",
                 "codes": "hm01cut",
                 "img": "images/items/hm01_cut.png",
-                "img_mods": "overlay|images/items/badge_overlays/hivebadge.png",
-                "disabled_img_mods": "@disabled,overlay|images/items/badge_overlays/hivebadge.png"
+                "img_mods": "overlay|images/overlays/hivebadge.png",
+                "disabled_img_mods": "@disabled,overlay|images/overlays/hivebadge.png"
             },
             {
                 "name": "HM01 Cut - No Badge Requirement",
@@ -122,8 +122,8 @@
                 "name": "HM02 Fly",
                 "codes": "hm02fly",
                 "img": "images/items/hm02_fly.png",
-                "img_mods": "overlay|images/items/badge_overlays/stormbadge.png",
-                "disabled_img_mods": "@disabled,overlay|images/items/badge_overlays/stormbadge.png"
+                "img_mods": "overlay|images/overlays/stormbadge.png",
+                "disabled_img_mods": "@disabled,overlay|images/overlays/stormbadge.png"
             },
             {
                 "name": "HM02 Fly - No Badge Requirement",
@@ -140,8 +140,8 @@
                 "name": "HM03 Surf",
                 "codes": "hm03surf",
                 "img": "images/items/hm03_surf.png",
-                "img_mods": "overlay|images/items/badge_overlays/fogbadge.png",
-                "disabled_img_mods": "@disabled,overlay|images/items/badge_overlays/fogbadge.png"
+                "img_mods": "overlay|images/overlays/fogbadge.png",
+                "disabled_img_mods": "@disabled,overlay|images/overlays/fogbadge.png"
             },
             {
                 "name": "HM03 Surf - No Badge Requirement",
@@ -158,8 +158,8 @@
                 "name": "HM04 Strength",
                 "codes": "hm04strength",
                 "img": "images/items/hm04_strength.png",
-                "img_mods": "overlay|images/items/badge_overlays/plainbadge.png",
-                "disabled_img_mods": "@disabled,overlay|images/items/badge_overlays/plainbadge.png"
+                "img_mods": "overlay|images/overlays/plainbadge.png",
+                "disabled_img_mods": "@disabled,overlay|images/overlays/plainbadge.png"
             },
             {
                 "name": "HM04 Strength - No Badge Requirement",
@@ -176,8 +176,8 @@
                 "name": "HM05 Whirlpool",
                 "codes": "hm05whirlpool",
                 "img": "images/items/hm05_whirlpool.png",
-                "img_mods": "overlay|images/items/badge_overlays/glacierbadge.png",
-                "disabled_img_mods": "@disabled,overlay|images/items/badge_overlays/glacierbadge.png"
+                "img_mods": "overlay|images/overlays/glacierbadge.png",
+                "disabled_img_mods": "@disabled,overlay|images/overlays/glacierbadge.png"
             },
             {
                 "name": "HM05 Whirlpool - No Badge Requirement",
@@ -194,8 +194,8 @@
                 "name": "HM06 Rock Smash",
                 "codes": "hm06rocksmash",
                 "img": "images/items/hm06_rocksmash.png",
-                "img_mods": "overlay|images/items/badge_overlays/zephyrbadge.png",
-                "disabled_img_mods": "@disabled,overlay|images/items/badge_overlays/zephyrbadge.png"
+                "img_mods": "overlay|images/overlays/zephyrbadge.png",
+                "disabled_img_mods": "@disabled,overlay|images/overlays/zephyrbadge.png"
             },
             {
                 "name": "HM06 Rock Smash - No Badge Requirement",
@@ -212,8 +212,8 @@
                 "name": "HM07 Waterfall",
                 "codes": "hm07waterfall",
                 "img": "images/items/hm07_waterfall.png",
-                "img_mods": "overlay|images/items/badge_overlays/risingbadge.png",
-                "disabled_img_mods": "@disabled,overlay|images/items/badge_overlays/risingbadge.png"
+                "img_mods": "overlay|images/overlays/risingbadge.png",
+                "disabled_img_mods": "@disabled,overlay|images/overlays/risingbadge.png"
             },
             {
                 "name": "HM07 Waterfall - No Badge Requirement",
@@ -230,8 +230,8 @@
                 "name": "HM08 Rock Climb",
                 "codes": "hm08rockclimb",
                 "img": "images/items/hm08_rockclimb.png",
-                "img_mods": "overlay|images/items/badge_overlays/earthbadge.png",
-                "disabled_img_mods": "@disabled,overlay|images/items/badge_overlays/earthbadge.png"
+                "img_mods": "overlay|images/overlays/earthbadge.png",
+                "disabled_img_mods": "@disabled,overlay|images/overlays/earthbadge.png"
             },
             {
                 "name": "HM08 Rock Climb - No Badge Requirement",
@@ -279,14 +279,14 @@
                 "name": "Pokedex",
                 "inherit_codes": true,
                 "img": "/images/items/pokedex.png",
-                "img_mods": "overlay|images/items/overlays/base.png",
+                "img_mods": "overlay|images/overlays/base.png",
                 "codes": "pokedex"
             },
             {
                 "name": "Pokedex - National",
                 "inherit_codes": true,
                 "img": "/images/items/pokedex.png",
-                "img_mods": "overlay|images/items/overlays/nat.png",
+                "img_mods": "overlay|images/overlays/nat.png",
                 "codes": "pokedex, national_dex"
             }
         ]
@@ -385,12 +385,6 @@
         "img": "images/items/rainbow_wing.png",
         "codes": "rainbowwing"
     },
-    //{
-    //    "name": "Mystery Egg",
-    //    "type": "toggle",
-    //    "img": "images/items/mysteryegg.png",
-    //    "codes": "mysteryegg"
-    //},
     {
         "name": "Tidal Bell",
         "type": "toggle",
@@ -428,7 +422,7 @@
                 "name": "Radio Card Expansion",
                 "inherit_codes": true,
                 "img": "/images/items/pokegear_radio.png",
-                "img_mods": "overlay|images/items/overlays/radio_overlay.png",
+                "img_mods": "overlay|images/overlays/radio_overlay.png",
                 "codes": "upgradableradiopokegearcard, international_radio_card"
             }
         ]
@@ -437,7 +431,7 @@
         "name": "Hoenn Sound",
         "type": "toggle",
         "img": "images/items/hoenn.png",
-        "img_mods": "overlay|images/items/overlays/sound.png",
+        "img_mods": "overlay|images/overlays/sound.png",
 		"disabled_img_mods": "@disabled",
         "codes": "hoennsound"
     },
@@ -445,7 +439,7 @@
         "name": "Sinnoh Sound",
         "type": "toggle",
         "img": "images/items/sinnoh.png",
-        "img_mods": "overlay|images/items/overlays/sound.png",
+        "img_mods": "overlay|images/overlays/sound.png",
 		"disabled_img_mods": "@disabled",
         "codes": "sinnohsound"
     },

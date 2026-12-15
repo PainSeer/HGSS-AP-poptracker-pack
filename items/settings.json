@@ -303,7 +303,7 @@
             {
                 "name": "Darkness logically requires Flash",
                 "img": "images/settings/opt_flash.png",
-                "img_mods": "overlay|/images/settings/overlays/flash_req.png",
+                "img_mods": "overlay|/images/overlays/flash_req.png",
                 "codes": "opt_hm_visibility, opt_hm_visibility_on",
                 "inherit_codes": false
             }
@@ -390,7 +390,7 @@
             {
                 "name": "Sound Items are randomized",
                 "img": "images/settings/opt_sound.png",
-				"img_mods": "overlay|images/items/overlays/sound.png",
+				"img_mods": "overlay|images/overlays/sound.png",
                 "codes": "opt_sounditems, opt_sounditems_on",
                 "inherit_codes": false
             }
@@ -455,21 +455,21 @@
             {
                 "name": "Mossy Rock is in Viridian Forest",
                 "img": "images/settings/moss_rock.png",
- 	        "img_mods": "overlay|images/settings/overlays/area_kanto.png",
+ 	        "img_mods": "overlay|images/overlays/area_kanto.png",
                 "codes": "opt_mossy_rock, opt_mossy_rock_kanto",
                 "inherit_codes": false
             },
             {
                 "name": "Mossy Rock is in Ilex Forest",
                 "img": "images/settings/moss_rock.png",
- 	        "img_mods": "overlay|images/settings/overlays/area_johto.png",
+ 	        "img_mods": "overlay|images/overlays/area_johto.png",
                 "codes": "opt_mossy_rock, opt_mossy_rock_johto",
                 "inherit_codes": false
             },
             {
                 "name": "Mossy Rock is in Ilex Forest and Viridian Forest",
                 "img": "images/settings/moss_rock.png",
- 	        "img_mods": "overlay|images/settings/overlays/area_both.png",
+ 	        "img_mods": "overlay|images/overlays/area_both.png",
                 "codes": "opt_mossy_rock, opt_mossy_rock_kanto, opt_mossy_rock_johto",
                 "inherit_codes": false
             }
@@ -485,21 +485,21 @@
             {
                 "name": "Icy Rock is in Seafoam Islands",
                 "img": "images/settings/ice_rock.png",
- 	        "img_mods": "overlay|images/settings/overlays/area_kanto.png",
+ 	        "img_mods": "overlay|images/overlays/area_kanto.png",
                 "codes": "opt_icy_rock, opt_icy_rock_kanto",
                 "inherit_codes": false
             },
             {
                 "name": "Icy Rock is in Ice Path",
                 "img": "images/settings/ice_rock.png",
- 	        "img_mods": "overlay|images/settings/overlays/area_johto.png",
+ 	        "img_mods": "overlay|images/overlays/area_johto.png",
                 "codes": "opt_icy_rock, opt_icy_rock_johto",
                 "inherit_codes": false
             },
             {
                 "name": "Icy Rock is in Ice Path and Seafoam Islands",
                 "img": "images/settings/ice_rock.png",
- 	        "img_mods": "overlay|images/settings/overlays/area_both.png",
+ 	        "img_mods": "overlay|images/overlays/area_both.png",
                 "codes": "opt_icy_rock, opt_icy_rock_kanto, opt_icy_rock_johto",
                 "inherit_codes": false
             }
@@ -515,21 +515,21 @@
             {
                 "name": "There is a Magnetic Field Outsde the Power Plant",
                 "img": "images/settings/magnetic_field.png",
-                "img_mods": "overlay|images/settings/overlays/area_kanto.png",
+                "img_mods": "overlay|images/overlays/area_kanto.png",
                 "codes": "opt_magnetic_field, opt_magnetic_field_kanto",
                 "inherit_codes": false
             },
             {
                 "name": "There is a Magnetic Field in the Ruins of Alph",
                 "img": "images/settings/magnetic_field.png",
-             "img_mods": "overlay|images/settings/overlays/area_johto.png",
+             "img_mods": "overlay|images/overlays/area_johto.png",
                 "codes": "opt_magnetic_field, opt_magnetic_field_johto",
                 "inherit_codes": false
             },
             {
                 "name": "There is a Magnetic Field at the Ruins of Alph and the Power Plant",
                 "img": "images/settings/magnetic_field.png",
- 	        "img_mods": "overlay|images/settings/overlays/area_both.png",
+ 	        "img_mods": "overlay|images/overlays/area_both.png",
                 "codes": "opt_magnetic_field, opt_magnetic_field_kanto, opt_magnetic_field_johto",
                 "inherit_codes": false
             }
@@ -581,7 +581,7 @@
             {
                 "name": "Fly Items Required for Flight",
                 "img": "images/settings/opt_require_fly_items_for_flight.png",
-                "img_mods": "overlay|images/settings/overlays/require_fly_item.png",
+                "img_mods": "overlay|images/overlays/require_fly_item.png",
                 "codes": "opt_require_fly_items_for_flight, opt_require_fly_items_for_flight_on",
                 "inherit_codes": false
             }
@@ -645,105 +645,105 @@
             {
                 "name": "Fly Unlocks - Mount Silver Only",
                 "img": "images/items/fly_items/fly_item.png",
-                "img_mods": "overlay|images/settings/overlays/fly_overlays/mtsilver.png",
+                "img_mods": "overlay|images/overlays/mtsilver.png",
                 "codes": "opt_randomize_fly_items_mount_silver",
                 "inherit_codes": false
             },
             {
                 "name": "Fly Unlocks - Pokémon League Only",
                 "img": "images/items/fly_items/fly_item.png",
-                "img_mods": "overlay|images/settings/overlays/fly_overlays/league.png",
+                "img_mods": "overlay|images/overlays/league.png",
                 "codes": "opt_randomize_fly_items_pokemon_league",
                 "inherit_codes": false
             },
             {
                 "name": "Fly Unlocks - Pokémon League + Mount Silver",
                 "img": "images/items/fly_items/fly_item.png",
-                "img_mods": "overlay|images/settings/overlays/fly_overlays/league.png, overlay|images/settings/overlays/fly_overlays/mtsilver.png",
+                "img_mods": "overlay|images/overlays/league.png, overlay|images/overlays/mtsilver.png",
                 "codes": "opt_randomize_fly_items_pokemon_league, opt_randomize_fly_items_mount_silver",
                 "inherit_codes": false
             },
             {
                 "name": "Fly Unlocks - Johto Only",
                 "img": "images/items/fly_items/fly_item.png",
-                "img_mods": "overlay|images/settings/overlays/fly_overlays/johto.png",
+                "img_mods": "overlay|images/overlays/johto.png",
                 "codes": "opt_randomize_fly_items_johto",
                 "inherit_codes": false
             },
             {
                 "name": "Fly Unlocks - Johto + Mount Silver",
                 "img": "images/items/fly_items/fly_item.png",
-                "img_mods": "overlay|images/settings/overlays/fly_overlays/johto.png, overlay|images/settings/overlays/fly_overlays/mtsilver.png",
+                "img_mods": "overlay|images/overlays/johto.png, overlay|images/overlays/mtsilver.png",
                 "codes": "opt_randomize_fly_items_johto, opt_randomize_fly_items_mount_silver",
                 "inherit_codes": false
             },
             {
                 "name": "Fly Unlocks - Johto + Pokémon League",
                 "img": "images/items/fly_items/fly_item.png",
-                "img_mods": "overlay|images/settings/overlays/fly_overlays/johto.png, overlay|images/settings/overlays/fly_overlays/league.png",
+                "img_mods": "overlay|images/overlays/johto.png, overlay|images/overlays/league.png",
                 "codes": "opt_randomize_fly_items_johto, opt_randomize_fly_items_pokemon_league",
                 "inherit_codes": false
             },
             {
                 "name": "Fly Unlocks - Johto + Pokémon League + Mount Silver",
                 "img": "images/items/fly_items/fly_item.png",
-                "img_mods": "overlay|images/settings/overlays/fly_overlays/johto.png, overlay|images/settings/overlays/fly_overlays/league.png, overlay|images/settings/overlays/fly_overlays/mtsilver.png",
+                "img_mods": "overlay|images/overlays/johto.png, overlay|images/overlays/league.png, overlay|images/overlays/mtsilver.png",
                 "codes": "opt_randomize_fly_items_johto, opt_randomize_fly_items_pokemon_league, opt_randomize_fly_items_mount_silver",
                 "inherit_codes": false
             },
             {
                 "name": "Fly Unlocks - Kanto Only",
                 "img": "images/items/fly_items/fly_item.png",
-                "img_mods": "overlay|images/settings/overlays/fly_overlays/kanto.png",
+                "img_mods": "overlay|images/overlays/kanto.png",
                 "codes": "opt_randomize_fly_items_kanto",
                 "inherit_codes": false
             },
             {
                 "name": "Fly Unlocks - Kanto + Mount Silver",
                 "img": "images/items/fly_items/fly_item.png",
-                "img_mods": "overlay|images/settings/overlays/fly_overlays/kanto.png, overlay|images/settings/overlays/fly_overlays/mtsilver.png",
+                "img_mods": "overlay|images/overlays/kanto.png, overlay|images/overlays/mtsilver.png",
                 "codes": "opt_randomize_fly_items_kanto, opt_randomize_fly_items_mount_silver",
                 "inherit_codes": false
             },
             {
                 "name": "Fly Unlocks - Kanto + Pokémon League",
                 "img": "images/items/fly_items/fly_item.png",
-                "img_mods": "overlay|images/settings/overlays/fly_overlays/kanto.png, overlay|images/settings/overlays/fly_overlays/league.png",
+                "img_mods": "overlay|images/overlays/kanto.png, overlay|images/overlays/league.png",
                 "codes": "opt_randomize_fly_items_kanto, opt_randomize_fly_items_pokemon_league",
                 "inherit_codes": false
             },
             {
                 "name": "Fly Unlocks - Kanto + Pokémon League + Mount Silver",
                 "img": "images/items/fly_items/fly_item.png",
-                "img_mods": "overlay|images/settings/overlays/fly_overlays/kanto.png, overlay|images/settings/overlays/fly_overlays/league.png,overlay|images/settings/overlays/fly_overlays/mtsilver.png",
+                "img_mods": "overlay|images/overlays/kanto.png, overlay|images/overlays/league.png,overlay|images/overlays/mtsilver.png",
                 "codes": "opt_randomize_fly_items_kanto, opt_randomize_fly_items_pokemon_league, opt_randomize_fly_items_mount_silver",
                 "inherit_codes": false
             },
             {
                 "name": "Fly Unlocks - Johto + Kanto",
                 "img": "images/items/fly_items/fly_item.png",
-                "img_mods": "overlay|images/settings/overlays/fly_overlays/johto.png, overlay|images/settings/overlays/fly_overlays/kanto.png",
+                "img_mods": "overlay|images/overlays/johto.png, overlay|images/overlays/kanto.png",
                 "codes": "opt_randomize_fly_items_kanto, opt_randomize_fly_items_johto",
                 "inherit_codes": false
             },
             {
                 "name": "Fly Unlocks - Johto + Kanto + Mount Silver",
                 "img": "images/items/fly_items/fly_item.png",
-                "img_mods": "overlay|images/settings/overlays/fly_overlays/johto.png, overlay|images/settings/overlays/fly_overlays/kanto.png, overlay|images/settings/overlays/fly_overlays/mtsilver.png",
+                "img_mods": "overlay|images/overlays/johto.png, overlay|images/overlays/kanto.png, overlay|images/overlays/mtsilver.png",
                 "codes": "opt_randomize_fly_items_kanto, opt_randomize_fly_items_johto, opt_randomize_fly_items_mount_silver",
                 "inherit_codes": false
             },
             {
                 "name": "Fly Unlocks - Johto + Kanto + Pokémon League",
                 "img": "images/items/fly_items/fly_item.png",
-                "img_mods": "overlay|images/settings/overlays/fly_overlays/johto.png, overlay|images/settings/overlays/fly_overlays/kanto.png, overlay|images/settings/overlays/fly_overlays/league.png",
+                "img_mods": "overlay|images/overlays/johto.png, overlay|images/overlays/kanto.png, overlay|images/overlays/league.png",
                 "codes": "opt_randomize_fly_items_kanto, opt_randomize_fly_items_johto, opt_randomize_fly_items_pokemon_league",
                 "inherit_codes": false
             },
             {
                 "name": "Fly Unlocks - ALL",
                 "img": "images/items/fly_items/fly_item.png",
-                "img_mods": "overlay|images/settings/overlays/all.png",
+                "img_mods": "overlay|images/overlays/all.png",
                 "codes": "opt_randomize_fly_items_kanto, opt_randomize_fly_items_johto, opt_randomize_fly_items_pokemon_league, opt_randomize_fly_items_mount_silver",
                 "inherit_codes": false
             }
@@ -775,3 +775,4 @@
         "codes": "fly_map_battle_frontier_itemunlock"
     }
 ]
+ 

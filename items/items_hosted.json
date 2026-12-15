@@ -130,64 +130,64 @@
         "name": "HM01 Cut",
         "type": "toggle",
         "img": "images/items/hm01_cut.png",
-        "img_mods": "@disabled,overlay|images/items/badge_overlays/hivebadge.png|@disabled",
-        "disabled_img_mods": "overlay|images/items/badge_overlays/hivebadge.png",
+        "img_mods": "@disabled,overlay|images/overlays/hivebadge.png|@disabled",
+        "disabled_img_mods": "overlay|images/overlays/hivebadge.png",
         "codes": "hm01cut_hosted"
     },
     {
         "name": "HM02 Fly",
         "type": "toggle",
         "img": "images/items/hm02_fly.png",
-        "img_mods": "@disabled,overlay|images/items/badge_overlays/stormbadge.png|@disabled",
-        "disabled_img_mods": "overlay|images/items/badge_overlays/stormbadge.png",
+        "img_mods": "@disabled,overlay|images/overlays/stormbadge.png|@disabled",
+        "disabled_img_mods": "overlay|images/overlays/stormbadge.png",
         "codes": "hm02fly_hosted"
     },
     {
         "name": "HM03 Surf",
         "type": "toggle",
         "img": "images/items/hm03_surf.png",
-        "img_mods": "@disabled,overlay|images/items/badge_overlays/fogbadge.png|@disabled",
-        "disabled_img_mods": "overlay|images/items/badge_overlays/fogbadge.png",
+        "img_mods": "@disabled,overlay|images/overlays/fogbadge.png|@disabled",
+        "disabled_img_mods": "overlay|images/overlays/fogbadge.png",
         "codes": "hm03surf_hosted"
     },
     {
         "name": "HM04 Strength",
         "type": "toggle",
         "img": "images/items/hm04_strength.png",
-        "img_mods": "@disabled,overlay|images/items/badge_overlays/plainbadge.png|@disabled",
-        "disabled_img_mods": "overlay|images/items/badge_overlays/plainbadge.png",
+        "img_mods": "@disabled,overlay|images/overlays/plainbadge.png|@disabled",
+        "disabled_img_mods": "overlay|images/overlays/plainbadge.png",
         "codes": "hm04strength_hosted"
     },
     {
         "name": "HM05 Whirlpool",
         "type": "toggle",
         "img": "images/items/hm05_whirlpool.png",
-        "img_mods": "@disabled,overlay|images/items/badge_overlays/glacierbadge.png|@disabled",
-        "disabled_img_mods": "overlay|images/items/badge_overlays/glacierbadge.png",
+        "img_mods": "@disabled,overlay|images/overlays/glacierbadge.png|@disabled",
+        "disabled_img_mods": "overlay|images/overlays/glacierbadge.png",
         "codes": "hm05whirlpool_hosted"
     },
     {
         "name": "HM06 Rock Smash",
         "type": "toggle",
         "img": "images/items/hm06_rocksmash.png",
-        "img_mods": "@disabled,overlay|images/items/badge_overlays/zephyrbadge.png|@disabled",
-        "disabled_img_mods": "overlay|images/items/badge_overlays/zephyrbadge.png",
+        "img_mods": "@disabled,overlay|images/overlays/zephyrbadge.png|@disabled",
+        "disabled_img_mods": "overlay|images/overlays/zephyrbadge.png",
         "codes": "hm06rocksmash_hosted"
     },
     {
         "name": "HM07 Waterfall",
         "type": "toggle",
         "img": "images/items/hm07_waterfall.png",
-        "img_mods": "@disabled,overlay|images/items/badge_overlays/risingbadge.png|@disabled",
-        "disabled_img_mods": "overlay|images/items/badge_overlays/risingbadge.png",
+        "img_mods": "@disabled,overlay|images/overlays/risingbadge.png|@disabled",
+        "disabled_img_mods": "overlay|images/overlays/risingbadge.png",
         "codes": "hm07waterfall_hosted"
     },
     {
         "name": "HM08 Rock Climb",
         "type": "toggle",
         "img": "images/items/hm08_rockclimb.png",
-        "img_mods": "@disabled,overlay|images/items/badge_overlays/earthbadge.png|@disabled",
-        "disabled_img_mods": "overlay|images/items/badge_overlays/earthbadge.png",
+        "img_mods": "@disabled,overlay|images/overlays/earthbadge.png|@disabled",
+        "disabled_img_mods": "overlay|images/overlays/earthbadge.png",
         "codes": "hm08rockclimb_hosted"
     },
     {
@@ -330,7 +330,7 @@
         "name": "Hoenn Sound",
         "type": "toggle",
         "img": "images/items/hoenn.png",
-        "img_mods": "overlay|images/items/overlays/sound.png",
+        "img_mods": "overlay|images/overlays/sound.png",
         "img_mods": "@disabled",
         "disabled_img_mods": "none",
         "codes": "hoennsound_hosted"
@@ -339,7 +339,7 @@
         "name": "Sinnoh Sound",
         "type": "toggle",
         "img": "images/items/sinnoh.png",
-        "img_mods": "overlay|images/items/overlays/sound.png",
+        "img_mods": "overlay|images/overlays/sound.png",
         "img_mods": "@disabled",
         "disabled_img_mods": "none",
         "codes": "sinnohsound_hosted"
