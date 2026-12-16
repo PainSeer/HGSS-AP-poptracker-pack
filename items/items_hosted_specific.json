@@ -11,8 +11,8 @@
         "name": "Pokedex 2",
         "type": "toggle",
         "img": "/images/items/pokedex.png",
-        "img_mods": "@disabled,overlay|images/overlays/base.png|@disabled",
-        "disabled_img_mods": "overlay|images/overlays/base.png",
+        "img_mods": "@disabled,overlay|images/overlays/nat.png|@disabled",
+        "disabled_img_mods": "overlay|images/overlays/nat.png",
         "codes": "pokedex_2_hosted"
     },
     {
