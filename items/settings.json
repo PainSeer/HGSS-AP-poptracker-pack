@@ -191,13 +191,14 @@
         "stages": [
             {
                 "name": "Randomize Fishing Rods - OFF",
-                "img": "images/settings/opt_rods_off.png",
+                "img": "images/settings/opt_rods.png",
+                "img_mods": "@disabled",
                 "codes": "opt_rods, opt_rods_off",
                 "inherit_codes": false
             },
             {
                 "name": "Randomize Fishing Rods - ON",
-                "img": "images/settings/opt_rods_on.png",
+                "img": "images/settings/opt_rods.png",
                 "codes": "opt_rods, opt_rods_on",
                 "inherit_codes": false
             }
@@ -212,7 +213,8 @@
         "stages": [
             {
                 "name": "Randomize Running Shoes - OFF",
-                "img": "images/settings/opt_runningshoes_off.png",
+                "img": "images/settings/opt_runningshoes.png",
+                "img_mods": "@disabled",
                 "codes": "opt_shoes, opt_shoes_off",
                 "inherit_codes": false
             },
@@ -233,13 +235,14 @@
         "stages": [
             {
                 "name": "Randomize Bicycle - OFF",
-                "img": "images/settings/opt_bicycle_off.png",
+                "img": "images/items/bicycle.png",
+                "img_mods": "@disabled",
                 "codes": "opt_bicycle, opt_bicycle_off",
                 "inherit_codes": false
             },
             {
                 "name": "Randomize Bicycle - ON",
-                "img": "images/settings/opt_bicycle_on.png",
+                "img": "images/items/bicycle.png",
                 "codes": "opt_bicycle, opt_bicycle_on",
                 "inherit_codes": false
             }
@@ -254,13 +257,14 @@
         "stages": [
             {
                 "name": "Randomize Pokedex - OFF",
-                "img": "images/settings/opt_pokedex_off.png",
+                "img": "images/items/pokedex.png",
+                "img_mods": "@disabled",
                 "codes": "opt_pokedex, opt_pokedex_off",
                 "inherit_codes": false
             },
             {
                 "name": "Randomize Pokedex - ON",
-                "img": "images/settings/opt_pokedex_on.png",
+                "img": "images/items/pokedex.png",
                 "codes": "opt_pokedex, opt_pokedex_on",
                 "inherit_codes": false
             }
@@ -275,13 +279,14 @@
         "stages": [
             {
                 "name": "Randomize Pokegear Cards - OFF",
-                "img": "images/settings/opt_pokegear_off.png",
+                "img": "images/settings/pokegear.png",
+                "img_mods": "@disabled",
                 "codes": "opt_pokegearcards, opt_pokegearcards_off",
                 "inherit_codes": false
             },
             {
                 "name": "Randomize Pokegear Cards - ON",
-                "img": "images/settings/opt_pokegear_on.png",
+                "img": "images/settings/pokegear.png",
                 "codes": "opt_pokegearcards, opt_pokegearcards_on",
                 "inherit_codes": false
             }
@@ -557,6 +562,8 @@
     {
         "name": "Dexsanity",
         "img": "/images/items/pokedex.png",
+        "img_mods": "overlay|/images/overlays/pokeball_tl.png",
+        "disabled_img_mods": "@disabled, overlay|/images/overlays/pokeball_tl.png|@disabled",
         "codes": "opt_dexsanity",
         "type": "consumable",
         "min_quantity": 0,
