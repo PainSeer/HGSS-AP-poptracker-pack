@@ -257,7 +257,7 @@ end
 
 function evolve_friendship()
     if has("evomethod_happiness_on") then
-        return AccessibilityLevel.Normal
+		return math.max(Tracker:FindObjectForCode("@virt_beauty").AccessibilityLevel, AccessibilityLevel.SequenceBreak)
     else
         return AccessibilityLevel.SequenceBreak
     end

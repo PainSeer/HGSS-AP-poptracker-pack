@@ -3634,17 +3634,11 @@
         "name": "virt_beauty",
         "access_rules": [
             "@goldenrod_tunnel_b1f",
-            "@pallet"
+            "@pallet_town_blues_house_1f"
         ]
     },
     {
         "name": "virt_dex",
-        "access_rules": [
-            ""
-        ]
-    },
-    {
-        "name": "virt_fly",
         "access_rules": [
             ""
         ]
