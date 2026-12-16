@@ -2392,8 +2392,8 @@
             },
             {
                 "name": "Running Shoes from Guide Gent",
-                "chest_unopened_img": "/images/gifts/oldman_closed.png",
-                "chest_opened_img": "/images/gifts/oldman_opened.png",
+                "chest_unopened_img": "/images/gifts/old_man_closed.png",
+                "chest_opened_img": "/images/gifts/old_man_opened.png",
                 "access_rules": [
                     "@cherrygrove"
                 ],
@@ -2402,8 +2402,8 @@
             },
             {
                 "name": "Map Card from Guide Gent",
-                "chest_unopened_img": "/images/gifts/oldman_closed.png",
-                "chest_opened_img": "/images/gifts/oldman_opened.png",
+                "chest_unopened_img": "/images/gifts/old_man_closed.png",
+                "chest_opened_img": "/images/gifts/old_man_opened.png",
                 "access_rules": [
                     "@cherrygrove"
                 ],
@@ -4338,8 +4338,8 @@
             },
             {
                 "name": "Bike Shop - Gift from Man",
-				"chest_unopened_img": "/images/gifts/balding_man_closed.png",
-                "chest_opened_img": "/images/gifts/balding_man_opened.png",
+				"chest_unopened_img": "/images/gifts/pokefan_m_closed.png",
+                "chest_opened_img": "/images/gifts/pokefan_m_opened.png",
                 "access_rules": [
                     "@goldenrod_bike_shop"
                 ],
@@ -6401,8 +6401,8 @@
             },
             {
                 "name": "RageCandyBar from Salesman",
-				"chest_unopened_img": "/images/gifts/balding_man_closed.png",
-                "chest_opened_img": "/images/gifts/balding_man_opened.png",
+				"chest_unopened_img": "/images/gifts/pokefan_m_closed.png",
+                "chest_opened_img": "/images/gifts/pokefan_m_opened.png",
                 "access_rules": [
                     "@mahogany"
                 ],
@@ -8617,8 +8617,8 @@
             },
             {
                 "name": "Elm's Lab - Gift from Assistant after Obtaining Starter",
-                "chest_unopened_img": "/images/gifts/elmsaide_closed.png",
-                "chest_opened_img": "/images/gifts/elmsaide_opened.png",
+                "chest_unopened_img": "/images/gifts/scientist_closed.png",
+                "chest_opened_img": "/images/gifts/scientist_opened.png",
                 "access_rules": [
                     "@new_bark_elms_lab_1f"
                 ],
@@ -12249,8 +12249,8 @@
         "sections": [
             {
                 "name": "Southeast Gatehouse - Gift from Lab Assistant",
-				"chest_unopened_img": "/images/gifts/elmsaide_closed.png",
-                "chest_opened_img": "/images/gifts/elmsaide_opened.png",
+				"chest_unopened_img": "/images/gifts/scientist_closed.png",
+                "chest_opened_img": "/images/gifts/scientist_opened.png",
                 "access_rules": [
                     "@route_2_southeast_gatehouse"
                 ],
@@ -14552,8 +14552,8 @@
         "sections": [
             {
                 "name": "Bribe from Celebrity",
-				"chest_unopened_img": "/images/gifts/school_girl_closed.png",
-                "chest_opened_img": "/images/gifts/school_girl_opened.png",
+				"chest_unopened_img": "/images/gifts/lass_closed.png",
+                "chest_opened_img": "/images/gifts/lass_opened.png",
                 "access_rules": [
                     "@route_28_house"
                 ],
@@ -15121,8 +15121,8 @@
             },
             {
                 "name": "Gift from Mr. Apricorn",
-				"chest_unopened_img": "/images/gifts/balding_man_closed.png",
-                "chest_opened_img": "/images/gifts/balding_man_opened.png",
+				"chest_unopened_img": "/images/gifts/pokefan_m_closed.png",
+                "chest_opened_img": "/images/gifts/pokefan_m_opened.png",
                 "access_rules": [
                     "@route_30"
                 ],
@@ -15569,8 +15569,8 @@
         "sections": [
             {
                 "name": "Miracle Seed from Man",
-				"chest_unopened_img": "/images/gifts/balding_man_closed.png",
-                "chest_opened_img": "/images/gifts/balding_man_opened.png",
+				"chest_unopened_img": "/images/gifts/pokefan_m_closed.png",
+                "chest_opened_img": "/images/gifts/pokefan_m_opened.png",
                 "access_rules": [
                     "@route_32_north, zephyrbadge, event_get_togepi_egg"
                 ],
@@ -15726,8 +15726,8 @@
             },
             {
                 "name": "Gift from Frieda",
-				"chest_unopened_img": "/images/gifts/school_girl_closed.png",
-                "chest_opened_img": "/images/gifts/school_girl_opened.png",
+				"chest_unopened_img": "/images/gifts/lass_closed.png",
+                "chest_opened_img": "/images/gifts/lass_opened.png",
                 "access_rules": [
                     "@route_32"
                 ],
@@ -16730,8 +16730,8 @@
             },
             {
                 "name": "Berry Pots from Lass",
-				"chest_unopened_img": "/images/gifts/school_girl_closed.png",
-                "chest_opened_img": "/images/gifts/school_girl_opened.png",
+				"chest_unopened_img": "/images/gifts/lass_closed.png",
+                "chest_opened_img": "/images/gifts/lass_opened.png",
                 "access_rules": [
                     "@route_36_southwest, squirtbottle"
                 ],
@@ -16742,8 +16742,8 @@
             },
             {
                 "name": "Oran Berries from Lass",
-				"chest_unopened_img": "/images/gifts/school_girl_closed.png",
-                "chest_opened_img": "/images/gifts/school_girl_opened.png",
+				"chest_unopened_img": "/images/gifts/lass_closed.png",
+                "chest_opened_img": "/images/gifts/lass_opened.png",
                 "access_rules": [
                     "@route_36_southwest, squirtbottle"
                 ],
@@ -16764,8 +16764,8 @@
             },
             {
                 "name": "Pecha Berries from Lass",
-				"chest_unopened_img": "/images/gifts/school_girl_closed.png",
-                "chest_opened_img": "/images/gifts/school_girl_opened.png",
+				"chest_unopened_img": "/images/gifts/lass_closed.png",
+                "chest_opened_img": "/images/gifts/lass_opened.png",
                 "access_rules": [
                     "@route_36_southwest, squirtbottle"
                 ],
@@ -21560,8 +21560,8 @@
             },
             {
                 "name": "Item from Copycat after Returning Lost Item",
-				"chest_unopened_img": "/images/gifts/school_girl_closed.png",
-                "chest_opened_img": "/images/gifts/school_girl_opened.png",
+				"chest_unopened_img": "/images/gifts/lass_closed.png",
+                "chest_opened_img": "/images/gifts/lass_opened.png",
                 "access_rules": [
                     "@saffron_copycat_house_2f, event_hear_about_missing_doll, lostitem"
                 ],
@@ -23470,8 +23470,8 @@
             },
             {
                 "name": "Gift from Man for RageCandyBar",
-				"chest_unopened_img": "/images/gifts/balding_man_closed.png",
-                "chest_opened_img": "/images/gifts/balding_man_opened.png",
+				"chest_unopened_img": "/images/gifts/pokefan_m_closed.png",
+                "chest_opened_img": "/images/gifts/pokefan_m_opened.png",
                 "access_rules": [
                     "@route_5_underground_path, ragecandybar"
                 ],
@@ -24190,8 +24190,8 @@
             },
             {
                 "name": "Item from Man East of Mart",
-				"chest_unopened_img": "/images/gifts/balding_man_closed.png",
-                "chest_opened_img": "/images/gifts/balding_man_opened.png",
+				"chest_unopened_img": "/images/gifts/pokefan_m_closed.png",
+                "chest_opened_img": "/images/gifts/pokefan_m_opened.png",
                 "access_rules": [
                     "@vermilion, $kanto_badges_req|8"
                 ],
