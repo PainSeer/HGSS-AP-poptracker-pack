@@ -417,8 +417,8 @@
         "sections": [
             {
                 "name": "Meet Ho-Oh at the top of Bell Tower first!",
-                "chest_unopened_img": "/images/events/meet_ho_oh.png",
-                "chest_opened_img": "/images/events/meet_ho_oh.png",
+                "chest_unopened_img": "/images/trainertips/ho_oh.png",
+                "chest_opened_img": "/images/trainertips/ho_oh.png",
                 "access_rules": [
                     "{}"
                 ],
@@ -429,8 +429,8 @@
             },
             {
                 "name": "Meet Lugia in the Whirl Islands first!",
-                "chest_unopened_img": "/images/events/meet_lugia.png",
-                "chest_opened_img": "/images/events/meet_lugia.png",
+                "chest_unopened_img": "/images/trainertips/lugia.png",
+                "chest_opened_img": "/images/trainertips/lugia.png",
                 "access_rules": [
                     "{}"
                 ],
