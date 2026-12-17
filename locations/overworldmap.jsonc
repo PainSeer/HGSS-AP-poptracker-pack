@@ -215,7 +215,6 @@
                 "chest_opened_img": "/images/items/fly_items/fly_item_collected.png",
                 "access_rules": [
                     "@battle_frontier",
-					"@viridian_pokecenter_1f"
                 ],
                 "visibility_rules": [
                     "show_items, opt_randomize_fly_items_johto"
@@ -25052,8 +25051,16 @@
                 "item_count": 1
             },
             {
-                "name": "Viridian Trainer House B1F - First Visit",
-				"ref": "Battle Frontier/Gatehouse - First Visit"
+                "name": "Trainer House B1F - First Visit",
+                "chest_unopened_img": "/images/items/fly_items/fly_item.png",
+                "chest_opened_img": "/images/items/fly_items/fly_item_collected.png",
+                "access_rules": [
+                    "@viridian_trainer_house_b1f",
+                ],
+                "visibility_rules": [
+                    "show_items, opt_randomize_fly_items_johto"
+                ],
+                "item_count": 1
             },
             {
                 "name": "Hidden Item in East Flower Patch",
