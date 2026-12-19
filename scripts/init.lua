@@ -31,6 +31,8 @@ Tracker:AddMaps("maps/ilexforest_mossy.json")
 Tracker:AddMaps("maps/icepath1f_icy.json")
 Tracker:AddMaps("maps/pokedex.json")
 Tracker:AddMaps("maps/route19_landslide.json")
+Tracker:AddMaps("maps/route10_n_mf.json")
+Tracker:AddMaps("maps/ruinsofalph_mf.json")
 
 -- Layout
 Tracker:AddLayouts("layouts/settings_popup.json")

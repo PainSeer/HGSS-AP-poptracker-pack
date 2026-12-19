@@ -140,6 +140,20 @@ function toggle_icyrock()
     end
 end
 
+function toggle_magneticfield()
+    if has("opt_magnetic_field_johto") then
+        Tracker:AddMaps("maps/ruinsofalph_mf.json")
+    else
+        Tracker:AddMaps("maps/ruinsofalph.json")
+    end    
+
+    if has("opt_magnetic_field_kanto") then
+        Tracker:AddMaps("maps/route10_n_mf.json")
+    else 
+        Tracker:AddMaps("maps/route10_n.json")
+    end
+end
+
 function toggle_route19()
     if has("event_defeat_blaine") then
         Tracker:AddMaps("maps/route19_open.json")

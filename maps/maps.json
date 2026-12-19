@@ -558,12 +558,6 @@
         "img": "images/maps/route9_w.png"
     },
     {
-        "name": "route10_n",
-        "location_size": 14,
-        "location_border_thickness": 2,
-        "img": "images/maps/route10_n.png"
-    },
-    {
         "name": "route10_s",
         "location_size": 14,
         "location_border_thickness": 2,
@@ -964,12 +958,6 @@
         "location_size": 14,
         "location_border_thickness": 2,
         "img": "images/maps/route48.png"
-    },
-    {
-        "name": "ruinsofalph",
-        "location_size": 14,
-        "location_border_thickness": 2,
-        "img": "images/maps/ruinsofalph.png"
     },
     {
         "name": "ruinsofalphkabutoroom",
