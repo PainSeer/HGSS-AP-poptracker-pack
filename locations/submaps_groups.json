@@ -172,7 +172,7 @@
                 {"name": "Beat the Radio Quiz (Event)", "ref": "Goldenrod Radio Tower/1F - Beat the Radio Quiz (Event)"}
                 ]
             }, 
-            {"name": "Kurt's House", "map_locations": [{"map": "azaleatown", "x": 248 , "y": 96}], "sections": [
+            {"name": "Kurt's House", "map_locations": [{"map": "azaleatown", "x": 248 , "y": 96}, {"map": "kurtshouse", "x": 69 , "y": 68}], "sections": [
                 {"name": "Meet Kurt (Event)", "ref": "Azalea Town/Kurt's House - Meet Kurt (Event)"},
                 {"name": "Fast Ball from Kurt", "ref": "Azalea Town/Kurt's House - Fast Ball from Kurt"}
                 ]
@@ -182,7 +182,7 @@
                 {"name": "Gift after Man's Scary Story", "ref": "Celadon City/Condominiums 4F - Gift after Man's Scary Story"}
                 ]
             },
-            {"name": "Power Plant", "map_locations": [{"map": "route10_n", "x": 248 , "y": 400}], "sections": [
+            {"name": "Power Plant", "map_locations": [{"map": "route10_n", "x": 248 , "y": 400}, {"map": "powerplant", "x": 223 , "y": 118}], "sections": [
                 {"name": "Learn about the Robbery from the Plant Manager (Event)", "ref": "Route 10 North/Power Plant - Learn about the Robbery from the Plant Manager (Event)"},
                 {"name": "Restore Power to Kanto (Event)", "ref": "Route 10 North/Power Plant - Restore Power to Kanto (Event)"},
                 {"name": "Gift from Manager", "ref": "Route 10 North/Power Plant - Gift from Manager"}
@@ -350,7 +350,7 @@
                 {"name": "Iron Plate from Captain", "ref": "S.S. Aqua/1F Captain's Cabin - Iron Plate from Captain"}
                 ]
             }, 
-            {"name": "Copycat's House", "map_locations": [{"map": "saffroncity", "x": 280 , "y": 416}], "sections": [
+            {"name": "Copycat's House", "map_locations": [{"map": "saffroncity", "x": 280 , "y": 416}, {"map": "copycatshouse", "x": 300 , "y": 110}], "sections": [
                 {"name": "Hear about the Missing Doll (Event)", "ref": "Saffron City/Hear about the Missing Doll (Event)"},
                 {"name": "Item from Copycat after Returning Lost Item", "ref": "Saffron City/Item from Copycat after Returning Lost Item"},
                 {"name": "Item from Copycat after Returning Lost Item\u200b", "ref": "Saffron City/Item from Copycat after Returning Lost Item\u200b"}
