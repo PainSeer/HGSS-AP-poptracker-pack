@@ -400,6 +400,24 @@
                   "lakeofragedry"
                 ]
               }
+            },
+            {
+              "title": "Fishing Guru's House",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "lakeofragefishingguruhouse"
+                ]
+              }
+            },
+            {
+              "title": "Rear House",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "lakeofragerearhouse"
+                ]
+              }
             }
           ]
         }

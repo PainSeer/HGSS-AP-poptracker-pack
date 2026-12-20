@@ -34,6 +34,15 @@
                   "route2_s"
                 ]
               }
+            },
+            {
+              "title": "Side House",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "route2sidehouse"
+                ]
+              }
             }
           ]
         }
@@ -93,9 +102,26 @@
       {
         "title": "Route 5",
         "content": {
-          "type": "map",
-          "maps": [
-            "route5"
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "Route",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "route5"
+                ]
+              }
+            },
+            {
+              "title": "Route 5 House",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "route5house"
+                ]
+              }
+            }
           ]
         }
       },
@@ -174,6 +200,15 @@
                   "route10_s"
                 ]
               }
+            },
+            {
+              "title": "Power Plant",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "powerplant"
+                ]
+              }
             }
           ]
         }
@@ -207,6 +242,15 @@
                 "type": "map",
                 "maps": [
                   "route12_s"
+                ]
+              }
+            },
+            {
+              "title": "Fishing Guru's House",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "route12fishingguruhouse"
                 ]
               }
             }

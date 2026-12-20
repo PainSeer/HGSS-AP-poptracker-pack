@@ -1505,5 +1505,227 @@
         "location_border_thickness": 2,
         "img": "images/maps/oakslab.png"
     },
+    {
+        "name": "goldenrodbikeshop",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/goldenrodbikeshop.png"
+    },
+    {
+        "name": "goldenrodflowershop",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/goldenrodflowershop.png"
+    },
+{
+        "name": "kurtshouse",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/kurtshouse.png"
+    },
+    {
+        "name": "charcoalkiln",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/charcoalkiln.png"
+    },
+    {
+        "name": "pharmacy",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/pharmacy.png"
+    },
+    {
+        "name": "mrpokemonshouse",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/mrpokemonshouse.png"
+    },
+    {
+        "name": "trainerhouse1f",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/trainerhouse1f.png"
+    },
+    {
+        "name": "trainerhouseb1f",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/trainerhouseb1f.png"
+    },
+    {
+        "name": "pokemonfanclub",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/pokemonfanclub.png"
+    },
+    {
+        "name": "celadondepartmentstore1f",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/celadondepartmentstore1f.png"
+    },
+    {
+        "name": "celadondepartmentstore2f",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/celadondepartmentstore2f.png"
+    },
+    {
+        "name": "celadondepartmentstore3f",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/celadondepartmentstore3f.png"
+    },
+    {
+        "name": "celadondepartmentstore4f",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/celadondepartmentstore4f.png"
+    },
+    {
+        "name": "celadondepartmentstore5f",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/celadondepartmentstore5f.png"
+    },
+    {
+        "name": "celadondepartmentstore6f",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/celadondepartmentstore6f.png"
+    },
+    {
+        "name": "celadoncondominiums1f",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/celadoncondominiums1f.png"
+    },
+    {
+        "name": "celadoncondominiums2f",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/celadoncondominiums2f.png"
+    },
+    {
+        "name": "celadoncondominiums3f",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/celadoncondominiums3f.png"
+    },
+    {
+        "name": "celadoncondominiumsrooftop",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/celadoncondominiumsrooftop.png"
+    },
+    {
+        "name": "celadoncondominiumsrooftoproom",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/celadoncondominiumsrooftoproom.png"
+    },
+    {
+        "name": "copycatshouse",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/copycatshouse.png"
+    },
+    {
+        "name": "daycare",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/daycare.png"
+    },
+    {
+        "name": "dowsingmachinehouse",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/dowsingmachinehouse.png"
+    },
+    {
+        "name": "lakeofragerearhouse",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/lakeofragerearhouse.png"
+    },
+    {
+        "name": "lakeofragefishingguruhouse",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/lakeofragefishingguruhouse.png"
+    },
+    {
+        "name": "olivinefishingguruhouse",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/olivinefishingguruhouse.png"
+    },
+    {
+        "name": "route12fishingguruhouse",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/route12fishingguruhouse.png"
+    },
+    {
+        "name": "lavenderradiotower",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/lavenderradiotower.png"
+    },
+    {
+        "name": "mrapricornshouse",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/mrapricornshouse.png"
+    },
+    {
+        "name": "mrpsychicshouse",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/mrpsychicshouse.png"
+    },
+    {
+        "name": "pokemonfanclub",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/pokemonfanclub.png"
+    },
+    {
+        "name": "powerplant",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/powerplant.png"
+    },
+    {
+        "name": "route2sidehouse",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/route2sidehouse.png"
+    },
+    {
+        "name": "route5house",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/route5house.png"
+    },
+    {
+        "name": "route27house",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/route27house.png"
+    },
+    {
+        "name": "route28house",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/route28house.png"
+    },
+    {
+        "name": "silphco",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/silphco.png"
+    }
 ]
 

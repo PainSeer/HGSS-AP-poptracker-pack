@@ -50,6 +50,32 @@
                   "viridiangym"
                 ]
               }
+            },
+            {
+              "title": "Trainer House",
+              "content": {
+                "type": "tabbed",
+                "tabs": [
+                  {
+                    "title": "1F",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "trainerhouse1f"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "B1F",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "trainerhouseb1f"
+                      ]
+                    }
+                  }
+                ]
+              }
             }
           ]
         }
@@ -128,7 +154,16 @@
                   "vermiliongym"
                 ]
               }
-            }            
+            },
+            {
+              "title": "Pokemon Fan Club",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "pokemonfanclub"
+                ]
+              }
+            },
           ]
         }
       },
@@ -154,7 +189,122 @@
                   "celadongym"
                 ]
               }
-            }
+            },
+            {
+              "title": "Dept. Store",
+              "content": {
+                "type": "tabbed",
+                "tabs": [
+                  {
+                    "title": "1F",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "celadondepartmentstore1f"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "2F",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "celadondepartmentstore2f"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "3F",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "celadondepartmentstore3f"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "4F",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "celadondepartmentstore4f"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "5F",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "celadondepartmentstore5f"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "6F",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "celadondepartmentstore6f"
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "title": "Condominiums",
+              "content": {
+                "type": "tabbed",
+                "tabs": [
+                  {
+                    "title": "1F",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "celadoncondominiums1f"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "2F",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "celadoncondominiums2f"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "3F",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "celadoncondominiums3f"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Rooftop",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "celadoncondominiumsrooftop"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Rooftop Room",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "celadoncondominiumsrooftoproom"
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
           ]
         }
       },
@@ -180,6 +330,33 @@
                   "saffrongym"
                 ]
               }
+            },
+            {
+              "title": "Silph Co.",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "silphco"
+                ]
+              }
+            },
+            {
+              "title": "Copy Cat's House",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "copycatshouse"
+                ]
+              }
+            },
+            {
+              "title": "Mr. Psychic's House",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "mrpsychicshouse"
+                ]
+              }
             }
           ]
         }
@@ -187,9 +364,26 @@
       {
         "title": "Lavender Town",
         "content": {
-          "type": "map",
-          "maps": [
-            "lavendertown"
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "Town",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "lavendertown"
+                ]
+              }
+            },
+            {
+              "title": "Radio Tower",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "lavenderradiotower"
+                ]
+              }
+            }
           ]
         }
       },

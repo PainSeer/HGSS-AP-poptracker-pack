@@ -123,6 +123,24 @@
               }
             },
             {
+              "title": "Kurt's House",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "kurtshouse"
+                ]
+              }
+            },
+            {
+              "title": "Charcoal Kiln",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "charcoalkiln"
+                ]
+              }
+            },
+            {
               "title": "Slowpoke Well",
               "content": {
                 "type": "tabbed",
@@ -180,6 +198,24 @@
                 "type": "map",
                 "maps": [
                   "goldenrodgym"
+                ]
+              }
+            },
+            {
+              "title": "Bike Shop",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "goldenrodbikeshop"
+                ]
+              }
+            },
+            {
+              "title": "Flower Shop",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "goldenrodflowershop"
                 ]
               }
             },
@@ -387,6 +423,15 @@
               }
             },
             {
+              "title": "Dowsing Machine House",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "dowsingmachinehouse"
+                ]
+              }
+            },
+            {
               "title": "Burned Tower",
               "content": {
                 "type": "tabbed",
@@ -555,6 +600,15 @@
               }
             },
             {
+              "title": "Fishing Guru's House",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "olivinefishingguruhouse"
+                ]
+              }
+            },
+            {
               "title": "Lighthouse",
               "content": {
                 "type": "tabbed",
@@ -648,6 +702,15 @@
                 "type": "map",
                 "maps": [
                   "cianwoodgym"
+                ]
+              }
+            },
+            {
+              "title": "Pharmacy",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "pharmacy"
                 ]
               }
             },

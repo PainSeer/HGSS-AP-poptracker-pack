@@ -61,6 +61,15 @@
                   "route27_e"
                 ]
               }
+            },
+            {
+              "title": "Route 27 House",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "route27house"
+                ]
+              }
             }
           ]
         }
@@ -68,9 +77,26 @@
       {
         "title": "Route 28",
         "content": {
-          "type": "map",
-          "maps": [
-            "route28"
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "Route",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "route28"
+                ]
+              }
+            },
+            {
+              "title": "Celebrity House",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "route28house"
+                ]
+              }
+            }
           ]
         }
       },
@@ -120,6 +146,24 @@
                 "type": "map",
                 "maps": [
                   "route30_s"
+                ]
+              }
+            },
+            {
+              "title": "Mr. Apricorn's House",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "mrapricornshouse"
+                ]
+              }
+            },
+            {
+              "title": "Mr. Pokemon's House",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "mrpokemonshouse"
                 ]
               }
             }
@@ -199,6 +243,15 @@
                 "type": "map",
                 "maps": [
                   "route34_s"
+                ]
+              }
+            },
+            {
+              "title": "Daycare",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "daycare"
                 ]
               }
             }
