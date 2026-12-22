@@ -344,6 +344,12 @@ function searchMon()
 
         Tracker:FindObjectForCode("search_ID_result").CurrentStage = dexID
         
+        if dexID ~= 0 then
+            IGNORE_RESET = true
+            Tracker:FindObjectForCode("search_reset").CurrentStage = 1
+            IGNORE_RESET = false
+        end
+        
         local locations = POKEMON_TO_LOCATIONS[dexID]
         
         if not locations then
@@ -430,6 +436,7 @@ function searchPichu()
 end
 
 function searchReset()
+    if IGNORE_RESET then return end 
     searchSpecificMon(000)
     Tracker:FindObjectForCode("search_reset").CurrentStage = 0
     if Tracker:FindObjectForCode("opt_dexsanity").AcquiredCount == 0 then
