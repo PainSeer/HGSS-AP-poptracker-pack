@@ -347,6 +347,7 @@ function searchMon()
         if dexID ~= 0 then
             IGNORE_RESET = true
             Tracker:FindObjectForCode("search_reset").CurrentStage = 1
+			Tracker:UiHint("ActivateTab", "Overworld")
             IGNORE_RESET = false
         end
         
