@@ -347,6 +347,7 @@ function searchMon()
         if dexID ~= 0 then
             IGNORE_RESET = true
             Tracker:FindObjectForCode("search_reset").CurrentStage = 1
+			Tracker:UiHint("ActivateTab", "Overworld")
             IGNORE_RESET = false
         end
         
@@ -361,6 +362,8 @@ function searchMon()
                 print("The Pokemon with the ID "..dexID.." cannot be caught in the wild!")
                 Tracker:FindObjectForCode("go").CurrentStage = 0
                 Tracker:FindObjectForCode("no_wild_encounters_found").Active = true
+				Tracker:UiHint("ActivateTab", "")
+				Tracker:UiHint("ActivateTab", "No Wilds")
                 return
             end
         end

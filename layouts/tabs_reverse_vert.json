@@ -35,14 +35,31 @@
                                     }
                                 },
                                 {
-                                    "title": "",
-                                    "content": {
-                                        "type": "map",
-                                        "maps": [
-                                            "Credits"
-                                        ]
-                                    }
-                                }
+								"title": "",
+								"content": {
+									"type": "tabbed",
+									"tabs": [
+										{
+											"title": "No Wilds",
+											"content": {
+											"type": "map",
+											"maps": [
+											"nowilds"
+											]
+										}
+									},
+									{
+											"title": "Credits",
+											"content": {
+											"type": "map",
+											"maps": [
+											"credits"
+											]
+										}
+									}
+								]
+							}
+							}
                             ]
                         },
                         {

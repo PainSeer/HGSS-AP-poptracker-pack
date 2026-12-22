@@ -1,9 +1,15 @@
 [
     {
-        "name": "Credits",
+        "name": "credits",
         "location_size": 14,
         "location_border_thickness": 1,
         "img": "images/credits.png"
+    },
+	    {
+        "name": "nowilds",
+        "location_size": 14,
+        "location_border_thickness": 1,
+        "img": "images/errors/nowilds.png"
     },
     {
         "name": "johtokanto",
