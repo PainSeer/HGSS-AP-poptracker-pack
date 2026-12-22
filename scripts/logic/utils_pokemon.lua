@@ -440,6 +440,9 @@ end
 
 function searchReset()
     if IGNORE_RESET then return end 
+	if has("no_wild_encounters_found") then
+		Tracker:UiHint("ActivateTab", "Overworld")
+	end
     searchSpecificMon(000)
     Tracker:FindObjectForCode("search_reset").CurrentStage = 0
     if Tracker:FindObjectForCode("opt_dexsanity").AcquiredCount == 0 then
