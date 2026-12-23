@@ -166,28 +166,49 @@
                 {"name": "Exp. Share from Mr. Pokemon", "ref": "Route 30/Mr. Pokemon's House - Exp. Share from Mr. Pokemon"}
                 ]
             }, 
+			{"name": "Mr. Pokemon", "map_locations": [{"map": "mrpokemonshouse", "x": 87 , "y": 85}], "sections": [
+                {"name": "Get Mystery Egg (Event)", "ref": "Route 30/Mr. Pokemon's House - Get Mystery Egg (Event)"},
+                {"name": "Exp. Share from Mr. Pokemon", "ref": "Route 30/Mr. Pokemon's House - Exp. Share from Mr. Pokemon"}
+                ]
+            },
+			{"name": "Oak\u200b", "map_locations": [{"map": "mrpokemonshouse", "x": 135 , "y": 109}], "sections": [
+                {"name": "Pokedex from Prof. Oak", "ref": "Route 30/Mr. Pokemon's House - Pokedex from Prof. Oak"},
+                {"name": "Pokedex from Prof. Oak\u200b", "ref": "Route 30/Mr. Pokemon's House - Pokedex from Prof. Oak\u200b"}
+                ]
+            },
             {"name": "Radio Quiz", "map_locations": [{"map": "goldenrodradiotower1f", "x": 214 , "y": 168}], "sections": [
                 {"name": "Radio Card", "ref": "Goldenrod Radio Tower/1F - Radio Card"},
                 {"name": "Radio Card\u200b", "ref": "Goldenrod Radio Tower/1F - Radio Card\u200b"},
                 {"name": "Beat the Radio Quiz (Event)", "ref": "Goldenrod Radio Tower/1F - Beat the Radio Quiz (Event)"}
                 ]
             }, 
-            {"name": "Kurt's House", "map_locations": [{"map": "azaleatown", "x": 248 , "y": 96}, {"map": "kurtshouse", "x": 69 , "y": 68}], "sections": [
+            {"name": "Kurt's House", "map_locations": [{"map": "azaleatown", "x": 248 , "y": 96}], "sections": [
                 {"name": "Meet Kurt (Event)", "ref": "Azalea Town/Kurt's House - Meet Kurt (Event)"},
                 {"name": "Fast Ball from Kurt", "ref": "Azalea Town/Kurt's House - Fast Ball from Kurt"}
                 ]
-            }, 
+            },
+			{"name": "Kurt", "map_locations": [{"map": "kurtshouse", "x": 69 , "y": 68}], "sections": [
+                {"name": "Meet Kurt (Event)", "ref": "Azalea Town/Kurt's House - Meet Kurt (Event)"},
+                {"name": "Fast Ball from Kurt", "ref": "Azalea Town/Kurt's House - Fast Ball from Kurt"}
+                ]
+            },
             {"name": "Celadon Condominiums", "map_locations": [{"map": "celadoncity", "x": 552 , "y": 210}], "sections": [
                 {"name": "GB Sounds from Sound Designer", "ref": "Celadon City/Condominiums 3F - GB Sounds from Sound Designer"},
                 {"name": "Gift after Man's Scary Story", "ref": "Celadon City/Condominiums 4F - Gift after Man's Scary Story"}
                 ]
             },
-            {"name": "Power Plant", "map_locations": [{"map": "route10_n", "x": 248 , "y": 400}, {"map": "powerplant", "x": 223 , "y": 118}], "sections": [
+            {"name": "Power Plant", "map_locations": [{"map": "route10_n", "x": 248 , "y": 400}], "sections": [
                 {"name": "Learn about the Robbery from the Plant Manager (Event)", "ref": "Route 10 North/Power Plant - Learn about the Robbery from the Plant Manager (Event)"},
                 {"name": "Restore Power to Kanto (Event)", "ref": "Route 10 North/Power Plant - Restore Power to Kanto (Event)"},
                 {"name": "Gift from Manager", "ref": "Route 10 North/Power Plant - Gift from Manager"}
                 ]
-            }, 
+            },
+			{"name": "Power Plant Manager", "map_locations": [{"map": "powerplant", "x": 223 , "y": 118}], "sections": [
+                {"name": "Learn about the Robbery from the Plant Manager (Event)", "ref": "Route 10 North/Power Plant - Learn about the Robbery from the Plant Manager (Event)"},
+                {"name": "Restore Power to Kanto (Event)", "ref": "Route 10 North/Power Plant - Restore Power to Kanto (Event)"},
+                {"name": "Gift from Manager", "ref": "Route 10 North/Power Plant - Gift from Manager"}
+                ]
+            },
             {"name": "Oak's Lab", "map_locations": [{"map": "pallettown", "x": 344 , "y": 320}], "sections": [
                 {"name": "Talk to Oak to unlock Mt. Silver (Event)", "ref": "Pallet Town/Oak's Lab - Talk to Oak to unlock Mt. Silver (Event)"},
                 {"name": "Reward from Prof. Oak for Collecting Badges", "ref": "Pallet Town/Oak's Lab - Reward from Prof. Oak for Collecting Badges"},
