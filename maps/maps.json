@@ -1732,6 +1732,930 @@
         "location_size": 14,
         "location_border_thickness": 2,
         "img": "images/maps/silphco.png"
+    },
+    {
+        "name": "elmslab2f",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/elmslab2f.png"
+    },
+    {
+        "name": "playershouse1f",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/playershouse1f.png"
+    },
+    {
+        "name": "playershouse2f",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/playershouse2f.png"
+    },
+    {
+        "name": "rivalshouse1f",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/rivalshouse1f.png"
+    },
+    {
+        "name": "rivalshouse2f",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/rivalshouse2f.png"
+    },
+    {
+        "name": "newbarksouthwesthouse",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/newbarktownsouthwesthouse.png"
+    },
+    {
+        "name": "route46gate",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/route46gate.png"
+    },
+    {
+        "name": "cherrygrovecenter1f",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/cherrygrovecenter1f.png"
+    },
+    {
+        "name": "cherrygrovemart",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/cherrygrovemart.png"
+    },
+    {
+        "name": "cherrygrovesouthwesthouse",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/cherrygrovesouthwesthouse.png"
+    },
+    {
+        "name": "cherrygrovesoutheasthouse",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/cherrygrovesoutheasthouse.png"
+    },
+    {
+        "name": "guidegentshouse",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/guidegentshouse.png"
+    },
+    {
+        "name": "route31gate",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/route31gate.png"
+    },
+    {
+        "name": "violetcenter1f",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/violetcenter1f.png"
+    },
+    {
+        "name": "centerb1f",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/b1f.png"
+    },
+    {
+        "name": "violetmart",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/violetmart.png"
+    },
+    {
+        "name": "violetnorthwesthouse",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/violetnorthwesthouse.png"
+    },
+    {
+        "name": "violetsouthhouse",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/violetsouthhouse.png"
+    },
+    {
+        "name": "violetschool",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/violetschool.png"
+    },
+    {
+        "name": "route36violetgate",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/route36violetgate.png"
+    },
+    {
+        "name": "route36alphgate",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/route36alphgate.png"
+    },
+    {
+        "name": "route36parkgate",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/gate_h.png"
+    },
+    {
+        "name": "route32center1f",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/route32center1f.png"
+    },
+    {
+        "name": "route32alphgate",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/route32alphgate.png"
+    },
+    {
+        "name": "azaleailexgate",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/azaleailexgate.png"
+    },
+    {
+        "name": "azaleacenter1f",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/azaleacenter1f.png"
+    },
+    {
+        "name": "azaleamart",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/azaleamart.png"
+    },
+    {
+        "name": "route34ilexgate",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/route34ilexgate.png"
+    },
+    {
+        "name": "route35goldenrodgate",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/route35goldenrodgate.png"
+    },
+    {
+        "name": "route35parkgate",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/route35parkgate.png"
+    },
+        {
+        "name": "goldenrodgamecorner",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/goldenrodgamecorner.png"
+    },
+    {
+        "name": "goldenrodcenter1f",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/goldenrodcenter1f.png"
+    },
+    {
+        "name": "goldenrodmagnettrain1f",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/goldenrodmagnettrain1f.png"
+    },
+    {
+        "name": "goldenrodbillshouse",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/goldenrodbillshouse.png"
+    },
+    {
+        "name": "goldenrodfriendshipchecker",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/goldenrodfriendshipchecker.png"
+    },
+    {
+        "name": "goldenrodnamerater",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/namerater.png"
+    },
+    {
+        "name": "goldenrodnortheasthouse",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/goldenrodnortheasthouse.png"
+    },
+    {
+        "name": "globalterminal1f",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/globalterminal1f.png"
+    },
+    {
+        "name": "globalterminal2f",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/globalterminal2f.png"
+    },
+    {
+        "name": "globalterminal3f",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/globalterminal3f.png"
+    },
+    {
+        "name": "pokeathlondomeinterior",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/pokeathlondomeinterior.png"
+    },
+    {
+        "name": "ruinsofalphresearchcenter",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/ruinsofalphresearchcenter.png"
+    },
+    {
+        "name": "ecruteakcenter1f",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/ecruteakcenter1f.png"
+    },
+    {
+        "name": "ecruteakmart",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/ecruteakmart.png"
+    },
+    {
+        "name": "belltowerbarrierstation",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/belltowerbarrierstation.png"
+    },
+    {
+        "name": "belltowerbarrierstationcorridor",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/belltowerbarrierstationcorridor.png"
+    },
+    {
+        "name": "ecruteaksouthwesthouse",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/ecruteaksouthwesthouse.png"
+    },
+    {
+        "name": "route38gate",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/gate_h.png"
+    },
+    {
+        "name": "olivinecafe",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/olivinecafe.png"
+    },
+    {
+        "name": "olivineportinterior",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/olivineportinterior.png"
+    },
+    {
+        "name": "olivinecenter1f",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/olivinecenter1f.png"
+    },
+    {
+        "name": "olivinemart",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/olivinemart.png"
+    },
+    {
+        "name": "olivinenortheasthouse",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/olivinenortheasthouse.png"
+    },
+    {
+        "name": "olivinenortthhouse",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/olivinenortthhouse.png"
+    },
+    {
+        "name": "frontieraccessgate",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/gate_v.png"
+    },
+    {
+        "name": "frontieraccessmart",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/frontieraccessmart.png"
+    },
+    {
+        "name": "frontieraccesscenter1f",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/frontieraccesscenter1f.png"
+    },
+    {
+        "name": "frontieraccessmovetutor",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/frontieraccessmovetutor.png"
+    },
+    {
+        "name": "battlefrontiergate",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/battlefrontiergate.png"
+    },
+    {
+        "name": "battlefrontier",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/battlefrontier.png"
+    },
+        {
+        "name": "cianwoodkirkshouse",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/cianwoodkirkshouse.png"
+    },
+    {
+        "name": "cianwoodcameronshouse",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/cianwoodcameronshouse.png"
+    },
+    {
+        "name": "cianwoodcentralhouse",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/cianwoodcentralhouse.png"
+    },
+    {
+        "name": "cianwoodnorthhouse",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/cianwoodnorthhouse.png"
+    },
+    {
+        "name": "cianwoodcenter1f",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/cianwoodcenter1f.png"
+    },
+    {
+        "name": "embeddedtower_r",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/embeddedtower_r.png"
+    },
+    {
+        "name": "embeddedtower_g",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/embeddedtower_g.png"
+    },
+    {
+        "name": "embeddedtower_k",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/embeddedtower_k.png"
+    },
+    {
+        "name": "sinjohruins",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/sinjohruins.png"
+    },
+    {
+        "name": "sinjohruinscabin",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/sinjohruinscabin.png"
+    },
+    {
+        "name": "sinjohruinsmystristage",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/sinjohruinsmystristage.png"
+    },
+    {
+        "name": "safarizonecenter1f",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/safarizonecenter1f.png"
+    },
+    {
+        "name": "safarizoneinterior",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/safarizoneinterior.png"
+    },
+    {
+        "name": "route42gate",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/gate_h.png"
+    },
+    {
+        "name": "route43gate",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/route43gate.png"
+    },
+    {
+        "name": "route43midwaygate",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/route43midwaygate.png"
+    },
+    {
+        "name": "mahoganycenter1f",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/mahoganycenter1f.png"
+    },
+    {
+        "name": "mahoganyeasthouse",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/mahoganyeasthouse.png"
+    },
+    {
+        "name": "blackthorncenter1f",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/blackthorncenter1f.png"
+    },
+    {
+        "name": "blackthornmart",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/blackthornmart.png"
+    },
+    {
+        "name": "blackthornwesthouse",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/blackthornwesthouse.png"
+    },
+    {
+        "name": "blackthorneasthouse",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/blackthorneasthouse.png"
+    },
+    {
+        "name": "blackthornmovetutor",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/blackthornmovetutor.png"
+    },
+    {
+        "name": "route26northhouse",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/route26northhouse.png"
+    },
+    {
+        "name": "route26southhouse",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/route26southhouse.png"
+    },
+    {
+        "name": "mtsilvercenter1f",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/mtsilvercenter1f.png"
+    },
+    {
+        "name": "tohjofallssecretcave",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/tohjofallssecretcave.png"
+    },
+    {
+        "name": "pokemonleagueentrance",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/pokemonleagueentrance.png"
+    },
+    {
+        "name": "willsroom",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/willsroom.png"
+    },
+    {
+        "name": "kogasroom",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/kogasroom.png"
+    },
+        {
+        "name": "brunosroom",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/brunosroom.png"
+    },
+    {
+        "name": "karensroom",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/karensroom.png"
+    },
+    {
+        "name": "lancesroom",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/lancesroom.png"
+    },
+    {
+        "name": "redshouse1f",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/redshouse1f.png"
+    },
+    {
+        "name": "redshouse2f",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/redshouse2f.png"
+    },
+    {
+        "name": "blueshouse1f",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/blueshouse1f.png"
+    },
+    {
+        "name": "blueshouse2f",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/blueshouse2f.png"
+    },
+    {
+        "name": "route1gate",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/gate_v.png"
+    },
+    {
+        "name": "viridiancenter1f",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/viridiancenter1f.png"
+    },
+    {
+        "name": "viridianmart",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/viridianmart.png"
+    },
+    {
+        "name": "viridiancentralhouse",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/viridiancentralhouse.png"
+    },
+    {
+        "name": "route2sidegate",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/route2sidegate.png"
+    },
+    {
+        "name": "route2southgate",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/gate_v.png"
+    },
+    {
+        "name": "route2northgate",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/gate_v.png"
+    },
+    {
+        "name": "pewtercenter1f",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/pewtercenter1f.png"
+    },
+    {
+        "name": "museumofscience",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/museumofscience.png"
+    },
+    {
+        "name": "pewtermart",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/pewtermart.png"
+    },
+    {
+        "name": "pewtersouthwesthouse",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/pewtersouthwesthouse.png"
+    },
+    {
+        "name": "pewternortheasthouse",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/pewternortheasthouse.png"
+    },
+    {
+        "name": "route3center1f",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/route3center1f.png"
+    },
+    {
+        "name": "mtmoonsquareshop",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/mtmoonsquareshop.png"
+    },
+    {
+        "name": "ceruleancenter1f",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/ceruleancenter1f.png"
+    },
+    {
+        "name": "ceruleanmart",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/ceruleanmart.png"
+    },
+    {
+        "name": "ceruleanbikemaniac",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/ceruleanbikemaniac.png"
+    },
+    {
+        "name": "ceruleannorthhouse",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/ceruleannorthhouse.png"
+    },
+    {
+        "name": "ceruleanwesthouse",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/ceruleanwesthouse.png"
+    },
+    {
+        "name": "ceruleaneasthouse",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/ceruleaneasthouse.png"
+    },
+    {
+        "name": "route5gate",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/gate_v.png"
+    },
+    {
+        "name": "route6gate",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/gate_v.png"
+    },
+    {
+        "name": "vermilionportinterior",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/vermilionportinterior.png"
+    },
+        {
+        "name": "vermilionmart",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/vermilionmart.png"
+    },
+    {
+        "name": "vermilioncenter1f",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/vermilioncenter1f.png"
+    },
+    {
+        "name": "vermilionfishingdudeshouse",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/vermilionfishingdudeshouse.png"
+    },
+    {
+        "name": "verminioncentralhouse",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/verminioncentralhouse.png"
+    },
+    {
+        "name": "vermilionsouthhouse",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/vermilionsouthhouse.png"
+    },
+    {
+        "name": "route11gate",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/gate_h.png"
+    },
+    {
+        "name": "route10center1f",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/route10center1f.png"
+    },
+    {
+        "name": "lavendercenter1f",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/lavendercenter1f.png"
+    },
+    {
+        "name": "lavendermart",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/lavendermart.png"
+    },
+    {
+        "name": "volunteerpokemonhouse",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/volunteerpokemonhouse.png"
+    },
+    {
+        "name": "lavendernamerater",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/namerater.png"
+    },
+    {
+        "name": "houseofmemories",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/houseofmemories.png"
+    },
+    {
+        "name": "lavendersouthwesthouse",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/lavendersouthwesthouse.png"
+    },
+    {
+        "name": "route15gate",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/gate_h.png"
+    },
+    {
+        "name": "route19gate",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/gate_v.png"
+    },
+    {
+        "name": "fuchsiasouthwesthouse",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/fuchsiasouthwesthouse.png"
+    },
+    {
+        "name": "fuchsiamart",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/fuchsiamart.png"
+    },
+    {
+        "name": "palparkinterior",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/palparkinterior.png"
+    },
+    {
+        "name": "route18gate",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/gate_h.png"
+    },
+    {
+        "name": "fuchsiacenter1f",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/fuchsiacenter1f.png"
+    },
+    {
+        "name": "fuchsiawardenshouse",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/fuchsiawardenshouse.png"
+    },
+    {
+        "name": "route16gate",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/gate_h.png"
+    },
+    {
+        "name": "route16house",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/route16house.png"
+    },
+    {
+        "name": "celadongamecorner",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/celadongamecorner.png"
+    },
+    {
+        "name": "celadonprizecorner",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/celadonprizecorner.png"
+    },
+    {
+        "name": "celadonrestaurant",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/celadonrestaurant.png"
+    },
+    {
+        "name": "celadoncenter1f",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/celadoncenter1f.png"
+    },
+    {
+        "name": "saffroncenter1f",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/saffroncenter1f.png"
+    },
+    {
+        "name": "saffrondojo",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/saffrondojo.png"
+    },
+    {
+        "name": "saffronmagnettrain1f",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/saffronmagnettrain1f.png"
+    },
+        {
+        "name": "rotomroom",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/rotomroom.png"
+    },
+    {
+        "name": "route7gate",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/gate_h.png"
+    },
+    {
+        "name": "route8gate",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/gate_h.png"
+    },
+    {
+        "name": "cinnabarcenter1f",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/.png"
     }
 ]
 
