@@ -2655,7 +2655,13 @@
         "name": "cinnabarcenter1f",
         "location_size": 14,
         "location_border_thickness": 2,
-        "img": "images/maps/.png"
+        "img": "images/maps/cinnabarcenter1f.png"
+    },
+    {
+        "name": "saffronmart",
+        "location_size": 14,
+        "location_border_thickness": 2,
+        "img": "images/maps/saffronmart.png"
     }
 ]
 
