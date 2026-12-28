@@ -281,7 +281,7 @@
                 {"name": "Gyarados' Red Scale\u200b", "ref": "Lake of Rage/Gyarados' Red Scale\u200b"}
                 ]
             }, 
-            {"name": "Route 35 Gatehouse", "map_locations": [{"map": "goldenrodcity", "x": 864 , "y": 62}, {"map": "route35", "x": 112 , "y": 1000}, , {"map": "route35goldenrodgate", "x": 14 , "y": 130}], "sections": [
+            {"name": "Route 35 Gatehouse", "map_locations": [{"map": "goldenrodcity", "x": 864 , "y": 62}, {"map": "route35", "x": 112 , "y": 1000}, {"map": "route35goldenrodgate", "x": 14 , "y": 130}], "sections": [
                 {"name": "Gate to Goldenrod City - Get Kenya (Event)", "ref": "Route 35/Gate to Goldenrod City - Get Kenya (Event)"},
                 {"name": "Gate to Goldenrod City - Gift from Guard after Delivering Kenya", "ref": "Route 35/Gate to Goldenrod City - Gift from Guard after Delivering Kenya"}
                 ]
