@@ -9604,7 +9604,7 @@
         ]
     },
     {
-        "name": "Pokeathlon Dome",
+        "name": "Pokéathlon Dome",
         "chest_unopened_img": "/images/locations/ball.png",
         "chest_opened_img": "/images/locations/ballopened.png",
         "sections": [
@@ -9667,7 +9667,7 @@
         ]
     },
     {
-        "name": "Pokemon Center Basement",
+        "name": "Pokémon Center Basement",
         "chest_unopened_img": "/images/locations/ball.png",
         "chest_opened_img": "/images/locations/ballopened.png",
         "sections": [
@@ -9706,7 +9706,7 @@
         ]
     },
     {
-        "name": "Pokemon League",
+        "name": "Pokémon League",
         "sections": [
             {
                 "name": "Entrance - Rival",

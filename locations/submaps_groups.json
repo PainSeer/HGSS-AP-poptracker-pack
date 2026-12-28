@@ -2,19 +2,59 @@
     {
         "name": "Submap-Groups",
         "children": [
-            {"name": "Pokemon League", "map_locations": [{"map": "indigoplateau", "x": 264 , "y": 128}], "sections": [
-                {"name": "Rival", "ref": "Pokemon League/Entrance - Rival"},
-                {"name": "Elite Four Will", "ref": "Pokemon League/Elite Four Will"},
-                {"name": "Elite Four Koga", "ref": "Pokemon League/Elite Four Koga"},
-                {"name": "Elite Four Bruno", "ref": "Pokemon League/Elite Four Bruno"},
-                {"name": "Elite Four Karen", "ref": "Pokemon League/Elite Four Karen"},
-                {"name": "Champion Lance", "ref": "Pokemon League/Champion Lance"},
-                {"name": "Become Champion (Event)", "ref": "Pokemon League/Become Champion (Event)"},
-                {"name": "Elite Four Will Rematch", "ref": "Pokemon League/Elite Four Will Rematch"},
-                {"name": "Elite Four Koga Rematch", "ref": "Pokemon League/Elite Four Koga Rematch"},
-                {"name": "Elite Four Bruno Rematch", "ref": "Pokemon League/Elite Four Bruno Rematch"},
-                {"name": "Elite Four Karen Rematch", "ref": "Pokemon League/Elite Four Karen Rematch"},
-                {"name": "Champion Lance Rematch", "ref": "Pokemon League/Champion Lance Rematch"}
+            {"name": "Pokémon League", "map_locations": [{"map": "indigoplateau", "x": 264 , "y": 128}], "sections": [
+                {"name": "Rival", "ref": "Pokémon League/Entrance - Rival"},
+                {"name": "Elite Four Will", "ref": "Pokémon League/Elite Four Will"},
+                {"name": "Elite Four Koga", "ref": "Pokémon League/Elite Four Koga"},
+                {"name": "Elite Four Bruno", "ref": "Pokémon League/Elite Four Bruno"},
+                {"name": "Elite Four Karen", "ref": "Pokémon League/Elite Four Karen"},
+                {"name": "Champion Lance", "ref": "Pokémon League/Champion Lance"},
+                {"name": "Become Champion (Event)", "ref": "Pokémon League/Become Champion (Event)"},
+                {"name": "Elite Four Will Rematch", "ref": "Pokémon League/Elite Four Will Rematch"},
+                {"name": "Elite Four Koga Rematch", "ref": "Pokémon League/Elite Four Koga Rematch"},
+                {"name": "Elite Four Bruno Rematch", "ref": "Pokémon League/Elite Four Bruno Rematch"},
+                {"name": "Elite Four Karen Rematch", "ref": "Pokémon League/Elite Four Karen Rematch"},
+                {"name": "Champion Lance Rematch", "ref": "Pokémon League/Champion Lance Rematch"}
+                ]
+            },
+            {"name": "Elite Four", "map_locations": [{"map": "pokemonleagueentrance", "x": 174 , "y": 48}], "sections": [
+                {"name": "Elite Four Will", "ref": "Pokémon League/Elite Four Will"},
+                {"name": "Elite Four Koga", "ref": "Pokémon League/Elite Four Koga"},
+                {"name": "Elite Four Bruno", "ref": "Pokémon League/Elite Four Bruno"},
+                {"name": "Elite Four Karen", "ref": "Pokémon League/Elite Four Karen"},
+                {"name": "Champion Lance", "ref": "Pokémon League/Champion Lance"},
+                {"name": "Become Champion (Event)", "ref": "Pokémon League/Become Champion (Event)"},
+                {"name": "Elite Four Will Rematch", "ref": "Pokémon League/Elite Four Will Rematch"},
+                {"name": "Elite Four Koga Rematch", "ref": "Pokémon League/Elite Four Koga Rematch"},
+                {"name": "Elite Four Bruno Rematch", "ref": "Pokémon League/Elite Four Bruno Rematch"},
+                {"name": "Elite Four Karen Rematch", "ref": "Pokémon League/Elite Four Karen Rematch"},
+                {"name": "Champion Lance Rematch", "ref": "Pokémon League/Champion Lance Rematch"}
+                ]
+            },
+            {"name": "Elite Four Will", "map_locations": [{"map": "willsroom", "x": 125 , "y": 232}], "sections": [
+                {"name": "Elite Four Will", "ref": "Pokémon League/Elite Four Will"},
+                {"name": "Elite Four Will Rematch", "ref": "Pokémon League/Elite Four Will Rematch"}
+                ]
+            },
+            {"name": "Elite Four Koga", "map_locations": [{"map": "kogasroom", "x": 164 , "y": 284}], "sections": [
+                {"name": "Elite Four Koga", "ref": "Pokémon League/Elite Four Koga"},
+                {"name": "Elite Four Koga Rematch", "ref": "Pokémon League/Elite Four Koga Rematch"}
+                ]
+            },
+            {"name": "Elite Four Bruno", "map_locations": [{"map": "brunosroom", "x": 151 , "y": 244}], "sections": [
+                {"name": "Elite Four Bruno", "ref": "Pokémon League/Elite Four Bruno"},
+                {"name": "Elite Four Bruno Rematch", "ref": "Pokémon League/Elite Four Bruno Rematch"},
+                ]
+            },
+            {"name": "Elite Four Karen", "map_locations": [{"map": "karensroom", "x": 146 , "y": 236}], "sections": [
+                {"name": "Elite Four Karen", "ref": "Pokémon League/Elite Four Karen"},
+                {"name": "Elite Four Karen Rematch", "ref": "Pokémon League/Elite Four Karen Rematch"},
+                ]
+            },
+            {"name": "Champion Lance", "map_locations": [{"map": "lancesroom", "x": 192 , "y": 236}], "sections": [
+                {"name": "Champion Lance", "ref": "Pokémon League/Champion Lance"},
+                {"name": "Become Champion (Event)", "ref": "Pokémon League/Become Champion (Event)"},
+                {"name": "Champion Lance Rematch", "ref": "Pokémon League/Champion Lance Rematch"}
                 ]
             },
             {"name": "Morty", "map_locations": [{"map": "ecruteakgym", "x": 80 , "y": 68}], "sections": [
@@ -241,7 +281,7 @@
                 {"name": "Gyarados' Red Scale\u200b", "ref": "Lake of Rage/Gyarados' Red Scale\u200b"}
                 ]
             }, 
-            {"name": "Route 35 Gatehouse", "map_locations": [{"map": "goldenrodcity", "x": 864 , "y": 62}, {"map": "route35", "x": 112 , "y": 1000}], "sections": [
+            {"name": "Route 35 Gatehouse", "map_locations": [{"map": "goldenrodcity", "x": 864 , "y": 62}, {"map": "route35", "x": 112 , "y": 1000}, , {"map": "route35goldenrodgate", "x": 14 , "y": 130}], "sections": [
                 {"name": "Gate to Goldenrod City - Get Kenya (Event)", "ref": "Route 35/Gate to Goldenrod City - Get Kenya (Event)"},
                 {"name": "Gate to Goldenrod City - Gift from Guard after Delivering Kenya", "ref": "Route 35/Gate to Goldenrod City - Gift from Guard after Delivering Kenya"}
                 ]
@@ -845,7 +885,7 @@
                 {"name": "Hidden Item to Left of Northeast Trees", "ref": "Ilex Forest/Hidden Item to Left of Northeast Trees"}
                 ]
             },
-            {"name": "National Park", "map_locations": [{"map": "route35", "x": 176 , "y": 83}, {"map": "route36", "x": 8 , "y": 250}, {"map": "pokeathlondome", "x": 608 , "y": 710}], "sections": [
+            {"name": "National Park", "map_locations": [{"map": "route35", "x": 176 , "y": 83}, {"map": "route36", "x": 8 , "y": 250}, {"map": "route35parkgate", "x": 400 , "y": 30}], "sections": [
                 {"name": "Hidden Item Between Small Fountain and Flower Bed", "ref": "National Park/Hidden Item Between Small Fountain and Flower Bed"},
                 {"name": "Gift from Lady on Bench", "ref": "National Park/Gift from Lady on Bench"},
                 {"name": "Pokefan Beverly", "ref": "National Park/Pokefan Beverly"},
@@ -859,10 +899,10 @@
                 {"name": "Hidden Item Behind Fence West Side", "ref": "National Park/Hidden Item Behind Fence West Side"}
                 ]
             },
-            {"name": "Pokeathlon Dome", "map_locations": [{"map": "route35", "x": 128 , "y": 83}, {"map": "nationalpark", "x": 256 , "y": 1267}], "sections": [
-                {"name": "First Visit", "ref": "Pokeathlon Dome/Building - First Visit"},
-                {"name": "Hidden Item East of Dome", "ref": "Pokeathlon Dome/Hidden Item East of Dome"},
-                {"name": "Hidden Item on South Grass Plot", "ref": "Pokeathlon Dome/Hidden Item on South Grass Plot"}
+            {"name": "Pokéathlon Dome", "map_locations": [{"map": "route35", "x": 128 , "y": 83}, {"map": "route35parkgate", "x": 64 , "y": 30}], "sections": [
+                {"name": "First Visit", "ref": "Pokéathlon Dome/Building - First Visit"},
+                {"name": "Hidden Item East of Dome", "ref": "Pokéathlon Dome/Hidden Item East of Dome"},
+                {"name": "Hidden Item on South Grass Plot", "ref": "Pokéathlon Dome/Hidden Item on South Grass Plot"}
                 ]
             }, 
             {"name": "Radio Tower", "map_locations": [{"map": "goldenrodcity", "x": 600 , "y": 448}], "sections": [

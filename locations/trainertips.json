@@ -47,6 +47,14 @@
 				"orientation": "south"
             },
             {
+                "map": "route43gate",
+                "x": 40,
+                "y": 48,
+                "size": 16,
+                "shape": "triangle",
+				"orientation": "south"
+            },
+            {
                 "map": "mahoganytown",
                 "x": 208,
                 "y": 62,
