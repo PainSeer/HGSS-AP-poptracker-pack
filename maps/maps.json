@@ -1809,7 +1809,7 @@
         "name": "route31gate",
         "location_size": 14,
         "location_border_thickness": 2,
-        "img": "images/maps/route31gate.png"
+        "img": "images/maps/gate_h.png"
     },
     {
         "name": "violetcenter1f",
@@ -1821,7 +1821,7 @@
         "name": "centerb1f",
         "location_size": 14,
         "location_border_thickness": 2,
-        "img": "images/maps/b1f.png"
+        "img": "images/maps/centerb1f.png"
     },
     {
         "name": "violetmart",
@@ -2052,10 +2052,10 @@
         "img": "images/maps/olivinenortheasthouse.png"
     },
     {
-        "name": "olivinenortthhouse",
+        "name": "olivinenorthhouse",
         "location_size": 14,
         "location_border_thickness": 2,
-        "img": "images/maps/olivinenortthhouse.png"
+        "img": "images/maps/olivinenorthhouse.png"
     },
     {
         "name": "frontieraccessgate",
@@ -2472,10 +2472,10 @@
         "img": "images/maps/vermilionfishingdudeshouse.png"
     },
     {
-        "name": "verminioncentralhouse",
+        "name": "vermilioncentralhouse",
         "location_size": 14,
         "location_border_thickness": 2,
-        "img": "images/maps/verminioncentralhouse.png"
+        "img": "images/maps/vermilioncentralhouse.png"
     },
     {
         "name": "vermilionsouthhouse",

@@ -20,11 +20,89 @@
             {
               "title": "Elm's Lab",
               "content": {
-                "type": "map",
-                "maps": [
-                  "elmslab"
+                "type": "tabbed",
+                "tabs": [
+                    {
+                        "title": "Lab",
+                        "content": {
+                        "type": "map",
+                        "maps": [
+                        "elmslab"
+                            ]
+                        }
+                    },
+                    {
+                        "title": "2F",
+                        "content": {
+                        "type": "map",
+                        "maps": [
+                        "elmslab2f"
+                            ]
+                        }
+                    }
                 ]
               }
+            },
+            {
+              "title": "Player's House",
+              "content": {
+                "type": "tabbed",
+                "tabs": [
+                    {
+                        "title": "1F",
+                        "content": {
+                        "type": "map",
+                        "maps": [
+                        "playershouse1f"
+                            ]
+                        }
+                    },
+                    {
+                        "title": "2F",
+                        "content": {
+                        "type": "map",
+                        "maps": [
+                        "playershouse2f"
+                            ]
+                        }
+                    }
+                ]
+              }
+            },
+            {
+              "title": "Rival's House",
+              "content": {
+                "type": "tabbed",
+                "tabs": [
+                    {
+                        "title": "1F",
+                        "content": {
+                        "type": "map",
+                        "maps": [
+                        "rivalshouse1f"
+                            ]
+                        }
+                    },
+                    {
+                        "title": "2F",
+                        "content": {
+                        "type": "map",
+                        "maps": [
+                        "rivalshouse2f"
+                            ]
+                        }
+                    }
+                ]
+              }
+            },
+            {
+                "title": "SW House",
+                "content": {
+                "type": "map",
+                "maps": [
+                "newbarksouthwesthouse"
+                    ]
+                }
             }
           ]
         }
@@ -32,9 +110,79 @@
       {
         "title": "Cherrygrove City",
         "content": {
-          "type": "map",
-          "maps": [
-            "cherrygrovecity"
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "City",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "cherrygrovecity"
+                ]
+              }
+            },
+            {
+              "title": "Pokémon Center",
+              "content": {
+                "type": "tabbed",
+                "tabs": [
+                    {
+                        "title": "1F",
+                        "content": {
+                        "type": "map",
+                        "maps": [
+                        "cherrygrovecenter1f"
+                            ]
+                        }
+                    },
+                    {
+                        "title": "B1F",
+                        "content": {
+                        "type": "map",
+                        "maps": [
+                        "centerb1f"
+                            ]
+                        }
+                    }
+                ]
+              }
+            },
+            {
+              "title": "Mart",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "cherrygrovemart"
+                ]
+              }
+            },
+            {
+              "title": "SW House",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "cherrygrovesouthwesthouse"
+                ]
+              }
+            },
+            {
+              "title": "SE House",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "cherrygrovesoutheasthouse"
+                ]
+              }
+            },
+            {
+              "title": "Guide Gent's House",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "guidegentshouse"
+                ]
+              }
+            }
           ]
         }
       },
@@ -53,11 +201,73 @@
               }
             },
             {
+              "title": "Pokémon Center",
+              "content": {
+                "type": "tabbed",
+                "tabs": [
+                    {
+                        "title": "1F",
+                        "content": {
+                        "type": "map",
+                        "maps": [
+                        "violetcenter1f"
+                            ]
+                        }
+                    },
+                    {
+                        "title": "B1F",
+                        "content": {
+                        "type": "map",
+                        "maps": [
+                        "centerb1f"
+                            ]
+                        }
+                    }
+                ]
+              }
+            },
+            {
               "title": "Gym",
               "content": {
                 "type": "map",
                 "maps": [
                   "violetgym"
+                ]
+              }
+            },
+            {
+              "title": "Mart",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "violetmart"
+                ]
+              }
+            },
+            {
+              "title": "School",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "violetschool"
+                ]
+              }
+            },
+            {
+              "title": "NW House",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "violetnorthwesthouse"
+                ]
+              }
+            },
+            {
+              "title": "South House",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "violetsouthhouse"
                 ]
               }
             },
@@ -114,11 +324,46 @@
               }
             },
             {
+              "title": "Pokémon Center",
+              "content": {
+                "type": "tabbed",
+                "tabs": [
+                    {
+                        "title": "1F",
+                        "content": {
+                        "type": "map",
+                        "maps": [
+                        "azaleacenter1f"
+                            ]
+                        }
+                    },
+                    {
+                        "title": "B1F",
+                        "content": {
+                        "type": "map",
+                        "maps": [
+                        "centerb1f"
+                            ]
+                        }
+                    }
+                ]
+              }
+            },
+            {
               "title": "Gym",
               "content": {
                 "type": "map",
                 "maps": [
                   "azaleagym"
+                ]
+              }
+            },
+            {
+              "title": "Mart",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "azaleamart"
                 ]
               }
             },
@@ -193,6 +438,32 @@
               }
             },
             {
+              "title": "Pokémon Center",
+              "content": {
+                "type": "tabbed",
+                "tabs": [
+                    {
+                        "title": "1F",
+                        "content": {
+                        "type": "map",
+                        "maps": [
+                        "goldenrodcenter1f"
+                            ]
+                        }
+                    },
+                    {
+                        "title": "B1F",
+                        "content": {
+                        "type": "map",
+                        "maps": [
+                        "centerb1f"
+                            ]
+                        }
+                    }
+                ]
+              }
+            },
+            {
               "title": "Gym",
               "content": {
                 "type": "map",
@@ -216,6 +487,95 @@
                 "type": "map",
                 "maps": [
                   "goldenrodflowershop"
+                ]
+              }
+            },
+            {
+              "title": "Magnet Train",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "goldenrodmagnettrain1f"
+                ]
+              }
+            },
+            {
+              "title": "Bill's House",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "goldenrodbillshouse"
+                ]
+              }
+            },
+            {
+              "title": "Game Corner",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "goldenrodgamecorner"
+                ]
+              }
+            },
+            {
+              "title": "Friendship Checker",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "goldenrodfriendshipchecker"
+                ]
+              }
+            },
+            {
+              "title": "Name Rater",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "goldenrodnamerater"
+                ]
+              }
+            },
+            {
+              "title": "NE House",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "goldenrodnortheasthouse"
+                ]
+              }
+            },
+            {
+              "title": "Global Terminal",
+              "content": {
+                "type": "tabbed",
+                "tabs": [
+                  {
+                    "title": "1F",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "globalterminal1f"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "2F",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "globalterminal2f"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "3F",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "globalterminal3f"
+                      ]
+                    }
+                  }
                 ]
               }
             },
@@ -405,11 +765,46 @@
               }
             },
             {
+              "title": "Pokémon Center",
+              "content": {
+                "type": "tabbed",
+                "tabs": [
+                    {
+                        "title": "1F",
+                        "content": {
+                        "type": "map",
+                        "maps": [
+                        "ecruteakcenter1f"
+                            ]
+                        }
+                    },
+                    {
+                        "title": "B1F",
+                        "content": {
+                        "type": "map",
+                        "maps": [
+                        "centerb1f"
+                            ]
+                        }
+                    }
+                ]
+              }
+            },
+            {
               "title": "Gym",
               "content": {
                 "type": "map",
                 "maps": [
                   "ecruteakgym"
+                ]
+              }
+            },
+            {
+              "title": "Mart",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "ecruteakmart"
                 ]
               }
             },
@@ -428,6 +823,15 @@
                 "type": "map",
                 "maps": [
                   "dowsingmachinehouse"
+                ]
+              }
+            },
+            {
+              "title": "SW House",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "ecruteaksouthwesthouse"
                 ]
               }
             },
@@ -462,6 +866,24 @@
               "content": {
                 "type": "tabbed",
                 "tabs": [
+                  {
+                    "title": "Barrier Station",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "belltowerbarrierstation"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Station Corridor",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "belltowerbarrierstationcorridor"
+                      ]
+                    }
+                  },
                   {
                     "title": "Bellchime Trail",
                     "content": {
@@ -591,6 +1013,32 @@
               }
             },
             {
+              "title": "Pokémon Center",
+              "content": {
+                "type": "tabbed",
+                "tabs": [
+                    {
+                        "title": "1F",
+                        "content": {
+                        "type": "map",
+                        "maps": [
+                        "olivinecenter1f"
+                            ]
+                        }
+                    },
+                    {
+                        "title": "B1F",
+                        "content": {
+                        "type": "map",
+                        "maps": [
+                        "centerb1f"
+                            ]
+                        }
+                    }
+                ]
+              }
+            },
+            {
               "title": "Gym",
               "content": {
                 "type": "map",
@@ -600,11 +1048,47 @@
               }
             },
             {
+              "title": "Mart",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "olivinemart"
+                ]
+              }
+            },
+            {
+              "title": "Cafe",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "olivinecafe"
+                ]
+              }
+            },
+            {
               "title": "Fishing Guru's House",
               "content": {
                 "type": "map",
                 "maps": [
                   "olivinefishingguruhouse"
+                ]
+              }
+            },
+            {
+              "title": "North House",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "olivinenorthhouse"
+                ]
+              }
+            },
+            {
+              "title": "NE House",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "olivinenortheasthouse"
                 ]
               }
             },
@@ -678,6 +1162,15 @@
                   }
                 ]
               }
+            },
+            {
+              "title": "Port",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "olivineportinterior"
+                ]
+              }
             }
           ]
         }
@@ -697,6 +1190,32 @@
               }
             },
             {
+              "title": "Pokémon Center",
+              "content": {
+                "type": "tabbed",
+                "tabs": [
+                    {
+                        "title": "1F",
+                        "content": {
+                        "type": "map",
+                        "maps": [
+                        "cianwoodcenter1f"
+                            ]
+                        }
+                    },
+                    {
+                        "title": "B1F",
+                        "content": {
+                        "type": "map",
+                        "maps": [
+                        "centerb1f"
+                            ]
+                        }
+                    }
+                ]
+              }
+            },
+            {
               "title": "Gym",
               "content": {
                 "type": "map",
@@ -711,6 +1230,42 @@
                 "type": "map",
                 "maps": [
                   "pharmacy"
+                ]
+              }
+            },
+            {
+              "title": "Kirk's House",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "cianwoodkirkshouse"
+                ]
+              }
+            },
+            {
+              "title": "Cameron's House",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "cianwoodcameronshouse"
+                ]
+              }
+            },
+            {
+              "title": "Central House",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "cianwoodcentralhouse"
+                ]
+              }
+            },
+            {
+              "title": "North House",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "cianwoodnorthhouse"
                 ]
               }
             },
@@ -737,6 +1292,32 @@
                 "type": "map",
                 "maps": [
                   "mahoganytown"
+                ]
+              }
+            },
+            {
+              "title": "Pokémon Center",
+              "content": {
+                "type": "tabbed",
+                "tabs": [
+                    {
+                        "title": "1F",
+                        "content": {
+                        "type": "map",
+                        "maps": [
+                        "mahoganycenter1f"
+                            ]
+                        }
+                    },
+                    {
+                        "title": "B1F",
+                        "content": {
+                        "type": "map",
+                        "maps": [
+                        "centerb1f"
+                            ]
+                        }
+                    }
                 ]
               }
             },
@@ -792,7 +1373,16 @@
                   }
                 ]
               }
-            }
+            },
+            {
+              "title": "East House",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "mahoganyeasthouse"
+                ]
+              }
+            },
           ]
         }
       },
@@ -807,6 +1397,32 @@
                 "type": "map",
                 "maps": [
                   "blackthorncity"
+                ]
+              }
+            },
+            {
+              "title": "Pokémon Center",
+              "content": {
+                "type": "tabbed",
+                "tabs": [
+                    {
+                        "title": "1F",
+                        "content": {
+                        "type": "map",
+                        "maps": [
+                        "blackthorncenter1f"
+                            ]
+                        }
+                    },
+                    {
+                        "title": "B1F",
+                        "content": {
+                        "type": "map",
+                        "maps": [
+                        "centerb1f"
+                            ]
+                        }
+                    }
                 ]
               }
             },
@@ -844,6 +1460,42 @@
                   }
                 ]
               }
+            },
+            {
+              "title": "Mart",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "blackthornmart"
+                ]
+              }
+            },
+            {
+              "title": "Move Tutor",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "blackthornmovetutor"
+                ]
+              }
+            },
+            {
+              "title": "West House",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "blackthornwesthouse"
+                ]
+              }
+            },
+            {
+              "title": "East House",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "blackthorneasthouse"
+                ]
+              }
             }
           ]
         }
@@ -851,30 +1503,247 @@
       {
         "title": "Indigo Plateau",
         "content": {
-          "type": "map",
-          "maps": [
-            "indigoplateau"
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "Outside",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "indigoplateau"
+                ]
+              }
+            },
+            {
+              "title": "Entrance",
+              "content": {
+                "type": "tabbed",
+                "tabs": [
+                    {
+                        "title": "1F",
+                        "content": {
+                        "type": "map",
+                        "maps": [
+                        "pokemonleagueentrance"
+                            ]
+                        }
+                    },
+                    {
+                        "title": "B1F",
+                        "content": {
+                        "type": "map",
+                        "maps": [
+                        "centerb1f"
+                            ]
+                        }
+                    }
+                ]
+              }
+            },
+            {
+              "title": "Pokémon League",
+              "content": {
+                "type": "tabbed",
+                "tabs": [
+                  {
+                    "title": "Will's Room",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "willsroom"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Koga's Room",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "kogasroom"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Bruno's Room",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "brunosroom"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Karen's Room",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "karensroom"
+                      ]
+                    }
+                  },
+                  {
+                    "title": "Lance's Room",
+                    "content": {
+                      "type": "map",
+                      "maps": [
+                        "lancesroom"
+                      ]
+                    }
+                  },
+                ]
+              }
+            }
           ]
         }
       },
       {
-        "title": "Safari Zone Gate",
+        "title": "Safari Zone",
         "content": {
-          "type": "map",
-          "maps": [
-            "safarizonegate"
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "Gate",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "safarizonegate"
+                ]
+              }
+            },
+            {
+              "title": "Pokémon Center",
+              "content": {
+                "type": "tabbed",
+                "tabs": [
+                    {
+                        "title": "1F",
+                        "content": {
+                        "type": "map",
+                        "maps": [
+                        "safarizonecenter1f"
+                            ]
+                        }
+                    },
+                    {
+                        "title": "B1F",
+                        "content": {
+                        "type": "map",
+                        "maps": [
+                        "centerb1f"
+                            ]
+                        }
+                    }
+                ]
+              }
+            },
+            {
+              "title": "Interior",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "safarizoneinterior"
+                ]
+              }
+            }
           ]
         }
-      },
-      {
-        "title": "Frontier Access",
+    },
+    {
+        "title": "Battle Frontier",
         "content": {
-          "type": "map",
-          "maps": [
-            "frontieraccess"
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "Frontier Access",
+              "content": {
+                "type": "tabbed",
+                "tabs": [
+                    {
+                        "title": "Access Gate",
+                        "content": {
+                        "type": "map",
+                        "maps": [
+                        "frontieraccessgate"
+                            ]
+                        }
+                    },
+                    {
+                        "title": "Outside",
+                        "content": {
+                        "type": "map",
+                        "maps": [
+                        "frontieraccess"
+                            ]
+                        }
+                    },
+                    {
+                        "title": "Pokémon Center",
+                        "content": {
+                        "type": "tabbed",
+                        "tabs": [
+                            {
+                                "title": "1F",
+                                "content": {
+                                "type": "map",
+                                "maps": [
+                                "frontieraccesscenter1f"
+                                        ]
+                                    }
+                            },
+                            {
+                                "title": "B1F",
+                                "content": {
+                                "type": "map",
+                                "maps": [
+                                "centerb1f"
+                                        ]
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "title": "Mart",
+                        "content": {
+                        "type": "map",
+                        "maps": [
+                        "frontieraccessmart"
+                            ]
+                        }
+                    },
+                    {
+                        "title": "Move Tutor",
+                        "content": {
+                        "type": "map",
+                        "maps": [
+                        "frontieraccessmovetutor"
+                            ]
+                        }
+                    },
+                ]
+              }
+            },
+            {
+                "title": "Battle Frontier Gate",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                    "battlefrontiergate"
+                        ]
+                }
+            },
+            {
+                "title": "Frontier",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                    "battlefrontier"
+                        ]
+                }
+            }
           ]
-        }
       }
-	  ]
+    }
+    ]
   }
 }

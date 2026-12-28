@@ -17,6 +17,58 @@
               }
             },
             {
+              "title": "Red's House",
+              "content": {
+                "type": "tabbed",
+                "tabs": [
+                    {
+                        "title": "1F",
+                        "content": {
+                        "type": "map",
+                        "maps": [
+                        "redshouse1f"
+                            ]
+                        }
+                    },
+                    {
+                        "title": "2F",
+                        "content": {
+                        "type": "map",
+                        "maps": [
+                        "redshouse2f"
+                            ]
+                        }
+                    }
+                ]
+              }
+            },
+            {
+              "title": "Blue's House",
+              "content": {
+                "type": "tabbed",
+                "tabs": [
+                    {
+                        "title": "1F",
+                        "content": {
+                        "type": "map",
+                        "maps": [
+                        "blueshouse1f"
+                            ]
+                        }
+                    },
+                    {
+                        "title": "2F",
+                        "content": {
+                        "type": "map",
+                        "maps": [
+                        "blueshouse2f"
+                            ]
+                        }
+                    }
+                ]
+              }
+            },
+            {
               "title": "Oak's Lab",
               "content": {
                 "type": "map",
@@ -43,11 +95,46 @@
               }
             },
             {
+              "title": "Pokémon Center",
+              "content": {
+                "type": "tabbed",
+                "tabs": [
+                    {
+                        "title": "1F",
+                        "content": {
+                        "type": "map",
+                        "maps": [
+                        "viridiancenter1f"
+                            ]
+                        }
+                    },
+                    {
+                        "title": "B1F",
+                        "content": {
+                        "type": "map",
+                        "maps": [
+                        "centerb1f"
+                            ]
+                        }
+                    }
+                ]
+              }
+            },
+            {
               "title": "Gym",
               "content": {
                 "type": "map",
                 "maps": [
                   "viridiangym"
+                ]
+              }
+            },
+            {
+              "title": "Mart",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "viridianmart"
                 ]
               }
             },
@@ -76,6 +163,15 @@
                   }
                 ]
               }
+            },
+            {
+              "title": "Central House",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "viridiancentralhouse"
+                ]
+              }
             }
           ]
         }
@@ -95,11 +191,73 @@
               }
             },
             {
+              "title": "Pokémon Center",
+              "content": {
+                "type": "tabbed",
+                "tabs": [
+                    {
+                        "title": "1F",
+                        "content": {
+                        "type": "map",
+                        "maps": [
+                        "pewtercenter1f"
+                            ]
+                        }
+                    },
+                    {
+                        "title": "B1F",
+                        "content": {
+                        "type": "map",
+                        "maps": [
+                        "centerb1f"
+                            ]
+                        }
+                    }
+                ]
+              }
+            },
+            {
               "title": "Gym",
               "content": {
                 "type": "map",
                 "maps": [
                   "pewtergym"
+                ]
+              }
+            },
+            {
+              "title": "Mart",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "pewtermart"
+                ]
+              }
+            },
+            {
+              "title": "Museum of Science",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "museumofscience"
+                ]
+              }
+            },
+            {
+              "title": "SW House",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "pewtersouthwesthouse"
+                ]
+              }
+            },
+            {
+              "title": "NE House",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "pewternortheasthouse"
                 ]
               }
             }
@@ -121,11 +279,82 @@
               }
             },
             {
+              "title": "Pokémon Center",
+              "content": {
+                "type": "tabbed",
+                "tabs": [
+                    {
+                        "title": "1F",
+                        "content": {
+                        "type": "map",
+                        "maps": [
+                        "ceruleancenter1f"
+                            ]
+                        }
+                    },
+                    {
+                        "title": "B1F",
+                        "content": {
+                        "type": "map",
+                        "maps": [
+                        "centerb1f"
+                            ]
+                        }
+                    }
+                ]
+              }
+            },
+            {
               "title": "Gym",
               "content": {
                 "type": "map",
                 "maps": [
                   "ceruleangym"
+                ]
+              }
+            },
+            {
+              "title": "Mart",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "ceruleanmart"
+                ]
+              }
+            },
+            {
+              "title": "Bike Maniac",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "ceruleanbikemaniac"
+                ]
+              }
+            },
+            {
+              "title": "North House",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "ceruleannorthhouse"
+                ]
+              }
+            },
+            {
+              "title": "West House",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "ceruleanwesthouse"
+                ]
+              }
+            },
+            {
+              "title": "East House",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "ceruleaneasthouse"
                 ]
               }
             }
@@ -147,11 +376,46 @@
               }
             },
             {
+              "title": "Pokémon Center",
+              "content": {
+                "type": "tabbed",
+                "tabs": [
+                    {
+                        "title": "1F",
+                        "content": {
+                        "type": "map",
+                        "maps": [
+                        "vermilioncenter1f"
+                            ]
+                        }
+                    },
+                    {
+                        "title": "B1F",
+                        "content": {
+                        "type": "map",
+                        "maps": [
+                        "centerb1f"
+                            ]
+                        }
+                    }
+                ]
+              }
+            },
+            {
               "title": "Gym",
               "content": {
                 "type": "map",
                 "maps": [
                   "vermiliongym"
+                ]
+              }
+            },
+            {
+              "title": "Mart",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "vermilionmart"
                 ]
               }
             },
@@ -164,6 +428,140 @@
                 ]
               }
             },
+            {
+              "title": "Fishing Dude's House",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "vermilionfishingdudeshouse"
+                ]
+              }
+            },
+            {
+              "title": "Central House",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "vermilioncentralhouse"
+                ]
+              }
+            },
+            {
+              "title": "South House",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "vermilionsouthhouse"
+                ]
+              }
+            },
+            {
+              "title": "Port",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "vermilionportinterior"
+                ]
+              }
+            },
+          ]
+        }
+      },
+      {
+        "title": "Lavender Town",
+        "content": {
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "Town",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "lavendertown"
+                ]
+              }
+            },
+            {
+              "title": "Pokémon Center",
+              "content": {
+                "type": "tabbed",
+                "tabs": [
+                    {
+                        "title": "1F",
+                        "content": {
+                        "type": "map",
+                        "maps": [
+                        "lavendercenter1f"
+                            ]
+                        }
+                    },
+                    {
+                        "title": "B1F",
+                        "content": {
+                        "type": "map",
+                        "maps": [
+                        "centerb1f"
+                            ]
+                        }
+                    }
+                ]
+              }
+            },
+            {
+              "title": "Mart",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "lavendermart"
+                ]
+              }
+            },
+            {
+              "title": "Radio Tower",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "lavenderradiotower"
+                ]
+              }
+            },
+            {
+              "title": "Volunteer Pokémon House",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "volunteerpokemonhouse"
+                ]
+              }
+            },
+            {
+              "title": "Name Rater",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "lavendernamerater"
+                ]
+              }
+            },
+            {
+              "title": "House of Memories",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "houseofmemories"
+                ]
+              }
+            },
+            {
+              "title": "SW House",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "lavendersouthwesthouse"
+                ]
+              }
+            },
+            
           ]
         }
       },
@@ -182,11 +580,64 @@
               }
             },
             {
+              "title": "Pokémon Center",
+              "content": {
+                "type": "tabbed",
+                "tabs": [
+                    {
+                        "title": "1F",
+                        "content": {
+                        "type": "map",
+                        "maps": [
+                        "celadoncenter1f"
+                            ]
+                        }
+                    },
+                    {
+                        "title": "B1F",
+                        "content": {
+                        "type": "map",
+                        "maps": [
+                        "centerb1f"
+                            ]
+                        }
+                    }
+                ]
+              }
+            },
+            {
               "title": "Gym",
               "content": {
                 "type": "map",
                 "maps": [
                   "celadongym"
+                ]
+              }
+            },
+            {
+              "title": "Game Corner",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "celadongamecorner"
+                ]
+              }
+            },
+            {
+              "title": "Prize Corner",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "celadonprizecorner"
+                ]
+              }
+            },
+            {
+              "title": "Restaurant",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "celadonrestaurant"
                 ]
               }
             },
@@ -323,6 +774,32 @@
               }
             },
             {
+              "title": "Pokémon Center",
+              "content": {
+                "type": "tabbed",
+                "tabs": [
+                    {
+                        "title": "1F",
+                        "content": {
+                        "type": "map",
+                        "maps": [
+                        "saffroncenter1f"
+                            ]
+                        }
+                    },
+                    {
+                        "title": "B1F",
+                        "content": {
+                        "type": "map",
+                        "maps": [
+                        "centerb1f"
+                            ]
+                        }
+                    }
+                ]
+              }
+            },
+            {
               "title": "Gym",
               "content": {
                 "type": "map",
@@ -332,11 +809,55 @@
               }
             },
             {
-              "title": "Silph Co.",
+              "title": "Mart",
               "content": {
                 "type": "map",
                 "maps": [
-                  "silphco"
+                  "saffronmart"
+                ]
+              }
+            },
+            {
+              "title": "Magnet Train",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "saffronmagnettrain1f"
+                ]
+              }
+            },
+            {
+              "title": "Dojo",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "saffrondojo"
+                ]
+              }
+            },
+            {
+              "title": "Silph Co.",
+              "content": {
+                "type": "tabbed",
+                "tabs": [
+                    {
+                        "title": "Lobby",
+                        "content": {
+                        "type": "map",
+                        "maps": [
+                        "silphco"
+                            ]
+                        }
+                    },
+                    {
+                        "title": "Rotom Room",
+                        "content": {
+                        "type": "map",
+                        "maps": [
+                        "rotomroom"
+                            ]
+                        }
+                    }
                 ]
               }
             },
@@ -362,32 +883,6 @@
         }
       },
       {
-        "title": "Lavender Town",
-        "content": {
-          "type": "tabbed",
-          "tabs": [
-            {
-              "title": "Town",
-              "content": {
-                "type": "map",
-                "maps": [
-                  "lavendertown"
-                ]
-              }
-            },
-            {
-              "title": "Radio Tower",
-              "content": {
-                "type": "map",
-                "maps": [
-                  "lavenderradiotower"
-                ]
-              }
-            }
-          ]
-        }
-      },
-      {
         "title": "Fuchsia City",
         "content": {
           "type": "tabbed",
@@ -402,11 +897,73 @@
               }
             },
             {
+              "title": "Pokémon Center",
+              "content": {
+                "type": "tabbed",
+                "tabs": [
+                    {
+                        "title": "1F",
+                        "content": {
+                        "type": "map",
+                        "maps": [
+                        "fuchsiacenter1f"
+                            ]
+                        }
+                    },
+                    {
+                        "title": "B1F",
+                        "content": {
+                        "type": "map",
+                        "maps": [
+                        "centerb1f"
+                            ]
+                        }
+                    }
+                ]
+              }
+            },
+            {
               "title": "Gym",
               "content": {
                 "type": "map",
                 "maps": [
                   "fuchsiagym"
+                ]
+              }
+            },
+            {
+              "title": "Mart",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "fuchsiamart"
+                ]
+              }
+            },
+            {
+              "title": "Pal Park",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "palparkinterior"
+                ]
+              }
+            },
+            {
+              "title": "Warden's House",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "fuchsiawardenshouse"
+                ]
+              }
+            },
+            {
+              "title": "SW House",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "fuchsiasouthwesthouse"
                 ]
               }
             }
@@ -416,9 +973,43 @@
       {
         "title": "Cinnabar Island",
         "content": {
-          "type": "map",
-          "maps": [
-            "cinnabarisland"
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "Island",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "cinnabarisland"
+                ]
+              }
+            },
+            {
+              "title": "Pokémon Center",
+              "content": {
+                "type": "tabbed",
+                "tabs": [
+                    {
+                        "title": "1F",
+                        "content": {
+                        "type": "map",
+                        "maps": [
+                        "cinnabarcenter1f"
+                            ]
+                        }
+                    },
+                    {
+                        "title": "B1F",
+                        "content": {
+                        "type": "map",
+                        "maps": [
+                        "centerb1f"
+                            ]
+                        }
+                    }
+                ]
+              }
+            }
           ]
         }
       }

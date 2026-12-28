@@ -44,6 +44,15 @@
               }
             },
             {
+              "title": "Research Center",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "ruinsofalphresearchcenter"
+                ]
+              }
+            },
+            {
               "title": "Inner",
               "content": {
                 "type": "tabbed",
@@ -214,9 +223,35 @@
       {
         "title": "Ilex Forest",
         "content": {
-          "type": "map",
-          "maps": [
-            "ilexforest"
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "Forest",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "ilexforest"
+                ]
+              }
+            },
+            {
+              "title": "North Gate",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "route34ilexgate"
+                ]
+              }
+            },
+            {
+              "title": "South Gate",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "azaleailexgate"
+                ]
+              }
+            }
           ]
         }
       },
@@ -235,11 +270,28 @@
               }
             },
             {
-              "title": "Pokéathlon Dome",
+              "title": "Pokéathlon",
               "content": {
-                "type": "map",
-                "maps": [
-                  "pokeathlondome"
+                "type": "tabbed",
+                "tabs": [
+                    {
+                        "title": "Outside",
+                        "content": {
+                        "type": "map",
+                        "maps": [
+                        "pokeathlondome"
+                            ]
+                        }
+                    },
+                    {
+                        "title": "Dome",
+                        "content": {
+                        "type": "map",
+                        "maps": [
+                        "pokeathlondomeinterior"
+                            ]
+                        }
+                    }
                 ]
               }
             }
@@ -469,9 +521,26 @@
       {
         "title": "Tohjo Falls",
         "content": {
-          "type": "map",
-          "maps": [
-            "tohjofalls"
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "Falls",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "tohjofalls"
+                ]
+              }
+            },
+            {
+              "title": "Secret Cave",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "tohjofallssecretcave"
+                ]
+              }
+            }
           ]
         }
       },
@@ -530,6 +599,32 @@
                 "type": "map",
                 "maps": [
                   "mountsilver"
+                ]
+              }
+            },
+            {
+              "title": "Pokémon Center",
+              "content": {
+                "type": "tabbed",
+                "tabs": [
+                    {
+                        "title": "1F",
+                        "content": {
+                        "type": "map",
+                        "maps": [
+                        "mtsilvercenter1f"
+                            ]
+                        }
+                    },
+                    {
+                        "title": "B1F",
+                        "content": {
+                        "type": "map",
+                        "maps": [
+                        "centerb1f"
+                            ]
+                        }
+                    }
                 ]
               }
             },
@@ -610,6 +705,76 @@
                 "type": "map",
                 "maps": [
                   "mtsilvertop"
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "title": "Embedded Tower",
+        "content": {
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "Groudon",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "embeddedtower_g"
+                ]
+              }
+            },
+            {
+              "title": "Kyogre",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "embeddedtower_k"
+                ]
+              }
+            },
+            {
+              "title": "Rayquaza",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "embeddedtower_r"
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "title": "Sinjoh Ruins",
+        "content": {
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "Outside",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "sinjohruins"
+                ]
+              }
+            },
+            {
+              "title": "Cabin",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "sinjohruinscabin"
+                ]
+              }
+            },
+            {
+              "title": "Mistri Stage",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "sinjohruinsmystristage"
                 ]
               }
             }

@@ -26,6 +26,24 @@
                   "route26_s"
                 ]
               }
+            },
+            {
+              "title": "North House",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "route26northhouse"
+                ]
+              }
+            },
+            {
+              "title": "South House",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "route26southhouse"
+                ]
+              }
             }
           ]
         }
@@ -173,9 +191,26 @@
       {
         "title": "Route 31",
         "content": {
-          "type": "map",
-          "maps": [
-            "route31"
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "Route",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "route31"
+                ]
+              }
+            },
+            {
+              "title": "Gate",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "route31gate"
+                ]
+              }
+            }
           ]
         }
       },
@@ -210,7 +245,42 @@
                   "route32_s"
                 ]
               }
-            }
+            },
+            {
+              "title": "Alph Gate",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "route32alphgate"
+                ]
+              }
+            },
+            {
+              "title": "Pokémon Center",
+              "content": {
+                "type": "tabbed",
+                "tabs": [
+                    {
+                        "title": "1F",
+                        "content": {
+                        "type": "map",
+                        "maps": [
+                        "route32center1f"
+                            ]
+                        }
+                    },
+                    {
+                        "title": "B1F",
+                        "content": {
+                        "type": "map",
+                        "maps": [
+                        "centerb1f"
+                            ]
+                        }
+                    }
+                ]
+              }
+            },
           ]
         }
       },
@@ -261,18 +331,81 @@
       {
         "title": "Route 35",
         "content": {
-          "type": "map",
-          "maps": [
-            "route35"
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "Route",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "route35"
+                ]
+              }
+            },
+            {
+              "title": "South Gate",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "route35goldenrodgate"
+                ]
+              }
+            },
+            {
+              "title": "Park Gate",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "route35parkgate"
+                ]
+              }
+            },
+            
           ]
         }
       },
       {
         "title": "Route 36",
         "content": {
-          "type": "map",
-          "maps": [
-            "route36"
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "Route",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "route36"
+                ]
+              }
+            },
+            {
+              "title": "Violet Gate",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "route36violetgate"
+                ]
+              }
+            },
+            {
+            
+              "title": "Alph Gate",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "route36alphgate"
+                ]
+              }
+            },
+            {
+              "title": "Park Gate",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "route36parkgate"
+                ]
+              }
+            }
           ]
         }
       },
@@ -288,9 +421,26 @@
       {
         "title": "Route 38",
         "content": {
-          "type": "map",
-          "maps": [
-            "route38"
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "Route",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "route38"
+                ]
+              }
+            },
+            {
+              "title": "Gate",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "route38gate"
+                ]
+              }
+            }
           ]
         }
       },
@@ -360,6 +510,15 @@
                   "route42_e"
                 ]
               }
+            },
+            {
+              "title": "Gate",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "route42gate"
+                ]
+              }
             }
           ]
         }
@@ -367,9 +526,35 @@
       {
         "title": "Route 43",
         "content": {
-          "type": "map",
-          "maps": [
-            "route43"
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "Route",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "route43"
+                ]
+              }
+            },
+            {
+              "title": "South Gate",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "route43gate"
+                ]
+              }
+            },
+            {
+              "title": "Midway Gate",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "route43midwaygate"
+                ]
+              }
+            }
           ]
         }
       },
@@ -437,9 +622,26 @@
       {
         "title": "Route 46",
         "content": {
-          "type": "map",
-          "maps": [
-            "route46"
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "Route",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "route46"
+                ]
+              }
+            },
+            {
+              "title": "Gate",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "route46gate"
+                ]
+              }
+            }
           ]
         }
       },

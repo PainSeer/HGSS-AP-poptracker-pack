@@ -6,9 +6,26 @@
       {
         "title": "Route 1",
         "content": {
-          "type": "map",
-          "maps": [
-            "route1"
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "Route",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "route1"
+                ]
+              }
+            },
+            {
+              "title": "Gate",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "route1gate"
+                ]
+              }
+            }
           ]
         }
       },
@@ -43,7 +60,34 @@
                   "route2sidehouse"
                 ]
               }
-            }
+            },
+            {
+              "title": "North Gate",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "route2northgate"
+                ]
+              }
+            },
+            {
+              "title": "South Gate",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "route2southgate"
+                ]
+              }
+            },
+            {
+              "title": "Side Gate",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "route2sidegate"
+                ]
+              }
+            },
           ]
         }
       },
@@ -69,7 +113,33 @@
                   "route3_e"
                 ]
               }
-            }
+            },
+            {
+              "title": "Pokémon Center",
+              "content": {
+                "type": "tabbed",
+                "tabs": [
+                    {
+                        "title": "1F",
+                        "content": {
+                        "type": "map",
+                        "maps": [
+                        "route3center1f"
+                            ]
+                        }
+                    },
+                    {
+                        "title": "B1F",
+                        "content": {
+                        "type": "map",
+                        "maps": [
+                        "centerb1f"
+                            ]
+                        }
+                    }
+                ]
+              }
+            },
           ]
         }
       },
@@ -121,6 +191,15 @@
                   "route5house"
                 ]
               }
+            },
+            {
+              "title": "Gate",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "route5gate"
+                ]
+              }
             }
           ]
         }
@@ -128,27 +207,78 @@
       {
         "title": "Route 6",
         "content": {
-          "type": "map",
-          "maps": [
-            "route6"
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "Route",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "route6"
+                ]
+              }
+            },
+            {
+              "title": "Gate",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "route6gate"
+                ]
+              }
+            }
           ]
         }
       },
       {
         "title": "Route 7",
         "content": {
-          "type": "map",
-          "maps": [
-            "route7"
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "Route",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "route7"
+                ]
+              }
+            },
+            {
+              "title": "Gate",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "route7gate"
+                ]
+              }
+            }
           ]
         }
       },
       {
         "title": "Route 8",
         "content": {
-          "type": "map",
-          "maps": [
-            "route8"
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "Route",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "route8"
+                ]
+              }
+            },
+            {
+              "title": "Gate",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "route8gate"
+                ]
+              }
+            }
           ]
         }
       },
@@ -202,6 +332,32 @@
               }
             },
             {
+              "title": "Pokémon Center",
+              "content": {
+                "type": "tabbed",
+                "tabs": [
+                    {
+                        "title": "1F",
+                        "content": {
+                        "type": "map",
+                        "maps": [
+                        "route10center1f"
+                            ]
+                        }
+                    },
+                    {
+                        "title": "B1F",
+                        "content": {
+                        "type": "map",
+                        "maps": [
+                        "centerb1f"
+                            ]
+                        }
+                    }
+                ]
+              }
+            },
+            {
               "title": "Power Plant",
               "content": {
                 "type": "map",
@@ -216,9 +372,26 @@
       {
         "title": "Route 11",
         "content": {
-          "type": "map",
-          "maps": [
-            "route11"
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "Route",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "route11"
+                ]
+              }
+            },
+            {
+              "title": "Gate",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "route11gate"
+                ]
+              }
+            }
           ]
         }
       },
@@ -314,6 +487,15 @@
                   "route15_e"
                 ]
               }
+            },
+            {
+              "title": "Gate",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "route15gate"
+                ]
+              }
             }
           ]
         }
@@ -321,9 +503,35 @@
       {
         "title": "Route 16",
         "content": {
-          "type": "map",
-          "maps": [
-            "route16"
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "Route",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "route16"
+                ]
+              }
+            },
+            {
+              "title": "House",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "route16house"
+                ]
+              }
+            },
+            {
+              "title": "Gate",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "route16gate"
+                ]
+              }
+            }
           ]
         }
       },
@@ -356,18 +564,52 @@
       {
         "title": "Route 18",
         "content": {
-          "type": "map",
-          "maps": [
-            "route18"
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "Route",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "route18"
+                ]
+              }
+            },
+            {
+              "title": "Gate",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "route18gate"
+                ]
+              }
+            }
           ]
         }
       },
       {
         "title": "Route 19",
         "content": {
-          "type": "map",
-          "maps": [
-            "route19"
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "Route",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "route19"
+                ]
+              }
+            },
+            {
+              "title": "Gate",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "route19gate"
+                ]
+              }
+            }
           ]
         }
       },

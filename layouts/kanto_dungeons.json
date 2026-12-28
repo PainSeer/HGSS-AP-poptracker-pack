@@ -34,6 +34,15 @@
                   "mtmoonsquare"
                 ]
               }
+            },
+            {
+              "title": "Square Shop",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "mtmoonsquareshop"
+                ]
+              }
             }
           ]
         }
