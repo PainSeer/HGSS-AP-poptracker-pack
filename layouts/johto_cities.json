@@ -1654,74 +1654,66 @@
           "type": "tabbed",
           "tabs": [
             {
-              "title": "Frontier Access",
+                "title": "Access Gate",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                    "frontieraccessgate"
+                        ]
+                }
+            },
+			{
+                "title": "Frontier Access",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                    "frontieraccess"
+                        ]
+                }
+            },
+			{
+              "title": "Pokémon Center",
               "content": {
                 "type": "tabbed",
                 "tabs": [
                     {
-                        "title": "Access Gate",
+                        "title": "1F",
                         "content": {
                         "type": "map",
                         "maps": [
-                        "frontieraccessgate"
+                        "frontieraccesscenter1f"
                             ]
                         }
                     },
                     {
-                        "title": "Outside",
+                        "title": "B1F",
                         "content": {
                         "type": "map",
                         "maps": [
-                        "frontieraccess"
+                        "centerb1f"
                             ]
                         }
-                    },
-                    {
-                        "title": "Pokémon Center",
-                        "content": {
-                        "type": "tabbed",
-                        "tabs": [
-                            {
-                                "title": "1F",
-                                "content": {
-                                "type": "map",
-                                "maps": [
-                                "frontieraccesscenter1f"
-                                        ]
-                                    }
-                            },
-                            {
-                                "title": "B1F",
-                                "content": {
-                                "type": "map",
-                                "maps": [
-                                "centerb1f"
-                                        ]
-                                    }
-                                }
-                            ]
-                        }
-                    },
-                    {
-                        "title": "Mart",
-                        "content": {
-                        "type": "map",
-                        "maps": [
-                        "frontieraccessmart"
-                            ]
-                        }
-                    },
-                    {
-                        "title": "Move Tutor",
-                        "content": {
-                        "type": "map",
-                        "maps": [
-                        "frontieraccessmovetutor"
-                            ]
-                        }
-                    },
+                    }
                 ]
               }
+            },
+			{
+                "title": "Mart",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                    "frontieraccessmart"
+                        ]
+                }
+            },
+			{
+                "title": "Move Tutor",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                    "frontieraccessmovetutor"
+                        ]
+                }
             },
             {
                 "title": "Battle Frontier Gate",
