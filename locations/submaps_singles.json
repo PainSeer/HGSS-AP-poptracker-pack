@@ -707,7 +707,7 @@
             {"name": "Route 42\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b\u200b", "sections": [{"ref": "Route 42/Item from Hiker\u200b", "name": "Item from Hiker"}], "map_locations": [{"map": "route42_w", "x": 264 , "y": 264}]},
             {"name": "Route 43", "sections": [{"ref": "Route 43/Camper Spencer", "name": "Camper Spencer"}], "map_locations": [{"map": "route43", "x": 234 , "y": 854}]},
             {"name": "Route 43\u200b", "sections": [{"ref": "Route 43/Fisherman Marvin", "name": "Fisherman Marvin"}], "map_locations": [{"map": "route43", "x": 135 , "y": 276}]},
-            {"name": "Route 43\u200b\u200b", "sections": [{"ref": "Route 43/Southeast Gatehouse - Gift from Mid-Route Guard", "name": "Southeast Gatehouse - Gift from Mid-Route Guard"}], "map_locations": [{"map": "route43", "x": 415 , "y": 724}]},
+            {"name": "Route 43\u200b\u200b", "sections": [{"ref": "Route 43/Southeast Gatehouse - Gift from Mid-Route Guard", "name": "Southeast Gatehouse - Gift from Mid-Route Guard"}], "map_locations": [{"map": "route43", "x": 415 , "y": 724}, {"map": "route43midwaygate", "x": 14 , "y": 130}]},
             {"name": "Route 43\u200b\u200b\u200b", "sections": [{"ref": "Route 43/Item Next to Mid-Route Guard House", "name": "Item Next to Mid-Route Guard House"}], "map_locations": [{"map": "route43", "x": 328 , "y": 680}]},
             {"name": "Route 43\u200b\u200b\u200b\u200b", "sections": [{"ref": "Route 43/Picnicker Tiffany", "name": "Picnicker Tiffany"}], "map_locations": [{"map": "route43", "x": 232 , "y": 496}]},
             {"name": "Route 43\u200b\u200b\u200b\u200b\u200b", "sections": [{"ref": "Route 43/Poke Maniac Beckett", "name": "Poke Maniac Beckett"}], "map_locations": [{"map": "route43", "x": 408 , "y": 246}]},
