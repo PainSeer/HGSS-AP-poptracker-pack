@@ -619,22 +619,11 @@ end
 -- Stores last map ID
 last_map = nil
 aqua_direction = nil
+aqua_group = 0
 
 function onMap(mapBounce)
     if has("automap_on") and mapBounce.data ~= nil then
         local mapID = mapBounce.data.mapNumber
-
-        -- HGSS does not have any Z-coordinate split maps. Once confirmed, remove this.
-        --if MAP_XZYSPLIT_MAPPING[mapID] ~= nil then
-        --    local matrixX = mapBounce.data.matrixX
-        --    local matrixZ = mapBounce.data.matrixZ
-        --    local playerY = mapBounce.data.playerY
-        --    local tabs = MAP_XZYSPLIT_MAPPING[mapID] and MAP_XZYSPLIT_MAPPING[mapID][matrixX] and MAP_XZYSPLIT_MAPPING[mapID][matrixX][matrixZ] and MAP_XZYSPLIT_MAPPING[mapID][matrixX][matrixZ][playerY]
-        --    if tabs then
-        --        for i, tab in ipairs(tabs) do
-        --            Tracker:UiHint("ActivateTab", tab)
-        --        end
-        --    end
 
         -- S.S. Aqua stuff
         if last_map == 330 then
@@ -660,15 +649,17 @@ function onMap(mapBounce)
                 end
             end
         elseif AQUA_MAPPING[mapID] ~= nil then
-            if has("event_first_voyage_completed") then
-                if aqua_direction == "east" then
-                    mapID = mapID + 500
+            if AQUA_MAPPING[last_map] == nil then
+                if not has("event_first_voyage_completed") then
+                    aqua_group = 0
+                elseif aqua_direction == "east" then
+                    aqua_group = 500
                 else
-                    mapID = mapID + 600
+                    aqua_group = 600
                 end
             end
 
-            local tabs = AQUA_MAPPING[mapID]
+            local tabs = AQUA_MAPPING[mapID + aqua_group]
             if tabs then
                 for _, tab in ipairs(tabs) do
                     Tracker:UiHint("ActivateTab", tab)
