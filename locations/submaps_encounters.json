@@ -1018,10 +1018,10 @@
             { "name": "Land", "ref": "Mt. Silver Cave/1F - Encounters (Land)" },
             { "name": "Hoenn", "ref": "Mt. Silver Cave/1F - Encounters (Hoenn)" },
             { "name": "Sinnoh", "ref": "Mt. Silver Cave/1F - Encounters (Sinnoh)" },
-            { "name": "Surf, Good Rod, Super Rod, Super Rod [Morn-Day]", "ref": "Mt. Silver Cave/1F - Encounter (Surf, Good Rod, Super Rod, Super Rod [Morn-Day])" },
+            { "name": "Surf, Good Rod, Super Rod", "ref": "Mt. Silver Cave/1F - Encounter (Surf, Good Rod, Super Rod)" },
             { "name": "Surf, Old Rod, Good Rod", "ref": "Mt. Silver Cave/1F - Encounter (Surf, Old Rod, Good Rod)" },
-            { "name": "Old Rod, Good Rod, Good Rod [Morn-Day]", "ref": "Mt. Silver Cave/1F - Encounter (Old Rod, Good Rod, Good Rod [Morn-Day])" },
-            { "name": "Super Rod, Night Fishing", "ref": "Mt. Silver Cave/1F - Encounter (Super Rod, Night Fishing)" }
+            { "name": "Old Rod, Good Rod", "ref": "Mt. Silver Cave/1F - Encounter (Old Rod, Good Rod)" },
+            { "name": "Good Rod [Night], Super Rod", "ref": "Mt. Silver Cave/1F - Encounter (Good Rod [Night], Super Rod)" }
             ]
         },
         {
@@ -1359,8 +1359,8 @@
             { "map": "mtmoonsquare", "size": 32, "x": 24, "y": 60, "shape": "diamond" }
             ],
             "sections": [
-            { "name": "Surf, Any Rod, Super Rod [Morn-Day]", "ref": "Mt. Moon/Square Clefairy Event - Encounter (Surf, Any Rod, Super Rod [Morn-Day])" },
-            { "name": "Any Rod, Night Fishing", "ref": "Mt. Moon/Square Clefairy Event - Encounter (Any Rod, Night Fishing)" }
+            { "name": "Surf, Any Rod", "ref": "Mt. Moon/Square Clefairy Event - Encounter (Surf, Any Rod)" },
+            { "name": "Any Rod", "ref": "Mt. Moon/Square Clefairy Event - Encounter (Any Rod)" }
             ]
         },
         {
@@ -1421,11 +1421,11 @@
             { "name": "Hoenn", "ref": "Cerulean Cave/1F - Encounters (Hoenn)" },
             { "name": "Sinnoh", "ref": "Cerulean Cave/1F - Encounters (Sinnoh)" },
             { "name": "Surf", "ref": "Cerulean Cave/1F - Encounters (Surf)" },
-            { "name": "Good Rod, Super Rod, Night Fishing", "ref": "Cerulean Cave/1F - Encounter (Good Rod, Super Rod, Night Fishing)" },
+            { "name": "Good Rod, Super Rod", "ref": "Cerulean Cave/1F - Encounter (Good Rod, Super Rod)" },
             { "name": "Old Rod, Good Rod", "ref": "Cerulean Cave/1F - Encounter (Old Rod, Good Rod)" },
             { "name": "Super Rod [Morn-Day]", "ref": "Cerulean Cave/1F - Encounter (Super Rod [Morn-Day])" },
             { "name": "Super Rod", "ref": "Cerulean Cave/1F - Encounter (Super Rod)" },
-            { "name": "Good Rod, Good Rod [Morn-Day]", "ref": "Cerulean Cave/1F - Encounter (Good Rod, Good Rod [Morn-Day])" },
+            { "name": "Good Rod", "ref": "Cerulean Cave/1F - Encounter (Good Rod, Good Rod)" },
             { "name": "Rock Smash", "ref": "Cerulean Cave/1F - Encounters (Rock Smash)" }
             ]
         },
@@ -1450,11 +1450,11 @@
             { "name": "Hoenn", "ref": "Cerulean Cave/B1F - Encounters (Hoenn)" },
             { "name": "Sinnoh", "ref": "Cerulean Cave/B1F - Encounters (Sinnoh)" },
             { "name": "Surf", "ref": "Cerulean Cave/B1F - Encounters (Surf)" },
-            { "name": "Good Rod, Super Rod, Night Fishing", "ref": "Cerulean Cave/B1F - Encounter (Good Rod, Super Rod, Night Fishing)" },
+            { "name": "Good Rod, Super Rod", "ref": "Cerulean Cave/B1F - Encounter (Good Rod, Super Rod)" },
             { "name": "Old Rod, Good Rod", "ref": "Cerulean Cave/B1F - Encounter (Old Rod, Good Rod)" },
             { "name": "Super Rod [Morn-Day]", "ref": "Cerulean Cave/B1F - Encounter (Super Rod [Morn-Day])" },
             { "name": "Super Rod", "ref": "Cerulean Cave/B1F - Encounter (Super Rod)" },
-            { "name": "Good Rod, Good Rod [Morn-Day]", "ref": "Cerulean Cave/B1F - Encounter (Good Rod, Good Rod [Morn-Day])" },
+            { "name": "Good Rod", "ref": "Cerulean Cave/B1F - Encounter (Good Rod)" },
             { "name": "Rock Smash", "ref": "Cerulean Cave/B1F - Encounters (Rock Smash)" }
             ]
         },

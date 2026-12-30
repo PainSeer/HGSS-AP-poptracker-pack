@@ -1665,12 +1665,12 @@
                 ]
             },
             {
-                "name": "1F - Encounter (Good Rod, Super Rod, Night Fishing)",
+                "name": "1F - Encounter (Good Rod, Super Rod)",
                 "item_count": 1,
-                "chest_unopened_img": "/images/locations/encounters/water/goodrod_superrod_fishingnight.png",
-                "chest_opened_img": "/images/locations/encounters/water/goodrod_superrod_fishingnight_c.png",
+                "chest_unopened_img": "/images/locations/encounters/water/goodrod_superrod.png",
+                "chest_opened_img": "/images/locations/encounters/water/goodrod_superrod_c.png",
                 "access_rules": [
-                    "@cerulean_cave_1f, ^$enc|goodrod|superrod|fishingnight"
+                    "@cerulean_cave_1f, ^$enc|goodrod|superrod"
                 ],
                 "visibility_rules": [
                     "show_mons"
@@ -1713,12 +1713,12 @@
                 ]
             },
             {
-                "name": "1F - Encounter (Good Rod, Good Rod [Morn-Day])",
+                "name": "1F - Encounter (Good Rod)",
                 "item_count": 1,
-                "chest_unopened_img": "/images/locations/encounters/water/goodrod_goodrodnotnight.png",
-                "chest_opened_img": "/images/locations/encounters/water/goodrod_goodrodnotnight_c.png",
+                "chest_unopened_img": "/images/locations/encounters/water/goodrod.png",
+                "chest_opened_img": "/images/locations/encounters/water/goodrod_c.png",
                 "access_rules": [
-                    "@cerulean_cave_1f, ^$enc|goodrod|goodrodnotnight"
+                    "@cerulean_cave_1f, ^$enc|goodrod"
                 ],
                 "visibility_rules": [
                     "show_mons"
@@ -2040,12 +2040,12 @@
                 ]
             },
             {
-                "name": "B1F - Encounter (Good Rod, Super Rod, Night Fishing)",
+                "name": "B1F - Encounter (Good Rod, Super Rod",
                 "item_count": 1,
-                "chest_unopened_img": "/images/locations/encounters/water/goodrod_superrod_fishingnight.png",
-                "chest_opened_img": "/images/locations/encounters/water/goodrod_superrod_fishingnight_c.png",
+                "chest_unopened_img": "/images/locations/encounters/water/goodrod_superrod.png",
+                "chest_opened_img": "/images/locations/encounters/water/goodrod_superrod_c.png",
                 "access_rules": [
-                    "@cerulean_cave_b1f, ^$enc|goodrod|superrod|fishingnight"
+                    "@cerulean_cave_b1f, ^$enc|goodrod|superrod"
                 ],
                 "visibility_rules": [
                     "show_mons"
@@ -2088,12 +2088,12 @@
                 ]
             },
             {
-                "name": "B1F - Encounter (Good Rod, Good Rod [Morn-Day])",
+                "name": "B1F - Encounter (Good Rod)",
                 "item_count": 1,
-                "chest_unopened_img": "/images/locations/encounters/water/goodrod_goodrodnotnight.png",
-                "chest_opened_img": "/images/locations/encounters/water/goodrod_goodrodnotnight_c.png",
+                "chest_unopened_img": "/images/locations/encounters/water/goodrod.png",
+                "chest_opened_img": "/images/locations/encounters/water/goodrod_c.png",
                 "access_rules": [
-                    "@cerulean_cave_b1f, ^$enc|goodrod|goodrodnotnight"
+                    "@cerulean_cave_b1f, ^$enc|goodrod"
                 ],
                 "visibility_rules": [
                     "show_mons"
@@ -6733,24 +6733,24 @@
                 ]
             },
             {
-                "name": "Square Clefairy Event - Encounter (Surf, Any Rod, Super Rod [Morn-Day])",
+                "name": "Square Clefairy Event - Encounter (Surf, Any Rod)",
                 "item_count": 1,
-                "chest_unopened_img": "/images/locations/encounters/water/surf_anyrod_superrodnotnight.png",
-                "chest_opened_img": "/images/locations/encounters/water/surf_anyrod_superrodnotnight_c.png",
+                "chest_unopened_img": "/images/locations/encounters/water/surf_anyrod.png",
+                "chest_opened_img": "/images/locations/encounters/water/surf_anyrod_c.png",
                 "access_rules": [
-                    "@mount_moon_square_clefairy_event, ^$enc|surf|oldrod|goodrod|superrod|superrodnotnight"
+                    "@mount_moon_square_clefairy_event, ^$enc|surf|oldrod|goodrod|superrod"
                 ],
                 "visibility_rules": [
                     "show_mons"
                 ]
             },
             {
-                "name": "Square Clefairy Event - Encounter (Any Rod, Night Fishing)",
+                "name": "Square Clefairy Event - Encounter (Any Rod)",
                 "item_count": 1,
-                "chest_unopened_img": "/images/locations/encounters/water/anyrod_fishingnight.png",
-                "chest_opened_img": "/images/locations/encounters/water/anyrod_fishingnight_c.png",
+                "chest_unopened_img": "/images/locations/encounters/water/anyrod.png",
+                "chest_opened_img": "/images/locations/encounters/water/anyrod_c.png",
                 "access_rules": [
-                    "@mount_moon_square_clefairy_event, ^$enc|oldrod|goodrod|superrod|fishingnight"
+                    "@mount_moon_square_clefairy_event, ^$enc|oldrod|goodrod|superrod"
                 ],
                 "visibility_rules": [
                     "show_mons"
@@ -7621,12 +7621,12 @@
                 ]
             },
             {
-                "name": "1F - Encounter (Surf, Good Rod, Super Rod, Super Rod [Morn-Day])",
+                "name": "1F - Encounter (Surf, Good Rod, Super Rod)",
                 "item_count": 1,
-                "chest_unopened_img": "/images/locations/encounters/water/surf_goodrod_superrod_superrodnotnight.png",
-                "chest_opened_img": "/images/locations/encounters/water/surf_goodrod_superrod_superrodnotnight_c.png",
+                "chest_unopened_img": "/images/locations/encounters/water/surf_goodrod_superrod.png",
+                "chest_opened_img": "/images/locations/encounters/water/surf_goodrod_superrod_c.png",
                 "access_rules": [
-                    "@mount_silver_cave_1f, ^$enc|surf|goodrod|superrod|superrodnotnight"
+                    "@mount_silver_cave_1f, ^$enc|surf|goodrod|superrod"
                 ],
                 "visibility_rules": [
                     "show_mons"
@@ -7645,22 +7645,22 @@
                 ]
             },
             {
-                "name": "1F - Encounter (Old Rod, Good Rod, Good Rod [Morn-Day])",
+                "name": "1F - Encounter (Old Rod, Good Rod)",
                 "item_count": 1,
-                "chest_unopened_img": "/images/locations/encounters/water/oldrod_goodrod_goodrodnotnight.png",
-                "chest_opened_img": "/images/locations/encounters/water/oldrod_goodrod_goodrodnotnight_c.png",
+                "chest_unopened_img": "/images/locations/encounters/water/oldrod_goodrod.png",
+                "chest_opened_img": "/images/locations/encounters/water/oldrod_goodrod_c.png",
                 "access_rules": [
-                    "@mount_silver_cave_1f, ^$enc|oldrod|goodrod|goodrodnotnight"
+                    "@mount_silver_cave_1f, ^$enc|oldrod|goodrod"
                 ],
                 "visibility_rules": [
                     "show_mons"
                 ]
             },
             {
-                "name": "1F - Encounter (Super Rod, Night Fishing)",
+                "name": "1F - Encounter (Good Rod [Night], Super Rod)",
                 "item_count": 1,
-                "chest_unopened_img": "/images/locations/encounters/water/superrod_fishingnight.png",
-                "chest_opened_img": "/images/locations/encounters/water/superrod_fishingnight_c.png",
+                "chest_unopened_img": "/images/locations/encounters/water/goodrodnight_superrod.png",
+                "chest_opened_img": "/images/locations/encounters/water/goodrodnight_superrod_c.png",
                 "access_rules": [
                     "@mount_silver_cave_1f, ^$enc|superrod|fishingnight"
                 ],
