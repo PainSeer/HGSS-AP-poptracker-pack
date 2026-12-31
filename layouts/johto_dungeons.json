@@ -308,6 +308,58 @@
         }
       },
       {
+        "title": "Safari Zone",
+        "content": {
+          "type": "tabbed",
+          "tabs": [
+            {
+              "title": "Gate",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "safarizonegate"
+                ]
+              }
+            },
+            {
+              "title": "Pokémon Center",
+              "content": {
+                "type": "tabbed",
+                "tabs": [
+                    {
+                        "title": "1F",
+                        "content": {
+                        "type": "map",
+                        "maps": [
+                        "safarizonecenter1f"
+                            ]
+                        }
+                    },
+                    {
+                        "title": "B1F",
+                        "content": {
+                        "type": "map",
+                        "maps": [
+                        "centerb1f"
+                            ]
+                        }
+                    }
+                ]
+              }
+            },
+            {
+              "title": "Interior",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "safarizoneinterior"
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
         "title": "Whirl Islands",
         "content": {
           "type": "tabbed",
@@ -584,6 +636,94 @@
                   "victoryroad3f"
                 ]
               }
+            }
+          ]
+        }
+      },
+      {
+        "title": "Battle Frontier",
+        "content": {
+          "type": "tabbed",
+          "tabs": [
+            {
+                "title": "Access Gate",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                    "frontieraccessgate"
+                        ]
+                }
+            },
+			{
+                "title": "Frontier Access",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                    "frontieraccess"
+                        ]
+                }
+            },
+			{
+              "title": "Pokémon Center",
+              "content": {
+                "type": "tabbed",
+                "tabs": [
+                    {
+                        "title": "1F",
+                        "content": {
+                        "type": "map",
+                        "maps": [
+                        "frontieraccesscenter1f"
+                            ]
+                        }
+                    },
+                    {
+                        "title": "B1F",
+                        "content": {
+                        "type": "map",
+                        "maps": [
+                        "centerb1f"
+                            ]
+                        }
+                    }
+                ]
+              }
+            },
+			{
+                "title": "Mart",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                    "frontieraccessmart"
+                        ]
+                }
+            },
+			{
+                "title": "Move Tutor",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                    "frontieraccessmovetutor"
+                        ]
+                }
+            },
+            {
+                "title": "Battle Frontier Gate",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                    "battlefrontiergate"
+                        ]
+                }
+            },
+            {
+                "title": "Frontier",
+                "content": {
+                    "type": "map",
+                    "maps": [
+                    "battlefrontier"
+                        ]
+                }
             }
           ]
         }

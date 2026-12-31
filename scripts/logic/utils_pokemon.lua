@@ -451,3 +451,15 @@ function searchReset()
         Tracker:FindObjectForCode("location_visibility").CurrentStage = 1
     end
 end
+
+function pokesearchShortcut(shortcut)
+    if string.sub(shortcut, 1, 11) == "pokesearch_" then
+        local digit1, digit2, digit3 = shortcut:match("pokesearch_(.-)_(.-)_(.+)")
+        Tracker:FindObjectForCode("dexsearch_digit1").CurrentStage = tonumber(digit1)
+        Tracker:FindObjectForCode("dexsearch_digit2").CurrentStage = tonumber(digit2)
+        Tracker:FindObjectForCode("dexsearch_digit3").CurrentStage = tonumber(digit3)
+        Tracker:UiHint("ActivateTab", "Overworld")
+        Tracker:FindObjectForCode(shortcut).Active = false
+        searchMon()
+    end
+end

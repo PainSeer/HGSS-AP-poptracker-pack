@@ -34,6 +34,12 @@ ScriptHost:AddWatchForCode("search_vulpix_active", "search_vulpix_active", searc
 ScriptHost:AddWatchForCode("search_pichu_active", "search_pichu_active", searchPichu)
 ScriptHost:AddWatchForCode("search_reset_complete", "search_reset_complete", searchReset)
 
+-- Pokésearch Shortcut Watches
+for dex = 1, 493 do
+    local searchid = string.format("pokesearch_%d_%d_%d", dex // 100, (dex // 10) % 10, dex % 10)
+    ScriptHost:AddWatchForCode("pokesearch_watch_" .. dex, searchid, pokesearchShortcut)
+end
+
 -- Other
 ScriptHost:AddWatchForCode("hint_tracking", "hint_tracking", toggleHints)
 
