@@ -96,21 +96,21 @@
         "content": {
           "type": "tabbed",
           "tabs": [
-		    {
-              "title": "Gym",
-              "content": {
-                "type": "map",
-                "maps": [
-                  "cinnabargym"
-                ]
-              }
-            },
             {
               "title": "1F",
               "content": {
                 "type": "map",
                 "maps": [
                   "seafoamislands1f"
+                ]
+              }
+            },
+		    {
+              "title": "Gym",
+              "content": {
+                "type": "map",
+                "maps": [
+                  "cinnabargym"
                 ]
               }
             },
