@@ -647,7 +647,7 @@
                 "type": "tabbed",
                 "tabs": [
                   {
-                    "title": "B1F\u200b",
+                    "title": "B1F",
                     "content": {
                       "type": "map",
                       "maps": [
@@ -718,7 +718,7 @@
                 "type": "tabbed",
                 "tabs": [
                   {
-                    "title": "B1F\u200b\u200b",
+                    "title": "B1F",
                     "content": {
                       "type": "map",
                       "maps": [
