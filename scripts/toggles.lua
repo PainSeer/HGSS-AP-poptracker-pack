@@ -160,4 +160,7 @@ function toggle_route19()
     else
         Tracker:AddMaps("maps/route19_landslide.json")
     end
+    if last_map ~= nil then
+        onMap(last_map)
+    end
 end
